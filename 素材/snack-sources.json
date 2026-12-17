@@ -1,0 +1,1118 @@
+{
+  "catalogs": {
+    "hebei_local": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_2663847",
+      "label": "河北百县百味",
+      "scan": true
+    },
+    "hebei_ich": {
+      "url": "https://whly.hebei.gov.cn/c/2019-10-09/558916.html",
+      "label": "河北省文化和旅游厅非遗名录",
+      "scan": true
+    },
+    "baoding": {
+      "url": "https://www.baoding.gov.cn/content-888888711-115630.html",
+      "label": "保定市第五批市级非遗名录",
+      "scan": true
+    },
+    "shijiazhuang": {
+      "url": "https://wglj.sjz.gov.cn/columns/59a00cf0-d551-4bd8-bf00-a9a389a40bdf/202605/25/1e583b80-d369-48f3-b152-64e6f62f5a6d.html",
+      "label": "石家庄乡村特色美食名录发布",
+      "scan": true
+    },
+    "anhui": {
+      "url": "https://m.thepaper.cn/baijiahao_16549153",
+      "label": "安徽文旅百县名小吃名单",
+      "scan": true
+    },
+    "hubei": {
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/wsfwzwhycjbqk/201911/t20191121_1363878.shtml",
+      "label": "湖北省文化和旅游厅非遗名录",
+      "scan": true
+    },
+    "hubei_snacks": {
+      "url": "https://swt.hubei.gov.cn/stdt/mtjj/202412/t20241209_5443111.shtml",
+      "label": "湖北省商务厅经典特色小吃",
+      "scan": true
+    },
+    "national": {
+      "url": "https://www.ihchina.cn/project/representative.html",
+      "label": "国家级非遗代表性项目名录"
+    },
+    "local8": {
+      "url": "https://www.tj.gov.cn/sq/tjgk/qhyrk/xzqh/202005/t20200520_2468104.html",
+      "label": "天津政务网红桥区概况"
+    },
+    "local9": {
+      "url": "https://tj.people.com.cn/n2/2024/0109/c375366-40708043.html",
+      "label": "人民网天津频道武清区非遗报道"
+    },
+    "local10": {
+      "url": "https://www.beijing.gov.cn/renwen/sy/whkb/201804/t20180404_1863382.html",
+      "label": "北京市人民政府"
+    },
+    "local11": {
+      "url": "https://boftec.zibo.gov.cn/cec/charm/detail?charmid=363",
+      "label": "淄博市商务局"
+    },
+    "local12": {
+      "url": "https://boftec.zibo.gov.cn/cec/charm/detail?charmid=358",
+      "label": "淄博市商务局"
+    },
+    "local14": {
+      "url": "https://www.jdz.gov.cn/zjcd/mljdz/ms/t932930.shtml",
+      "label": "景德镇市人民政府"
+    },
+    "local15": {
+      "url": "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202407/t20240709_6480849.htm",
+      "label": "福建省人民政府"
+    },
+    "local16": {
+      "url": "https://hn.rednet.cn/content/646949/95/14927839.html",
+      "label": "湖南红网"
+    },
+    "tj_ich": {
+      "url": "https://www.tj.gov.cn/zwgk/szfgb/xqk/2009/20/szfwj/202601/t20260106_7215879.html",
+      "label": "天津市市级非遗名录",
+      "scan": true
+    },
+    "jx_route": {
+      "url": "https://zhuanti.mct.gov.cn/xcss2024_xcyfw/jiangxi/detail/7475.html",
+      "label": "文化和旅游部江西武夷尝鲜线路",
+      "scan": true
+    },
+    "fz_ich": {
+      "url": "https://www.jxfz.gov.cn/art/2024/11/26/art_17875_4241605.html",
+      "label": "抚州市非物质文化遗产名录",
+      "scan": true
+    },
+    "liaocheng": {
+      "url": "https://www.mct.gov.cn/whzx/qgwhxxlb/sd/202405/t20240517_952939.htm",
+      "label": "文化和旅游部聊城旅游美食地图",
+      "scan": true
+    },
+    "ziboLandmark": {
+      "url": "https://boftec.zibo.gov.cn/gongkai/channel_c_5f9fa491ab327f36e4c13068_n_1605682469.9538/doc_6874b79b7ed45b1710717f59.html",
+      "label": "淄博市商务局地标美食名单",
+      "scan": true
+    },
+    "yangyi": {
+      "url": "https://anyi.nc.gov.cn/ayxzf/zxft/202212/6d6b25be23404405ab789a9fa66d8c3d.shtml",
+      "label": "安义县人民政府宗山米粉访谈",
+      "scan": false
+    },
+    "jizhou": {
+      "url": "https://shangwuju.tj.gov.cn/tjsswjzz/zwdt/gsgg/202303/W020230331642262095936.pdf",
+      "label": "天津市商务局津津有味大众美食库推荐名单",
+      "scan": false
+    },
+    "zhushan": {
+      "url": "https://www.jdzzsq.gov.cn/qwgxlj/qtfdgkxx/gzdt/t1011802.shtml",
+      "label": "珠山区文化广电旅游局"
+    },
+    "xihu": {
+      "url": "https://xhq.nc.gov.cn/xhqrmzf/szxh/201609/7e7ea07854a749829626ac3b3793d3b9.shtml",
+      "label": "南昌西湖区人民政府食在西湖"
+    },
+    "lingqiu": {
+      "url": "https://www.lingqiu.gov.cn/lqxrmzfz/tzbh/202401/a62665a6210047f68801e93421d6d8b9.shtml",
+      "label": "灵丘县文旅产业行动方案",
+      "scan": true
+    },
+    "guangling": {
+      "url": "https://www.dt.gov.cn/dtszf/zxghn/202209/672c65c865b94478a7afe9e8ea3b0cdf/files/f11cb8b833de4835b8b30740d4a603c0.pdf",
+      "label": "大同市非物质文化遗产保护项目名录",
+      "scan": false
+    },
+    "taining": {
+      "url": "https://swt.fj.gov.cn/xxgk/jgzn/jgcs/fwyfzc/mcpx/202209/t20220912_5990891.htm",
+      "label": "福建省商务厅闽菜飘香",
+      "scan": true
+    },
+    "taininglocal": {
+      "url": "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202507/t20250717_6968312.htm",
+      "label": "福建省人民政府文旅经济报道",
+      "scan": true
+    },
+    "shangrao": {
+      "url": "https://www.sina.cn/news/detail/5262923476764467.html",
+      "label": "上饶文旅寻香线路",
+      "scan": false
+    },
+    "changshan": {
+      "url": "https://zjic.zj.gov.cn/ywdh/qyfz/202602/t20260211_23946288.shtml",
+      "label": "浙江省经济信息中心常山贡面报道",
+      "scan": false
+    },
+    "pingjiang": {
+      "url": "https://www.pingjiang.gov.cn/35040/35046/content_2375925.html",
+      "label": "平江县人民政府文旅推荐",
+      "scan": false
+    }
+  },
+  "records": [
+    {
+      "county_id": "130123",
+      "name": "正定崩肝儿",
+      "category": "熟食",
+      "summary": "正定传统熟食，以牛肝制作，色泽酱红。",
+      "source_key": "hebei_local",
+      "marker": "崩肝儿"
+    },
+    {
+      "county_id": "130121",
+      "name": "井陉抿须儿",
+      "category": "地方主食",
+      "summary": "井陉传统面食，短面条常配卤子食用。",
+      "source_key": "hebei_local",
+      "marker": "抿须儿"
+    },
+    {
+      "county_id": "130128",
+      "name": "西河肉糕",
+      "category": "熟食",
+      "summary": "深泽西河一带的传统肉糕，是当地代表性熟食。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130129",
+      "name": "菜锅煮饺子",
+      "category": "地方主食",
+      "summary": "赞皇把饺子放在炖菜锅中同煮的乡土吃法。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130133",
+      "name": "猴爬杆炒饼",
+      "category": "地方主食",
+      "summary": "赵县风味炒饼，先给饼丝拌蛋液，再炒至干香。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130109",
+      "name": "藁城宫面",
+      "category": "地方主食",
+      "summary": "藁城的传统细面，面条细而空心。",
+      "source_key": "hebei_local",
+      "marker": "宫面"
+    },
+    {
+      "county_id": "130126",
+      "name": "灵寿腌肉面",
+      "category": "地方主食",
+      "summary": "灵寿用手擀面搭配当地咸香腌肉的面食。",
+      "source_key": "hebei_local",
+      "marker": "腌肉面"
+    },
+    {
+      "county_id": "130130",
+      "name": "无极饸饹",
+      "category": "地方主食",
+      "summary": "当地用饸饹床压制的荞麦面条，常搭配热汤。",
+      "source_key": "hebei_local",
+      "marker": "饸饹"
+    },
+    {
+      "county_id": "130131",
+      "name": "平山油鬼",
+      "category": "面点",
+      "summary": "形似折身油条的平山传统炸面点。",
+      "source_key": "hebei_local",
+      "marker": "平山：油鬼"
+    },
+    {
+      "county_id": "130827",
+      "name": "都山水豆腐",
+      "category": "豆制小吃",
+      "summary": "宽城的豆腐小吃，质地嫩滑，常配辣椒和香菜等佐料。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130821",
+      "name": "承德县烙糕",
+      "category": "面点",
+      "summary": "以谷物磨面制作的承德县地方烙点，是当地「吉祥四糕」之一。",
+      "source_key": "hebei_local",
+      "marker": "承德县：烙糕"
+    },
+    {
+      "county_id": "130826",
+      "name": "丰宁黄油烙饼",
+      "category": "糕点",
+      "summary": "坝上风味烙点，配方中有黄油，成品甜香。",
+      "source_key": "hebei_local",
+      "marker": "黄油烙饼"
+    },
+    {
+      "county_id": "130824",
+      "name": "煎饼卷酸菜",
+      "category": "地方主食",
+      "summary": "滦平乡间用煎饼包裹酸菜的地方吃法。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130730",
+      "name": "怀来菜焙子",
+      "category": "面点",
+      "summary": "怀来的发面饼小吃，饼中可夹炸过的蔬菜。",
+      "source_key": "hebei_local",
+      "marker": "菜焙子"
+    },
+    {
+      "county_id": "130726",
+      "name": "蔚县粉坨",
+      "category": "风味小吃",
+      "summary": "暖泉一带用豌豆粉做成的凉食，常配醋、盐水和辣油。",
+      "source_key": "hebei_local",
+      "marker": "粉坨"
+    },
+    {
+      "county_id": "130728",
+      "name": "柴沟堡熏肉",
+      "category": "熟食",
+      "summary": "怀安县柴沟堡的传统熏制熟肉。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130727",
+      "name": "阳原圪渣饼",
+      "category": "面点",
+      "summary": "阳原揣骨疃一带的薄饼，烤成后酥脆。",
+      "source_key": "hebei_local",
+      "marker": "圪渣饼"
+    },
+    {
+      "county_id": "130731",
+      "name": "涿鹿玉米凉粉",
+      "category": "风味小吃",
+      "summary": "用玉米面制作的涿鹿凉粉，常加蒜蓉或熏醋。",
+      "source_key": "hebei_local",
+      "marker": "玉米凉粉"
+    },
+    {
+      "county_id": "130303",
+      "name": "长城饽椤饼",
+      "category": "面点",
+      "summary": "山海关风味面点，以饽椤叶包制。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130321",
+      "name": "青龙粘豆包",
+      "category": "面点",
+      "summary": "青龙的满族风味黏面豆包。",
+      "source_key": "hebei_local",
+      "marker": "青龙：粘豆包"
+    },
+    {
+      "county_id": "130229",
+      "name": "玉田酸溜粉坨",
+      "category": "风味小吃",
+      "summary": "玉田的酸味粉坨小吃。",
+      "source_key": "hebei_local",
+      "marker": "酸溜粉坨"
+    },
+    {
+      "county_id": "131024",
+      "name": "香河肉饼",
+      "category": "面点",
+      "summary": "香河传统面点，外包面皮，内填肉馅。",
+      "source_key": "hebei_local",
+      "marker": "香河：肉饼"
+    },
+    {
+      "county_id": "131022",
+      "name": "固安豆泡汤",
+      "category": "风味小吃",
+      "summary": "固安以豆泡为主要食材的风味汤食。",
+      "source_key": "hebei_local",
+      "marker": "豆泡汤"
+    },
+    {
+      "county_id": "131082",
+      "name": "三河豆腐丝",
+      "category": "豆制小吃",
+      "summary": "三河的地方豆制熟食。",
+      "source_key": "hebei_local",
+      "marker": "豆腐丝"
+    },
+    {
+      "county_id": "131023",
+      "name": "烧饼熏肉夹肠",
+      "category": "面点",
+      "summary": "永清把熏肉、香肠夹入烧饼的吃法。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "131081",
+      "name": "霸州素冒汤",
+      "category": "风味小吃",
+      "summary": "霸州的地方汤食。",
+      "source_key": "hebei_local",
+      "marker": "素冒汤"
+    },
+    {
+      "county_id": "130609",
+      "name": "漕河驴肉火烧",
+      "category": "面点",
+      "summary": "徐水漕河一带的火烧小吃，饼中夹驴肉。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130630",
+      "name": "涞源黄米粘糕",
+      "category": "糕点",
+      "summary": "涞源以黄米制作的黏软糕点。",
+      "source_key": "hebei_local",
+      "marker": "黄米粘糕"
+    },
+    {
+      "county_id": "130634",
+      "name": "曲阳黑闺女饺子",
+      "category": "地方主食",
+      "summary": "曲阳传统饺子，当地称为「黑闺女饺子」。",
+      "source_key": "hebei_local",
+      "marker": "黑闺女饺子"
+    },
+    {
+      "county_id": "130683",
+      "name": "安国马蹄烧饼",
+      "category": "面点",
+      "summary": "安国的马蹄形烧饼，是当地传统面点。",
+      "source_key": "hebei_local",
+      "marker": "马蹄烧饼"
+    },
+    {
+      "county_id": "130684",
+      "name": "高碑店豆腐丝",
+      "category": "豆制小吃",
+      "summary": "高碑店的地方豆制小吃。",
+      "source_key": "hebei_local",
+      "marker": "豆腐丝"
+    },
+    {
+      "county_id": "130626",
+      "name": "棒子面饽饽",
+      "category": "面点",
+      "summary": "定兴以玉米面制作的乡土面点。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130923",
+      "name": "东光全卤面",
+      "category": "地方主食",
+      "summary": "东光县的地方卤面。",
+      "source_key": "hebei_local",
+      "marker": "全卤面"
+    },
+    {
+      "county_id": "130984",
+      "name": "河间驴肉火烧",
+      "category": "面点",
+      "summary": "河间的代表性小吃，把驴肉夹在火烧里食用。",
+      "source_key": "hebei_local",
+      "marker": "河间：驴肉火烧"
+    },
+    {
+      "county_id": "130982",
+      "name": "任丘茄子饼",
+      "category": "面点",
+      "summary": "任丘用茄子做成的地方风味饼。",
+      "source_key": "hebei_local",
+      "marker": "茄子饼"
+    },
+    {
+      "county_id": "130926",
+      "name": "窝北香肠",
+      "category": "熟食",
+      "summary": "肃宁窝北镇的地方熟食。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "130981",
+      "name": "泊头老豆腐",
+      "category": "豆制小吃",
+      "summary": "泊头传统的豆腐小吃。",
+      "source_key": "hebei_local",
+      "marker": "泊头：老豆腐"
+    },
+    {
+      "county_id": "130927",
+      "name": "小米面窝头",
+      "category": "面点",
+      "summary": "南皮县用小米面做成的传统窝头。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "131124",
+      "name": "饶阳金丝杂面",
+      "category": "地方主食",
+      "summary": "饶阳的传统细面。",
+      "source_key": "hebei_local",
+      "marker": "金丝杂面"
+    },
+    {
+      "county_id": "131127",
+      "name": "景县粉玍大",
+      "category": "风味小吃",
+      "summary": "景县的传统粉类小吃，当地称为粉玍大。",
+      "source_key": "hebei_local",
+      "marker": "粉玍大"
+    },
+    {
+      "county_id": "131126",
+      "name": "郭庄旋饼",
+      "category": "面点",
+      "summary": "故城县郭庄的地方风味饼。",
+      "source_key": "hebei_local"
+    },
+    {
+      "county_id": "131103",
+      "name": "冀州焖饼",
+      "category": "地方主食",
+      "summary": "冀州的饼丝类地方主食。",
+      "source_key": "hebei_local",
+      "marker": "冀州：焖饼"
+    },
+    {
+      "county_id": "130531",
+      "name": "广宗薄饼",
+      "category": "面点",
+      "summary": "广宗县的传统薄饼。",
+      "source_key": "hebei_local",
+      "marker": "广宗：薄饼"
+    },
+    {
+      "county_id": "130532",
+      "name": "平乡卷蒸子",
+      "category": "风味小吃",
+      "summary": "平乡县的传统蒸制卷食。",
+      "source_key": "hebei_local",
+      "marker": "卷蒸子"
+    },
+    {
+      "county_id": "130534",
+      "name": "清河菜豆腐",
+      "category": "豆制小吃",
+      "summary": "清河县的地方豆腐风味小吃。",
+      "source_key": "hebei_local",
+      "marker": "菜豆腐"
+    },
+    {
+      "county_id": "130525",
+      "name": "隆尧羊汤",
+      "category": "风味小吃",
+      "summary": "隆尧的地方羊汤。",
+      "source_key": "hebei_local",
+      "marker": "隆尧：羊汤"
+    },
+    {
+      "county_id": "130682",
+      "name": "定州焖子",
+      "category": "熟食",
+      "summary": "定州的传统熟食，可以切片食用。",
+      "source_key": "hebei_local",
+      "marker": "定州：焖子"
+    },
+    {
+      "county_id": "130181",
+      "name": "辛集盘丝饼",
+      "category": "面点",
+      "summary": "辛集的地方盘丝面点。",
+      "source_key": "hebei_local",
+      "marker": "盘丝饼"
+    },
+    {
+      "county_id": "130638",
+      "name": "雄县炸千子",
+      "category": "风味小吃",
+      "summary": "雄县的传统炸制小吃。",
+      "source_key": "hebei_local",
+      "marker": "炸千子"
+    },
+    {
+      "county_id": "130881",
+      "name": "平泉御膳糖饼",
+      "category": "糕点",
+      "summary": "平泉传统手工甜饼，制作技艺列入河北省非遗名录。",
+      "source_key": "hebei_ich",
+      "marker": "平泉御膳糖饼手工制作技艺"
+    },
+    {
+      "county_id": "130208",
+      "name": "丰润蜂蜜麻糖",
+      "category": "糕点",
+      "summary": "以丰润名义列入河北省非遗名录的蜂蜜麻糖。",
+      "source_key": "hebei_ich",
+      "marker": "蜂蜜麻糖制作技艺"
+    },
+    {
+      "county_id": "130983",
+      "name": "黄骅吊炉烧饼",
+      "category": "面点",
+      "summary": "黄骅以吊炉火候烤制的传统烧饼。",
+      "source_key": "hebei_ich",
+      "marker": "吊炉烧饼制作技艺"
+    },
+    {
+      "county_id": "130302",
+      "name": "老二位饺子",
+      "category": "地方主食",
+      "summary": "秦皇岛海港区的传统饺子，制作技艺列入河北省非遗名录。",
+      "source_key": "hebei_ich",
+      "marker": "老二位饺子制作技艺"
+    },
+    {
+      "county_id": "130528",
+      "name": "西关饸饹面",
+      "category": "地方主食",
+      "summary": "宁晋西关的传统饸饹面。",
+      "source_key": "hebei_ich",
+      "marker": "西关饸饹面制作技艺"
+    },
+    {
+      "county_id": "130682",
+      "name": "定州新宗熏肉",
+      "category": "熟食",
+      "summary": "定州的传统熏制熟肉。",
+      "source_key": "hebei_ich",
+      "marker": "定州新宗熏肉制作技艺"
+    },
+    {
+      "county_id": "130225",
+      "name": "吊桥缸炉烧饼",
+      "category": "面点",
+      "summary": "唐山乐亭的传统缸炉烧饼。",
+      "source_key": "hebei_ich",
+      "marker": "吊桥缸炉烧饼传统制作技艺"
+    },
+    {
+      "county_id": "130606",
+      "name": "白运章包子",
+      "category": "面点",
+      "summary": "保定莲池区的传统包子。",
+      "source_key": "hebei_ich",
+      "marker": "白运章包子加工技艺"
+    },
+    {
+      "county_id": "130606",
+      "name": "白家牛肉罩饼",
+      "category": "地方主食",
+      "summary": "保定莲池区以牛肉和饼为主的风味主食。",
+      "source_key": "hebei_ich",
+      "marker": "白家牛肉罩饼加工技艺"
+    },
+    {
+      "county_id": "130322",
+      "name": "昌黎赵家馆饺子",
+      "category": "地方主食",
+      "summary": "秦皇岛昌黎的传统饺子。",
+      "source_key": "hebei_ich",
+      "marker": "昌黎赵家馆饺子制作技艺"
+    },
+    {
+      "county_id": "130728",
+      "name": "柴沟堡熏肉",
+      "category": "熟食",
+      "summary": "怀安县柴沟堡的传统熏制熟肉。",
+      "source_key": "hebei_ich",
+      "marker": "柴沟堡镇熏肉制作技艺"
+    },
+    {
+      "county_id": "130984",
+      "name": "河间驴肉火烧",
+      "category": "面点",
+      "summary": "河间的代表性小吃，把驴肉夹在火烧里食用。",
+      "source_key": "hebei_ich",
+      "marker": "驴肉火烧制作技艺"
+    },
+    {
+      "county_id": "130130",
+      "name": "无极饸饹",
+      "category": "地方主食",
+      "summary": "当地用饸饹床压制的荞麦面条，常搭配热汤。",
+      "source_key": "hebei_ich",
+      "marker": "饸饹制作技艺"
+    },
+    {
+      "county_id": "130681",
+      "name": "涿州干酥烧饼",
+      "category": "面点",
+      "summary": "涿州传统烧饼，制作技艺收录于保定市市级非遗名录。",
+      "source_key": "baoding",
+      "marker": "干酥烧饼"
+    },
+    {
+      "county_id": "130633",
+      "name": "良岗镇缸炉烧饼",
+      "category": "面点",
+      "summary": "易县良岗镇的缸炉烧饼。",
+      "source_key": "baoding",
+      "marker": "良岗镇缸炉烧饼"
+    },
+    {
+      "county_id": "130683",
+      "name": "安国清真油酥烧饼",
+      "category": "面点",
+      "summary": "安国地方油酥面点。",
+      "source_key": "baoding",
+      "marker": "清真油酥烧饼"
+    },
+    {
+      "county_id": "130132",
+      "name": "因村驴肉",
+      "category": "熟食",
+      "summary": "元氏县的地方熟食，收录于石家庄乡村特色美食名录。",
+      "source_key": "shijiazhuang"
+    },
+    {
+      "county_id": "340722",
+      "name": "枞阳糍粑",
+      "category": "糕点",
+      "summary": "枞阳县的糯米风味小吃，入选安徽文旅特色美食名单。",
+      "source_key": "anhui"
+    },
+    {
+      "county_id": "341702",
+      "name": "贵池小粑",
+      "category": "面点",
+      "summary": "池州贵池的传统小粑，入选安徽文旅特色美食名单。",
+      "source_key": "anhui"
+    },
+    {
+      "county_id": "341021",
+      "name": "深渡包袱饺",
+      "category": "地方主食",
+      "summary": "歙县深渡镇的地方饺子。",
+      "source_key": "anhui"
+    },
+    {
+      "county_id": "341022",
+      "name": "休宁五城干",
+      "category": "豆制小吃",
+      "summary": "休宁五城镇制作的风味豆干。",
+      "source_key": "anhui"
+    },
+    {
+      "county_id": "341003",
+      "name": "太平浇头面",
+      "category": "地方主食",
+      "summary": "黄山区太平一带配浇头食用的风味面条。",
+      "source_key": "anhui"
+    },
+    {
+      "county_id": "420102",
+      "name": "老通城豆皮",
+      "category": "风味小吃",
+      "summary": "武汉江岸区的豆皮小吃，制作技艺列入湖北省非遗名录。",
+      "source_key": "hubei",
+      "marker": "老通城豆皮制作技艺"
+    },
+    {
+      "county_id": "420103",
+      "name": "蔡林记热干面",
+      "category": "地方主食",
+      "summary": "武汉江汉区申报的传统热干面，常拌芝麻酱食用。",
+      "source_key": "hubei",
+      "marker": "蔡林记热干面制作技艺"
+    },
+    {
+      "county_id": "420222",
+      "name": "浮屠玉油面",
+      "category": "地方主食",
+      "summary": "阳新县的传统油面，制作技艺列入湖北省非遗名录。",
+      "source_key": "hubei",
+      "marker": "油面制作技艺"
+    },
+    {
+      "county_id": "420281",
+      "name": "还地桥鱼面",
+      "category": "地方主食",
+      "summary": "大冶还地桥的地方鱼面。",
+      "source_key": "hubei",
+      "marker": "还地桥鱼面制作技艺"
+    },
+    {
+      "county_id": "421123",
+      "name": "罗田手工油面",
+      "category": "地方主食",
+      "summary": "罗田县的手工油面。",
+      "source_key": "hubei",
+      "marker": "罗田手工油面制作技艺"
+    },
+    {
+      "county_id": "421182",
+      "name": "武穴酥糖",
+      "category": "糕点",
+      "summary": "武穴传统酥糖，制作技艺列入湖北省非遗名录。",
+      "source_key": "hubei",
+      "marker": "武穴酥糖制作技艺"
+    },
+    {
+      "county_id": "420106",
+      "name": "曹祥泰酥京果",
+      "category": "糕点",
+      "summary": "武昌区的传统糕点，相关技艺列入湖北省非遗名录。",
+      "source_key": "hubei",
+      "marker": "曹祥泰酥京果制作技艺"
+    },
+    {
+      "county_id": "421102",
+      "name": "黄州烧梅",
+      "category": "面点",
+      "summary": "黄州传统风味烧卖，列入湖北省商务厅介绍的经典小吃。",
+      "source_key": "hubei_snacks"
+    },
+    {
+      "county_id": "120106",
+      "name": "耳朵眼炸糕",
+      "category": "糕点",
+      "summary": "天津红桥的传统油炸糕，属于天津老字号小吃。",
+      "source_key": "local8"
+    },
+    {
+      "county_id": "120114",
+      "name": "杨村糕干",
+      "category": "糕点",
+      "summary": "武清杨村的传统米糕类点心。",
+      "source_key": "local9"
+    },
+    {
+      "county_id": "110102",
+      "name": "护国寺小吃",
+      "category": "风味小吃",
+      "summary": "北京西城护国寺一带的传统小吃集合，包括多种京味点心。",
+      "source_key": "local10"
+    },
+    {
+      "county_id": "370306",
+      "name": "周村烧饼",
+      "category": "面点",
+      "summary": "淄博周村的传统薄烧饼，常以芝麻覆面。",
+      "source_key": "local11"
+    },
+    {
+      "county_id": "370302",
+      "name": "淄川肉烧饼",
+      "category": "面点",
+      "summary": "淄川传统面点，用面皮包裹肉馅后烤制。",
+      "source_key": "local12"
+    },
+    {
+      "county_id": "360203",
+      "name": "景德镇饺子粑",
+      "category": "面点",
+      "summary": "景德镇传统米制点心，用米粉做皮包馅，珠山老城可见。",
+      "source_key": "local14"
+    },
+    {
+      "county_id": "350782",
+      "name": "岚谷熏鹅",
+      "category": "熟食",
+      "summary": "武夷山市岚谷乡的熏制熟食，带辣味，是当地风味特产。",
+      "source_key": "local15"
+    },
+    {
+      "county_id": "430281",
+      "name": "醴陵炒粉",
+      "category": "地方主食",
+      "summary": "醴陵的街头小吃，以米粉炒制，是当地常见的早点。",
+      "source_key": "local16"
+    },
+    {
+      "county_id": "120119",
+      "name": "子火烧",
+      "category": "面点",
+      "summary": "天津旧蓟县一带的传统面点，相关制作技艺列入天津市非遗名录。",
+      "source_key": "tj_ich"
+    },
+    {
+      "county_id": "120119",
+      "name": "一品烧饼",
+      "category": "面点",
+      "summary": "蓟州传统烧饼，制作技艺与子火烧一同列入天津市非遗名录。",
+      "source_key": "tj_ich"
+    },
+    {
+      "county_id": "120106",
+      "name": "大福来锅巴菜",
+      "category": "风味小吃",
+      "summary": "天津红桥区的传统早点，以切成条的锅巴配卤汁食用。",
+      "source_key": "tj_ich",
+      "marker": "大福来锅巴菜制作技艺"
+    },
+    {
+      "county_id": "120106",
+      "name": "耳朵眼炸糕",
+      "category": "糕点",
+      "summary": "天津红桥的传统油炸糕，制作技艺列入天津市非遗名录。",
+      "source_key": "tj_ich",
+      "marker": "炸糕制作技艺"
+    },
+    {
+      "county_id": "361028",
+      "name": "资溪畲味花生",
+      "category": "风味小吃",
+      "summary": "以当地花生配资溪白茶、陈皮等制成的畲族风味零食。",
+      "source_key": "jx_route",
+      "marker": "畲味花生"
+    },
+    {
+      "county_id": "361028",
+      "name": "资溪面包",
+      "category": "面点",
+      "summary": "资溪的地方烘焙小吃，列入文旅部推荐线路的土特产。",
+      "source_key": "jx_route"
+    },
+    {
+      "county_id": "360681",
+      "name": "贵溪灯芯糕",
+      "category": "糕点",
+      "summary": "贵溪的传统糕点，列入文旅部推荐线路的土特产。",
+      "source_key": "jx_route"
+    },
+    {
+      "county_id": "361002",
+      "name": "临川牛杂粉",
+      "category": "地方主食",
+      "summary": "临川风味粉食，以牛杂与米粉搭配。",
+      "source_key": "jx_route"
+    },
+    {
+      "county_id": "360735",
+      "name": "石城鱼头粉",
+      "category": "地方主食",
+      "summary": "石城的地方粉食，以鱼头与米粉搭配。",
+      "source_key": "jx_route"
+    },
+    {
+      "county_id": "360735",
+      "name": "石城肉丸",
+      "category": "风味小吃",
+      "summary": "石城的地方肉丸，列入文旅部推荐线路的特色美食。",
+      "source_key": "jx_route"
+    },
+    {
+      "county_id": "360735",
+      "name": "石城薯芋饺",
+      "category": "面点",
+      "summary": "石城用薯芋类食材制作的传统饺类小吃。",
+      "source_key": "jx_route"
+    },
+    {
+      "county_id": "361021",
+      "name": "南城麻姑米粉",
+      "category": "地方主食",
+      "summary": "南城县的传统米粉，制作技艺列入抚州市级非遗名录。",
+      "source_key": "fz_ich",
+      "marker": "南城麻姑米粉制作技艺"
+    },
+    {
+      "county_id": "371526",
+      "name": "高唐老豆腐",
+      "category": "豆制小吃",
+      "summary": "高唐的地方豆腐小吃，列入聊城旅游美食地图。",
+      "source_key": "liaocheng",
+      "marker": "高唐豆腐"
+    },
+    {
+      "county_id": "371581",
+      "name": "临清什香面",
+      "category": "地方主食",
+      "summary": "临清传统面食，通常配多种菜码。",
+      "source_key": "liaocheng"
+    },
+    {
+      "county_id": "370304",
+      "name": "博山香酥肉干",
+      "category": "熟食",
+      "summary": "博山风味肉干，收录于淄博市地标美食名单。",
+      "source_key": "ziboLandmark"
+    },
+    {
+      "county_id": "370302",
+      "name": "淄川肉烧饼",
+      "category": "面点",
+      "summary": "淄川传统面点，用面皮包裹肉馅后烤制。",
+      "source_key": "ziboLandmark"
+    },
+    {
+      "county_id": "360123",
+      "name": "宗山手工米粉",
+      "category": "地方主食",
+      "summary": "安义县黄洲镇宗山一带传承的手工米粉。",
+      "source_key": "yangyi"
+    },
+    {
+      "county_id": "120119",
+      "name": "东塔户家驴肉",
+      "category": "熟食",
+      "summary": "蓟州区的地方风味熟食，曾列入天津市大众美食库推荐名单。",
+      "source_key": "jizhou"
+    },
+    {
+      "county_id": "360203",
+      "name": "景德镇饺子粑",
+      "category": "面点",
+      "summary": "景德镇传统米制点心，用米粉做皮包馅。",
+      "source_key": "zhushan"
+    },
+    {
+      "county_id": "360203",
+      "name": "景德镇冷粉",
+      "category": "地方主食",
+      "summary": "景德镇特色粉食，珠山文旅推荐的本地小吃。",
+      "source_key": "zhushan"
+    },
+    {
+      "county_id": "360103",
+      "name": "南昌拌粉",
+      "category": "地方主食",
+      "summary": "南昌风味米粉，常和瓦罐汤搭配作早点。西湖区有相关小吃推荐。",
+      "source_key": "xihu"
+    },
+    {
+      "county_id": "360103",
+      "name": "南昌瓦罐汤",
+      "category": "风味小吃",
+      "summary": "南昌用小罐煨制的汤食，西湖区有相关小吃推荐。",
+      "source_key": "xihu"
+    },
+    {
+      "county_id": "140224",
+      "name": "灵丘苦荞凉粉",
+      "category": "风味小吃",
+      "summary": "灵丘的地方凉粉，以苦荞为原料。",
+      "source_key": "lingqiu",
+      "marker": "苦荞凉粉"
+    },
+    {
+      "county_id": "140224",
+      "name": "灵丘黄烧饼",
+      "category": "面点",
+      "summary": "灵丘的传统烧饼，列入当地文旅方案推介的地域美食。",
+      "source_key": "lingqiu",
+      "marker": "黄烧饼"
+    },
+    {
+      "county_id": "140223",
+      "name": "广灵豆腐干",
+      "category": "豆制小吃",
+      "summary": "广灵的传统豆干，其制作工艺收录于大同市非遗保护项目名录。",
+      "source_key": "guangling"
+    },
+    {
+      "county_id": "350429",
+      "name": "泰宁碧玉卷",
+      "category": "面点",
+      "summary": "泰宁的传统卷食，俗称韭菜糍，用米和韭菜等制作。",
+      "source_key": "taining",
+      "marker": "碧玉卷"
+    },
+    {
+      "county_id": "350429",
+      "name": "泰宁状元糍",
+      "category": "糕点",
+      "summary": "泰宁古城可见的地方传统糍食。",
+      "source_key": "taininglocal",
+      "marker": "状元糍"
+    },
+    {
+      "county_id": "350429",
+      "name": "泰宁暖菇包",
+      "category": "面点",
+      "summary": "泰宁古城的乡土小吃，以当地所称的暖菇入食。",
+      "source_key": "taininglocal",
+      "marker": "暖菇包"
+    },
+    {
+      "county_id": "361126",
+      "name": "弋阳年糕",
+      "category": "糕点",
+      "summary": "弋阳的地方米制年糕，列入上饶文旅寻香线路。",
+      "source_key": "shangrao"
+    },
+    {
+      "county_id": "361124",
+      "name": "铅山烫粉",
+      "category": "地方主食",
+      "summary": "铅山风味米粉，烫热后配汤食用。",
+      "source_key": "shangrao"
+    },
+    {
+      "county_id": "361124",
+      "name": "铅山灯盏粿",
+      "category": "面点",
+      "summary": "铅山的传统粿类小吃。",
+      "source_key": "shangrao"
+    },
+    {
+      "county_id": "361103",
+      "name": "广丰炒粉",
+      "category": "地方主食",
+      "summary": "上饶广丰的炒米粉小吃。",
+      "source_key": "shangrao"
+    },
+    {
+      "county_id": "330822",
+      "name": "常山贡面",
+      "category": "地方主食",
+      "summary": "常山县传承的传统面食。",
+      "source_key": "changshan"
+    },
+    {
+      "county_id": "430626",
+      "name": "平江法饼",
+      "category": "糕点",
+      "summary": "平江加义镇特色糕点，以老面发酵制成，带淡淡甜酒香。",
+      "source_key": "pingjiang",
+      "marker": "法饼"
+    },
+    {
+      "county_id": "430626",
+      "name": "平江酱干",
+      "category": "豆制小吃",
+      "summary": "平江的地方豆制熟食，列入县政府文旅推荐。",
+      "source_key": "pingjiang",
+      "marker": "酱干"
+    },
+    {
+      "county_id": "430626",
+      "name": "平江辣条",
+      "category": "风味小吃",
+      "summary": "平江的香辣休闲零食。",
+      "source_key": "pingjiang",
+      "marker": "辣条"
+    }
+  ],
+  "national": [
+    {
+      "project_id": "14644",
+      "county_id": "120101",
+      "name": "狗不理包子",
+      "category": "面点",
+      "summary": "天津老字号包子，和平区申报的相关传统制作技艺列入国家级非遗名录。"
+    },
+    {
+      "project_id": "14646",
+      "county_id": "120103",
+      "name": "桂发祥十八街麻花",
+      "category": "面点",
+      "summary": "天津传统酥脆麻花，河西区申报的相关制作技艺列入国家级非遗名录。"
+    },
+    {
+      "project_id": "23790",
+      "county_id": "330802",
+      "name": "邵永丰麻饼",
+      "category": "糕点",
+      "summary": "衢州柯城区的传统麻饼，相关制作技艺列入国家级非遗名录。"
+    },
+    {
+      "project_id": "14649",
+      "county_id": "370306",
+      "name": "周村烧饼",
+      "category": "面点",
+      "summary": "淄博周村的传统薄烧饼。"
+    }
+  ]
+}

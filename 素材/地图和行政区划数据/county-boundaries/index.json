@@ -1,0 +1,158 @@
+{
+  "source": "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403",
+  "coordinate_system": "GCJ-02",
+  "county_count": 2820,
+  "repaired_count": 207,
+  "provinces": {
+    "110000": {
+      "name": "北京市",
+      "file": "110000.geojson",
+      "county_count": 16
+    },
+    "120000": {
+      "name": "天津市",
+      "file": "120000.geojson",
+      "county_count": 16
+    },
+    "130000": {
+      "name": "河北省",
+      "file": "130000.geojson",
+      "county_count": 167
+    },
+    "140000": {
+      "name": "山西省",
+      "file": "140000.geojson",
+      "county_count": 117
+    },
+    "150000": {
+      "name": "内蒙古自治区",
+      "file": "150000.geojson",
+      "county_count": 103
+    },
+    "210000": {
+      "name": "辽宁省",
+      "file": "210000.geojson",
+      "county_count": 100
+    },
+    "220000": {
+      "name": "吉林省",
+      "file": "220000.geojson",
+      "county_count": 60
+    },
+    "230000": {
+      "name": "黑龙江省",
+      "file": "230000.geojson",
+      "county_count": 122
+    },
+    "310000": {
+      "name": "上海市",
+      "file": "310000.geojson",
+      "county_count": 16
+    },
+    "320000": {
+      "name": "江苏省",
+      "file": "320000.geojson",
+      "county_count": 95
+    },
+    "330000": {
+      "name": "浙江省",
+      "file": "330000.geojson",
+      "county_count": 90
+    },
+    "340000": {
+      "name": "安徽省",
+      "file": "340000.geojson",
+      "county_count": 104
+    },
+    "350000": {
+      "name": "福建省",
+      "file": "350000.geojson",
+      "county_count": 84
+    },
+    "360000": {
+      "name": "江西省",
+      "file": "360000.geojson",
+      "county_count": 100
+    },
+    "370000": {
+      "name": "山东省",
+      "file": "370000.geojson",
+      "county_count": 136
+    },
+    "410000": {
+      "name": "河南省",
+      "file": "410000.geojson",
+      "county_count": 157
+    },
+    "420000": {
+      "name": "湖北省",
+      "file": "420000.geojson",
+      "county_count": 103
+    },
+    "430000": {
+      "name": "湖南省",
+      "file": "430000.geojson",
+      "county_count": 122
+    },
+    "440000": {
+      "name": "广东省",
+      "file": "440000.geojson",
+      "county_count": 122
+    },
+    "450000": {
+      "name": "广西壮族自治区",
+      "file": "450000.geojson",
+      "county_count": 111
+    },
+    "500000": {
+      "name": "重庆市",
+      "file": "500000.geojson",
+      "county_count": 37
+    },
+    "510000": {
+      "name": "四川省",
+      "file": "510000.geojson",
+      "county_count": 183
+    },
+    "520000": {
+      "name": "贵州省",
+      "file": "520000.geojson",
+      "county_count": 88
+    },
+    "530000": {
+      "name": "云南省",
+      "file": "530000.geojson",
+      "county_count": 129
+    },
+    "540000": {
+      "name": "西藏自治区",
+      "file": "540000.geojson",
+      "county_count": 74
+    },
+    "610000": {
+      "name": "陕西省",
+      "file": "610000.geojson",
+      "county_count": 107
+    },
+    "620000": {
+      "name": "甘肃省",
+      "file": "620000.geojson",
+      "county_count": 86
+    },
+    "630000": {
+      "name": "青海省",
+      "file": "630000.geojson",
+      "county_count": 45
+    },
+    "640000": {
+      "name": "宁夏回族自治区",
+      "file": "640000.geojson",
+      "county_count": 22
+    },
+    "650000": {
+      "name": "新疆维吾尔自治区",
+      "file": "650000.geojson",
+      "county_count": 108
+    }
+  }
+}

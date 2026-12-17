@@ -1,0 +1,4256 @@
+{
+  "coverage": 402,
+  "stats": {
+    "verified_encyclopedia": 394,
+    "existing_sample": 2,
+    "local_overview": 6
+  },
+  "updated_at": "2026-11-30T20:46:38+08:00",
+  "counties": {
+    "110101": {
+      "name": "东城区",
+      "description": "东城区位于北京市东部。可以从「中山公园」和「地坛」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/places/beijing-zhongshan-park/",
+        "https://www.atlasofchina.com/places/beijing-temple-of-earth/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110102": {
+      "name": "西城区",
+      "description": "西城区位于北京市西部。当地游览点包括「北京动物园」和「北京天文馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/places/beijing-zoo/",
+        "https://www.atlasofchina.com/#place=beijing-planetarium",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110105": {
+      "name": "朝阳区",
+      "description": "朝阳区是北京市下辖的市辖区。可以从「北京欢乐谷」和「中国紫檀博物馆」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%98%B3%E5%8C%BA",
+        "https://www.atlasofchina.com/places/chaoyang-happy-valley-beijing/",
+        "https://www.atlasofchina.com/#place=chaoyang-china-red-sandalwood-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110106": {
+      "name": "丰台区",
+      "description": "丰台区是北京市下辖的市辖区。可以从「中国园林博物馆」和「世界花卉大观园」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B0%E5%8F%B0%E5%8C%BA",
+        "https://www.atlasofchina.com/places/fengtai-museum-of-chinese-gardens/",
+        "https://www.atlasofchina.com/#place=fengtai-world-flower-garden",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110107": {
+      "name": "石景山区",
+      "description": "石景山区位于北京市西部。当地游览点包括「八大处」和「石景山游乐园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%99%AF%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/places/shijingshan-badachu/",
+        "https://www.atlasofchina.com/#place=shijingshan-amusement-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110108": {
+      "name": "海淀区",
+      "description": "海淀区位于北京市西北部。当地游览点包括「凤凰岭」和「中央广播电视塔」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%B7%80%E5%8C%BA",
+        "https://www.atlasofchina.com/places/haidian-fenghuangling/",
+        "https://www.atlasofchina.com/#place=haidian-central-radio-tv-tower",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110109": {
+      "name": "门头沟区",
+      "description": "门头沟区是北京市下辖的市辖区。可以从「戒台寺」和「八奇洞」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%B4%E6%B2%9F%E5%8C%BA",
+        "https://www.atlasofchina.com/places/mentougou-jietai-temple/",
+        "https://www.atlasofchina.com/#place=mentougou-baqi-cave",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110111": {
+      "name": "房山区",
+      "description": "房山区是北京市下辖的市辖区。可以从「云居寺」和「十渡」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%88%BF%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/places/fangshan-yunju-temple/",
+        "https://www.atlasofchina.com/places/fangshan-shidu/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110112": {
+      "name": "通州区",
+      "description": "通州区位于北京市东南部。当地游览点包括「通州大运河」和「韩美林艺术馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%B7%9E%E5%8C%BA",
+        "https://www.atlasofchina.com/places/tongzhou-grand-canal/",
+        "https://www.atlasofchina.com/#place=tongzhou-han-meilin-art-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110113": {
+      "name": "顺义区",
+      "description": "顺义区位于北京市东北部。当地游览点包括「顺义奥林匹克水上公园」和「北京国际鲜花港」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A1%BA%E4%B9%89%E5%8C%BA",
+        "https://www.atlasofchina.com/places/shunyi-olympic-water-park/",
+        "https://www.atlasofchina.com/#place=shunyi-international-flower-port",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110114": {
+      "name": "昌平区",
+      "description": "昌平区是北京市下辖的市辖区。当地游览点包括「居庸关」和「乐多港假日广场」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%98%8C%E5%B9%B3%E5%8C%BA",
+        "https://www.atlasofchina.com/places/changping-juyong-pass/",
+        "https://www.atlasofchina.com/#place=changping-leduogang",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110115": {
+      "name": "大兴区",
+      "description": "大兴区是北京市下辖的市辖区。可以从「北京野生动物园」和「中国印刷博物馆」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%85%B4%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=daxing-beijing-wildlife-park",
+        "https://www.atlasofchina.com/places/beijing-china-printing-museum/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110116": {
+      "name": "怀柔区",
+      "description": "怀柔区是北京市下辖的市辖区。当地游览点包括「红螺寺」和「雁栖湖」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%80%80%E6%9F%94%E5%8C%BA",
+        "https://www.atlasofchina.com/places/huairou-hongluo-temple/",
+        "https://www.atlasofchina.com/places/huairou-yanqi-lake/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110117": {
+      "name": "平谷区",
+      "description": "平谷区是北京市下辖的市辖区。可以从「丫髻山」和「京东大峡谷」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%B3%E8%B0%B7%E5%8C%BA",
+        "https://www.atlasofchina.com/places/pinggu-yaji-mountain/",
+        "https://www.atlasofchina.com/#place=pinggu-jingdong-grand-canyon",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110118": {
+      "name": "密云区",
+      "description": "密云区位于北京市东北部。当地游览点包括「仙居谷」和「张裕爱斐堡酒庄」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AF%86%E4%BA%91%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=miyun-xianju-valley",
+        "https://www.atlasofchina.com/#place=miyun-changyu-afip-chateau",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "110119": {
+      "name": "延庆区",
+      "description": "延庆区是北京市下辖的市辖区。可以从「野鸭湖国家湿地公园」和「北京世园公园」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BB%B6%E5%BA%86%E5%8C%BA",
+        "https://www.atlasofchina.com/places/yanqing-yeya-lake-wetland-park/",
+        "https://www.atlasofchina.com/#place=yanqing-beijing-expo-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120101": {
+      "name": "和平区",
+      "description": "和平区是天津市下辖的市辖区。当地游览点包括「金街」和「劝业场」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%92%8C%E5%B9%B3%E5%8C%BA_%28%E5%A4%A9%E6%B4%A5%E5%B8%82%29",
+        "https://www.atlasofchina.com/#place=heping-jinjie-pedestrian-street",
+        "https://www.atlasofchina.com/places/heping-quanyechang/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120102": {
+      "name": "河东区",
+      "description": "河东区是天津市下辖的市辖区。当地有「天妃宫遗址」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B2%B3%E4%B8%9C%E5%8C%BA_%28%E5%A4%A9%E6%B4%A5%E5%B8%82%29",
+        "https://www.atlasofchina.com/places/tianjin-tianfei-palace-ruins/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120103": {
+      "name": "河西区",
+      "description": "河西区是天津市下辖的市辖区。可以从「天塔湖」和「天津工商学院主楼旧址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B2%B3%E8%A5%BF%E5%8C%BA",
+        "https://www.atlasofchina.com/places/hexi-tianta-lake/",
+        "https://www.atlasofchina.com/places/hexi-tianjin-college-of-industry-and-commerce/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120104": {
+      "name": "南开区",
+      "description": "南开区是天津市下辖的市辖区。可以从「周恩来邓颖超纪念馆」和「水上公园」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%BC%80%E5%8C%BA",
+        "https://www.atlasofchina.com/places/nankai-zhou-enlai-deng-yingchao-memorial/",
+        "https://www.atlasofchina.com/#place=nankai-water-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120105": {
+      "name": "河北区",
+      "description": "河北区是天津市下辖的市辖区。当地游览点包括「大悲禅院」和「望海楼教堂」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8C%97%E5%8C%BA",
+        "https://www.atlasofchina.com/places/tianjin-dabei-chan-monastery/",
+        "https://www.atlasofchina.com/places/tianjin-wanghailou-church/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120106": {
+      "name": "红桥区",
+      "description": "红桥区是天津市下辖的市辖区。可以从「平津战役纪念馆」和「北洋大学堂旧址」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%A1%A5%E5%8C%BA",
+        "https://www.atlasofchina.com/places/tianjin-pingjin-campaign-memorial-hall/",
+        "https://www.atlasofchina.com/#place=tianjin-peiyang-university-site",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120110": {
+      "name": "东丽区",
+      "description": "东丽区是天津市下辖的市辖区。可以从「天津欢乐谷」和「观湖城堡温泉」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E4%B8%BD%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=tianjin-happy-valley",
+        "https://www.atlasofchina.com/#place=tianjin-guanhu-castle-hot-springs",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120111": {
+      "name": "西青区",
+      "description": "西青区是天津市下辖的市辖区。当地游览点包括「天津热带植物观光园」和「杨柳青庄园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%9D%92%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=tianjin-tropical-plant-garden",
+        "https://www.atlasofchina.com/#place=tianjin-yangliuqing-manor",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120112": {
+      "name": "津南区",
+      "description": "津南区位于天津市东南部。当地游览点有「米立方水上乐园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B4%A5%E5%8D%97%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jinnan-milifang-water-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120113": {
+      "name": "北辰区",
+      "description": "北辰区是天津市下辖的市辖区。当地游览点有「天士力大健康城」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8C%97%E8%BE%B0%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=tianjin-tasly-health-city",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120114": {
+      "name": "武清区",
+      "description": "武清区是天津市下辖的市辖区。当地有「南湖绿博园」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B8%85%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuqing-nanhu-green-expo-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120115": {
+      "name": "宝坻区",
+      "description": "宝坻区位于天津市北部。当地游览点有「小辛码头村」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%9D%E5%9D%BB%E5%8C%BA",
+        "https://zhuanti.mct.gov.cn/dhxlsfn2022/tianjin/detail/2397.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120116": {
+      "name": "滨海新区",
+      "description": "滨海新区位于天津市东部。当地游览点包括「天津方特欢乐世界」和「天津极地海洋公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=tianjin-fantawild",
+        "https://www.atlasofchina.com/#place=tianjin-polar-ocean-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120117": {
+      "name": "宁河区",
+      "description": "宁河区位于天津市东北部。当地有「天尊阁」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%81%E6%B2%B3%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=ninghe-tianzun-pavilion",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120118": {
+      "name": "静海区",
+      "description": "静海区位于天津市西南部。可以从「仁爱团泊湖国际休闲博览园」和「光合谷」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%99%E6%B5%B7%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jinghai-tuanbo-lake-leisure-park",
+        "https://www.atlasofchina.com/#place=jinghai-guanghegu",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "120119": {
+      "name": "蓟州区",
+      "description": "蓟州位于天津北部。盘山适合沿山路看古塔和山景，黄崖关长城可以看关城和山脊上的城墙。",
+      "sources": [
+        "https://www.tj.gov.cn/sy/zwdt/gqdt/202609/t20260918_7377074.html",
+        "https://www.tj.gov.cn/sq/yztj/jqjs/202005/t20200520_2467998.html"
+      ],
+      "source_kind": "existing_sample"
+    },
+    "130102": {
+      "name": "长安区",
+      "description": "长安区是河北省石家庄市下辖的市辖区。当地游览点包括「勒泰中心」和「东垣古城遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%AE%89%E5%8C%BA_%28%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%29",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130104": {
+      "name": "桥西区",
+      "description": "桥西区是河北省石家庄市下辖的市辖区。当地有「华北军区烈士陵园」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A1%A5%E8%A5%BF%E5%8C%BA_%28%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%29",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130105": {
+      "name": "新华区",
+      "description": "新华区是河北省石家庄市下辖的市辖区。可以从「中国人民银行总行旧址」和「毗卢寺」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8D%8E%E5%8C%BA_%28%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%29",
+        "https://www.atlasofchina.com/places/shijiazhuang-pboc-former-headquarters/",
+        "https://www.atlasofchina.com/#place=shijiazhuang-pilu-temple",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130107": {
+      "name": "井陉矿区",
+      "description": "井陉矿区是河北省石家庄市下辖的市辖区。当地游览点包括「正丰矿·段家楼沉浸乐园」和「清凉山景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BA%95%E9%99%89%E7%9F%BF%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130108": {
+      "name": "裕华区",
+      "description": "裕华区是河北省石家庄市下辖的市辖区。当地有「天山海世界」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A3%95%E5%8D%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=shijiazhuang-tianshan-sea-world",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130109": {
+      "name": "藁城区",
+      "description": "藁城区是河北省石家庄市下辖的市辖区。当地有「国御温泉度假小镇」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%97%81%E5%9F%8E%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130110": {
+      "name": "鹿泉区",
+      "description": "鹿泉区是河北省石家庄市下辖的市辖区。当地游览点包括「抱犊寨风景区」和「石家庄市君乐宝乳业工业旅游区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B3%89%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130111": {
+      "name": "栾城区",
+      "description": "栾城区是河北省石家庄市下辖的市辖区。当地有「三苏祖籍文化博物馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A0%BE%E5%9F%8E%E5%8C%BA",
+        "https://wenwu.hebei.gov.cn/system/2026/03/30/030379400.shtml",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130121": {
+      "name": "井陉县",
+      "description": "井陉县隶属河北省石家庄市。当地游览点包括「苍岩山景区」和「于家石头村」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BA%95%E9%99%89%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130123": {
+      "name": "正定县",
+      "description": "正定县隶属河北省石家庄市，位于河北省西南部。当地游览点包括「正定荣国府」和「正定隆兴寺」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A3%E5%AE%9A%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130125": {
+      "name": "行唐县",
+      "description": "行唐县隶属河北省石家庄市。当地有「牛王寨风景区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A1%8C%E5%94%90%E5%8E%BF",
+        "https://gs.ctrip.com/html5/you/sight/xingtang2534/5716017.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130126": {
+      "name": "灵寿县",
+      "description": "灵寿县位于河北省石家庄市西北部。可以从「五岳寨风景区」和「漫山花溪谷」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%81%B5%E5%AF%BF%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130127": {
+      "name": "高邑县",
+      "description": "高邑县隶属河北省石家庄市。当地有「赵南星祠堂」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%82%91%E5%8E%BF",
+        "https://www.gyx.gov.cn/columns/9fe9f395-e1da-40b5-9382-a9fd83321c4d/index.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130128": {
+      "name": "深泽县",
+      "description": "深泽县隶属河北省石家庄市，位于河北省中部偏西。当地有「北极台」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B7%B1%E6%B3%BD%E5%8E%BF",
+        "https://www.xiongan.gov.cn/2024-07/12/c_1212379963.htm",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130129": {
+      "name": "赞皇县",
+      "description": "赞皇县隶属河北省石家庄市，位于河北省西南部。可以从「棋盘山景区」和「石家庄嶂石岩风景名胜区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B5%9E%E7%9A%87%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130130": {
+      "name": "无极县",
+      "description": "无极县隶属河北省石家庄市。当地游览点有「无极甄氏墓群」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%97%A0%E6%9E%81%E5%8E%BF",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130131": {
+      "name": "平山县",
+      "description": "平山县隶属河北省石家庄市，位于河北省西部。当地游览点包括「西柏坡景区」和「东方巨龟苑」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%B1%B1%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130132": {
+      "name": "元氏县",
+      "description": "元氏县隶属河北省石家庄市。可以从「封龙山石窟」和「开化寺塔」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%85%83%E6%B0%8F%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yuanshi-fenglongshan-grottoes",
+        "https://www.atlasofchina.com/#place=yuanshi-kaihua-temple-pagoda",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130133": {
+      "name": "赵县",
+      "description": "赵县隶属河北省石家庄市。当地游览点包括「赵州桥景区」和「赵州陀罗尼经幢」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B5%B5%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.zhaoxian.gov.cn/columns/7558c04f-250e-4c72-a91c-425e1b5a8a17/202306/26/48f843f1-c5fb-42bb-86e9-6566f97347ce.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130181": {
+      "name": "辛集市",
+      "description": "辛集市是河北省石家庄市下辖的县级市。当地游览点包括「国际皮革城」和「皮都工匠坊」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%BE%9B%E9%9B%86%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130183": {
+      "name": "晋州市",
+      "description": "晋州市位于河北省石家庄市东部。当地游览点有「周家庄农业特色观光园」。",
+      "sources": [
+        "https://www.sjz.gov.cn/attachments/1/202506/25/%E7%9F%B3%E6%94%BF%E5%8F%91%E3%80%942025%E3%80%958%E5%8F%B720250625173243200.pdf",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "local_overview"
+    },
+    "130184": {
+      "name": "新乐市",
+      "description": "新乐市是河北省石家庄市下辖的县级市。当地游览点包括「伏羲台景区」和「伏羲台遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%B0%E4%B9%90%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/places/xinle-fuxi-terrace/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130202": {
+      "name": "路南区",
+      "description": "路南区是河北省唐山市下辖的市辖区。可以从「唐山市南湖·开滦旅游景区」和「唐山市科技馆」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%8D%97%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130203": {
+      "name": "路北区",
+      "description": "路北区隶属河北省唐山市，位于河北省东部。可以从「唐山启新水泥工业博物馆」和「唐山工业博物馆」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%8C%97%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130204": {
+      "name": "古冶区",
+      "description": "古冶区是河北省唐山市下辖的市辖区。当地有「金山森林公园」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%86%B6%E5%8C%BA",
+        "https://visitcn.com.cn/zh/provinces/hebei/tangshan/tangshan-guye",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130205": {
+      "name": "开平区",
+      "description": "开平区是河北省唐山市下辖的市辖区。当地有「唐山花海南区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BC%80%E5%B9%B3%E5%8C%BA",
+        "https://you.ctrip.com/sight/tangshan200/145715583.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130207": {
+      "name": "丰南区",
+      "description": "丰南区是河北省唐山市下辖的市辖区。当地游览点包括「河头老街景区」和「施尔得美食文化园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B1%90%E5%8D%97%E5%8D%80",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130208": {
+      "name": "丰润区",
+      "description": "丰润区是河北省唐山市下辖的市辖区。可以从「丰润区京东龙泉谷旅游景区」和「丰润区山缘生态庄园景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B0%E6%B6%A6%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130209": {
+      "name": "曹妃甸区",
+      "description": "曹妃甸区是河北省唐山市下辖的市辖区。当地游览点包括「曹妃甸湿地景区」和「曹妃区妈祖文化旅游区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9B%B9%E5%A6%83%E7%94%B8%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130224": {
+      "name": "滦南县",
+      "description": "滦南县隶属河北省唐山市，位于河北省东部。当地游览点包括「滦南北河文化旅游区」和「蒙牛乳业（滦南）工业旅游景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BB%A6%E5%8D%97%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130225": {
+      "name": "乐亭县",
+      "description": "乐亭县隶属河北省唐山市。可以从「乐亭县李大钊纪念馆及故居」和「月坨岛」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B9%90%E4%BA%AD%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=laoting-yuetuo-island",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130227": {
+      "name": "迁西县",
+      "description": "迁西县隶属河北省唐山市，位于河北省东部。可以从「迁西县凤凰山景区」和「迁西县景忠山旅游区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%BF%81%E8%A5%BF%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130229": {
+      "name": "玉田县",
+      "description": "玉田县隶属河北省唐山市，位于河北省东部。当地游览点包括「玉田县净觉寺景区」和「玉田敬天岭旅游养老度假区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%8E%89%E7%94%B0%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130281": {
+      "name": "遵化市",
+      "description": "遵化市是河北省唐山市下辖的县级市。当地游览点包括「清东陵」和「遵化尚禾源旅游景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%81%B5%E5%8C%96%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130283": {
+      "name": "迁安市",
+      "description": "迁安市是河北省唐山市下辖的县级市。可以从「迁安市山叶口景区」和「迁安市白羊峪长城旅游区」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%BF%81%E5%AE%89%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130284": {
+      "name": "滦州市",
+      "description": "滦州市隶属河北省唐山市，位于河北省东部。可以从「滦州古城景区」和「滦州市青龙山景区」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BB%A6%E5%B7%9E%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130302": {
+      "name": "海港区",
+      "description": "海港区地处河北省秦皇岛市主城区。当地游览点包括「新澳海底世界」和「秦皇岛港口工业旅游区」。",
+      "sources": [
+        "https://www.hebzx.gov.cn/system/2025/08/19/030355047.shtml",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "local_overview"
+    },
+    "130303": {
+      "name": "山海关区",
+      "description": "山海关区是河北省秦皇岛市下辖的市辖区。当地游览点包括「山海关景区」和「乐岛海洋王国」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E5%85%B3%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130304": {
+      "name": "北戴河区",
+      "description": "北戴河区是河北省秦皇岛市下辖的市辖区。当地游览点包括「碧螺塔海上酒吧公园」和「秦皇岛野生动物园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%88%B4%E6%B2%B3%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130306": {
+      "name": "抚宁区",
+      "description": "抚宁区是河北省秦皇岛市下辖的市辖区。当地游览点包括「河北省秦皇岛市抚宁区冰塘峪长城风情大峡谷景区」和「秦皇岛市南戴河国际娱乐中心」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%8A%9A%E5%AE%81%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130321": {
+      "name": "青龙满族自治县",
+      "description": "青龙满族自治县隶属河北省秦皇岛市，位于河北省东北部。当地有「祖山景区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E9%BE%99%E6%BB%A1%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130322": {
+      "name": "昌黎县",
+      "description": "昌黎县位于河北省秦皇岛市西部。当地游览点包括「华夏庄园景区」和「昌黎县旅游滑沙活动中心」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%98%8C%E9%BB%8E%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130324": {
+      "name": "卢龙县",
+      "description": "卢龙县隶属河北省秦皇岛市。可以从「左右山谷景区」和「棋盘山景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%A2%E9%BE%99%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130524": {
+      "name": "柏乡县",
+      "description": "柏乡县隶属河北省邢台市，位于河北省南部。当地游览点有「汉牡丹园景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9F%8F%E4%B9%A1%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130525": {
+      "name": "隆尧县",
+      "description": "隆尧县隶属河北省邢台市。当地游览点包括「今麦郎食品小镇」和「隆尧唐祖陵」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9A%86%E5%B0%A7%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=longyao-tang-ancestors-mausoleum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130528": {
+      "name": "宁晋县",
+      "description": "宁晋县隶属河北省邢台市，位于河北省南部。当地游览点包括「泥坑酒文化旅游产业园」和「童泰文化旅游产业园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%81%E6%99%8B%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130529": {
+      "name": "巨鹿县",
+      "description": "巨鹿县隶属河北省邢台市。当地游览点包括「洪溢河景观区」和「老漳河农业休闲园区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B7%A8%E9%B9%BF%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130530": {
+      "name": "新河县",
+      "description": "新河县隶属河北省邢台市，位于河北省南部。当地有「董振堂纪念馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B2%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130531": {
+      "name": "广宗县",
+      "description": "广宗县隶属河北省邢台市。当地游览点有「南寺郭葡萄风情小镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%AE%97%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130532": {
+      "name": "平乡县",
+      "description": "平乡县隶属河北省邢台市。当地有「平乡文庙大成殿」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%B3%E4%B9%A1%E5%8E%BF",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130533": {
+      "name": "威县",
+      "description": "威县隶属河北省邢台市，位于河北省南部。当地游览点包括「义和团纪念馆」和「君乐宝观光体验园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130534": {
+      "name": "清河县",
+      "description": "清河县位于河北省邢台市东部。当地游览点包括「羊绒小镇」和「七彩运河主题文化景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%B2%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130535": {
+      "name": "临西县",
+      "description": "临西县位于河北省邢台市东部。当地游览点包括「万和宫」和「玉兰文化小镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B4%E8%A5%BF%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130581": {
+      "name": "南宫市",
+      "description": "南宫市隶属河北省邢台市，位于河北省南部。当地游览点包括「冀南区烈士陵园」和「南宫湖文化旅游景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%AB%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130602": {
+      "name": "竞秀区",
+      "description": "竞秀区是河北省保定市下辖的市辖区。当地游览点包括「古镇大激店旅游区」和「保定宴饮食博物馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%AB%9E%E7%A7%80%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=baoding-banquet-food-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130606": {
+      "name": "莲池区",
+      "description": "莲池区是河北省保定市下辖的市辖区。可以从「直隶总督署博物馆」和「古莲花池」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8E%B2%E6%B1%A0%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130607": {
+      "name": "满城区",
+      "description": "满城区隶属河北省保定市，位于河北省中部偏西。当地游览点包括「满城汉墓景区」和「天香工业游景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BB%A1%E5%9F%8E%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130608": {
+      "name": "清苑区",
+      "description": "清苑区隶属河北省保定市，位于河北省中部。可以从「冉庄地道战遗址」和「清苑古城香文化体验馆展厅」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B8%85%E8%8B%91%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130609": {
+      "name": "徐水区",
+      "description": "徐水区是河北省保定市下辖的市辖区。当地游览点包括「刘伶醉景区」和「卓正神农现代农业示范园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BE%90%E6%B0%B4%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130623": {
+      "name": "涞水县",
+      "description": "涞水县隶属河北省保定市，位于河北省中部偏西。当地游览点包括「野三坡景区」和「鱼谷洞景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B6%9E%E6%B0%B4%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130624": {
+      "name": "阜平县",
+      "description": "阜平县隶属河北省保定市。可以从「晋察冀边区革命纪念馆」和「阜平县云花溪谷景区」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%98%9C%E5%B9%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130626": {
+      "name": "定兴县",
+      "description": "定兴县隶属河北省保定市，位于河北省中部。当地游览点包括「昌利农业示范园景区」和「慈云阁」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%9A%E5%85%B4%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=dingxing-ciyun-pavilion",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130627": {
+      "name": "唐县",
+      "description": "唐县隶属河北省保定市。可以从「唐县潭瀑峡景区」和「唐县华峪山庄」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%94%90%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130628": {
+      "name": "高阳县",
+      "description": "高阳县隶属河北省保定市。当地有「布里留法工艺学校旧址」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%98%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130629": {
+      "name": "容城县",
+      "description": "容城县隶属河北省保定市。当地游览点包括「郊野公园」和「保府酒文化园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%B9%E5%9F%8E%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130630": {
+      "name": "涞源县",
+      "description": "涞源县隶属河北省保定市，位于河北省西部。可以从「白石山景区」和「七山旅游景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B6%9E%E6%BA%90%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130631": {
+      "name": "望都县",
+      "description": "望都县隶属河北省保定市，位于河北省中部偏西。当地游览点包括「台湾农业工园景区」和「尧母文化园景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9C%9B%E9%83%BD%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130632": {
+      "name": "安新县",
+      "description": "安新县隶属河北省保定市。当地游览点有「白洋淀景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%96%B0%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130633": {
+      "name": "易县",
+      "description": "易县隶属河北省保定市，位于河北省中部偏西。当地游览点包括「清西陵景区」和「易县狼牙山风景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%98%93%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130634": {
+      "name": "曲阳县",
+      "description": "曲阳县隶属河北省保定市，位于河北省西部。当地游览点包括「曲阳北岳庙景区」和「虎山风景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9B%B2%E9%98%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130635": {
+      "name": "蠡县",
+      "description": "蠡县位于河北省保定市南部。当地有「蠡县博物馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A0%A1%E5%8E%BF",
+        "https://wenwu.hebei.gov.cn/system/2023/09/27/030253914.shtml",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130636": {
+      "name": "顺平县",
+      "description": "顺平县隶属河北省保定市，位于河北省中部偏西。当地游览点包括「腰山王氏庄园」和「顺平三妙峰景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A1%BA%E5%B9%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130637": {
+      "name": "博野县",
+      "description": "博野县隶属河北省保定市。当地有「解村兴国寺塔」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%87%8E%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=boye-jiecun-xingguo-temple-pagoda",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130638": {
+      "name": "雄县",
+      "description": "雄县隶属河北省保定市。当地有「宋辽边关地道」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9B%84%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130681": {
+      "name": "涿州市",
+      "description": "涿州市隶属河北省保定市，地处华北平原。当地游览点包括「永济桥景区」和「京作壹号酒庄」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B6%BF%E5%B7%9E%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130682": {
+      "name": "定州市",
+      "description": "定州市是河北省保定市下辖的县级市。当地游览点包括「定州开元寺塔」和「定州文庙」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%9A%E5%B7%9E%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130683": {
+      "name": "安国市",
+      "description": "安国市是河北省保定市下辖的县级市。当地游览点包括「中药都药博园」和「华海·中央步行街」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%9B%BD%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130684": {
+      "name": "高碑店市",
+      "description": "高碑店市位于河北省保定市北部。当地游览点包括「绿建科技工业旅游景区」和「开善寺」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%AB%98%E7%A2%91%E5%BA%97%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/places/gaobeidian-kaishan-temple/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130702": {
+      "name": "桥东区",
+      "description": "桥东区是河北省张家口市下辖的市辖区。当地游览点包括「工业文化主题公园」和「张家口航空科技体验馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A1%A5%E4%B8%9C%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130703": {
+      "name": "桥西区",
+      "description": "桥西区是河北省张家口市下辖的市辖区。可以从「大境门景区」和「安家沟生态旅游区」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A1%A5%E8%A5%BF%E5%8C%BA_%28%E5%BC%A0%E5%AE%B6%E5%8F%A3%E5%B8%82%29",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130705": {
+      "name": "宣化区",
+      "description": "宣化区是河北省张家口市下辖的市辖区。当地游览点包括「桑干河大峡谷·飞瀑峡景区」和「京西葡都」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%A3%E5%8C%96%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130706": {
+      "name": "下花园区",
+      "description": "下花园区是河北省张家口市下辖的市辖区。当地游览点包括「鸡鸣山风景旅游区」和「下花园天马台景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%8B%E8%8A%B1%E5%9B%AD%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130708": {
+      "name": "万全区",
+      "description": "万全区隶属河北省张家口市，位于河北省西北部。当地游览点包括「九龙峪景区」和「杏花沟景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%85%A8%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130709": {
+      "name": "崇礼区",
+      "description": "崇礼区位于河北省张家口市北部。当地游览点包括「万龙滑雪场景区」和「云顶滑雪公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A4%BC%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130726": {
+      "name": "蔚县",
+      "description": "蔚县隶属河北省张家口市。可以从「小五台·金河景区」和「小五台·辉川景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%94%9A%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130727": {
+      "name": "阳原县",
+      "description": "阳原县位于河北省张家口市西南部。当地游览点包括「泥河湾国家考古遗址公园景区」和「阳原国际裘皮城景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%98%B3%E5%8E%9F%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130728": {
+      "name": "怀安县",
+      "description": "怀安县隶属河北省张家口市，位于河北省西北部。当地游览点包括「碹窑生态农庄」和「昭化寺」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%80%80%E5%AE%89%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/places/huaian-zhaohua-temple/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130730": {
+      "name": "怀来县",
+      "description": "怀来县隶属河北省张家口市。当地游览点包括「官厅水库国家湿地公园景区」和「沙城酒文化博览园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%80%80%E6%9D%A5%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130731": {
+      "name": "涿鹿县",
+      "description": "涿鹿县隶属河北省张家口市。当地游览点包括「黄帝城遗址文化旅游区」和「溪源乡村旅游景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B6%BF%E9%B9%BF%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130732": {
+      "name": "赤城县",
+      "description": "赤城县位于河北省张家口市东北部。可以从「赤城温泉度假村景区」和「重光塔」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B5%A4%E5%9F%8E%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=chicheng-longguan-chongguang-pagoda",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130802": {
+      "name": "双桥区",
+      "description": "双桥区是河北省承德市下辖的市辖区。可以从「避暑山庄及周围寺庙景区」和「磬锤峰森林公园景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8F%8C%E6%A1%A5%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130803": {
+      "name": "双滦区",
+      "description": "双滦区是河北省承德市下辖的市辖区。当地游览点包括「双塔山景区」和「鼎盛文化产业园景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8F%8C%E6%BB%A6%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130804": {
+      "name": "鹰手营子矿区",
+      "description": "鹰手营子矿区是河北省承德市下辖的市辖区。当地游览点有「四方洞遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%B9%B0%E6%89%8B%E8%90%A5%E5%AD%90%E7%9F%BF%E5%8C%BA",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130821": {
+      "name": "承德县",
+      "description": "承德县隶属河北省承德市，位于河北省北部。当地游览点包括「唐家湾景区」和「板城酒博园景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%89%BF%E5%BE%B7%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130822": {
+      "name": "兴隆县",
+      "description": "兴隆县隶属河北省承德市。可以从「兴隆山景区」和「兴隆溶洞景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%85%B4%E9%9A%86%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130824": {
+      "name": "滦平县",
+      "description": "滦平县隶属河北省承德市，位于河北省北部。可以从「金山岭长城景区」和「热河中药花海小镇景区」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BB%A6%E5%B9%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130825": {
+      "name": "隆化县",
+      "description": "隆化县隶属河北省承德市，位于河北省北部。可以从「董存瑞纪念馆」和「小滦河湿地公园景区」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9A%86%E5%8C%96%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130826": {
+      "name": "丰宁满族自治县",
+      "description": "丰宁满族自治县隶属河北省承德市。当地游览点包括「七彩森林」和「中国马镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B0%E5%AE%81%E6%BB%A1%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=fengning-qicai-forest",
+        "https://www.atlasofchina.com/#place=fengning-china-horse-town",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130827": {
+      "name": "宽城满族自治县",
+      "description": "宽城满族自治县隶属河北省承德市，位于河北省东北部。当地有「蟠龙湖」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%BD%E5%9F%8E%E6%BB%A1%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=kuancheng-panlong-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130881": {
+      "name": "平泉市",
+      "description": "平泉市是河北省承德市下辖的县级市。当地游览点包括「山庄老酒文化产业园景区」和「泽州园景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B3%89%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130902": {
+      "name": "新华区",
+      "description": "新华区是河北省沧州市下辖的市辖区。当地游览点有「沧州动物园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8D%8E%E5%8C%BA_%28%E6%B2%A7%E5%B7%9E%E5%B8%82%29",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130903": {
+      "name": "运河区",
+      "description": "运河区是河北省沧州市下辖的市辖区。当地游览点包括「沧州博物馆」和「南川老街」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%BF%90%E6%B2%B3%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130921": {
+      "name": "沧县",
+      "description": "沧县隶属河北省沧州市，位于河北省东南部。当地游览点包括「捷地分洪设施景区」和「纪晓岚文化园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B2%A7%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130922": {
+      "name": "青县",
+      "description": "青县隶属河北省沧州市。当地游览点包括「青县司马庄景区」和「马厂炮台」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=qingxian-machang-battery",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130923": {
+      "name": "东光县",
+      "description": "东光县隶属河北省沧州市。当地游览点有「东光铁佛寺」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%85%89%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130924": {
+      "name": "海兴县",
+      "description": "海兴县隶属河北省沧州市，位于河北省东南部。当地有「小山火山地质公园」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%85%B4%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130925": {
+      "name": "盐山县",
+      "description": "盐山县隶属河北省沧州市，位于河北省东南部。当地游览点有「千童东渡遗址公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%9B%90%E5%B1%B1%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130926": {
+      "name": "肃宁县",
+      "description": "肃宁县隶属河北省沧州市，位于河北省中部偏南。当地游览点包括「肃宁裘皮工业旅游区」和「武垣城址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%82%83%E5%AE%81%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130927": {
+      "name": "南皮县",
+      "description": "南皮县位于河北省沧州市东南部。当地有「南皮县博物馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://www.nanpitushuguan.com/sys-nd/144.html",
+        "https://wenwu.hebei.gov.cn/system/2023/09/27/030253888.shtml",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "local_overview"
+    },
+    "130928": {
+      "name": "吴桥县",
+      "description": "吴桥县隶属河北省沧州市。当地游览点包括「吴桥杂技大世界」和「吴桥酒章文创园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%90%B4%E6%A1%A5%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130929": {
+      "name": "献县",
+      "description": "献县隶属河北省沧州市，位于河北省中部偏南。当地游览点包括「献县滹沱河故道单桥风景区」和「献王文化酒庄」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%8C%AE%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130930": {
+      "name": "孟村回族自治县",
+      "description": "孟村回族自治县隶属河北省沧州市。当地游览点有「八极拳展演馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%9D%91%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF",
+        "https://mw.hebei.gov.cn/system/2023/12/25/030269834.shtml",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130981": {
+      "name": "泊头市",
+      "description": "泊头市位于河北省沧州市东南部。当地游览点包括「泊头三井·大运河酒文化产业园」和「泊头清真寺」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B3%8A%E5%A4%B4%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130982": {
+      "name": "任丘市",
+      "description": "任丘市位于河北省沧州市西北部。当地游览点包括「任丘彩灯田园景区」和「三各庄遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BB%BB%E4%B8%98%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130983": {
+      "name": "黄骅市",
+      "description": "黄骅市位于河北省沧州市东部。当地游览点包括「鑫海石油化工文化园」和「黄骅市烈士陵园红色旅游景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%AA%85%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "130984": {
+      "name": "河间市",
+      "description": "河间市是河北省沧州市下辖的县级市。当地游览点包括「河间府署」和「光明戏院」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B2%B3%E9%97%B4%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=hejian-guangming-theatre",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131002": {
+      "name": "安次区",
+      "description": "安次区是河北省廊坊市下辖的市辖区。当地游览点有「第什里风筝小镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%AC%A1%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131003": {
+      "name": "广阳区",
+      "description": "广阳区是河北省廊坊市下辖的市辖区。当地游览点包括「长征现代农业创意产业园」和「新绎七修酒店」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%BF%E9%98%B3%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://www.atlasofchina.com/#place=langfang-xinyi-qixiu-hotel",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131022": {
+      "name": "固安县",
+      "description": "固安县隶属河北省廊坊市，位于河北省中部。当地游览点包括「兴安湖生态运动公园」和「刘凌沧郭慕熙艺术馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%9B%BA%E5%AE%89%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131023": {
+      "name": "永清县",
+      "description": "永清县隶属河北省廊坊市。当地游览点包括「燕南春酒文化博览园景区」和「云裳小镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B0%B8%E6%B8%85%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131024": {
+      "name": "香河县",
+      "description": "香河县隶属河北省廊坊市。当地游览点包括「中信国安第一城」和「香河金钥匙景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B2%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131025": {
+      "name": "大城县",
+      "description": "大城县隶属河北省廊坊市，位于河北省中部。当地游览点包括「中国红木城旅游景区」和「京作红木家具旅游基地」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9F%8E%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131026": {
+      "name": "文安县",
+      "description": "文安县隶属河北省廊坊市，位于河北省中部。当地游览点有「海之兰大型水上乐园旅游区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%87%E5%AE%89%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131028": {
+      "name": "大厂回族自治县",
+      "description": "大厂回族自治县隶属河北省廊坊市。当地游览点有「大厂影视小镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8E%82%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF",
+        "https://www.lf.gov.cn/Item/151586.aspx",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131081": {
+      "name": "霸州市",
+      "description": "霸州市是河北省廊坊市下辖的县级市。当地游览点包括「华夏民间收藏馆」和「李少春纪念馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9C%B8%E5%B7%9E%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131082": {
+      "name": "三河市",
+      "description": "三河市是河北省廊坊市下辖的县级市。当地游览点包括「梦东方·未来世界旅游景区」和「富地海洋乐园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B2%B3%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131102": {
+      "name": "桃城区",
+      "description": "桃城区是河北省衡水市下辖的市辖区。当地游览点包括「衡水航空运动小镇」和「衡水市宝云寺」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9F%8E%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131103": {
+      "name": "冀州区",
+      "description": "冀州区是河北省衡水市下辖的市辖区。当地游览点包括「冀州现代农业融合创新基地」和「田园棉民俗文化园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%86%80%E5%B7%9E%E5%8C%BA",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131121": {
+      "name": "枣强县",
+      "description": "枣强县隶属河北省衡水市，位于河北省东南部。当地有「新众业空调博物馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9E%A3%E5%BC%BA%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131122": {
+      "name": "武邑县",
+      "description": "武邑县位于河北省衡水市东北部。当地游览点有「衡水野生动物园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E9%82%91%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131123": {
+      "name": "武强县",
+      "description": "武强县隶属河北省衡水市。当地游览点包括「武强年画博物馆」和「周窝音乐小镇景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%BC%BA%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131124": {
+      "name": "饶阳县",
+      "description": "饶阳县隶属河北省衡水市，位于河北省东南部。当地有「耿长锁纪念馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A5%B6%E9%98%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131125": {
+      "name": "安平县",
+      "description": "安平县隶属河北省衡水市。当地游览点包括「安平县台城红色旅游景区」和「南王庄五亿农民的方向展览馆景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%B9%B3%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131126": {
+      "name": "故城县",
+      "description": "故城县隶属河北省衡水市，位于河北省东南部。当地游览点包括「故城县董子学村」和「以岭康养庄园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%95%85%E5%9F%8E%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131127": {
+      "name": "景县",
+      "description": "景县隶属河北省衡水市，位于河北省东南部。当地游览点包括「景州塔景区」和「广川学宫景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%99%AF%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131128": {
+      "name": "阜城县",
+      "description": "阜城县位于河北省衡水市东北部。当地游览点包括「阜城湖生态风景区」和「阜城县刘老人百年梨园景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%98%9C%E5%9F%8E%E5%8E%BF",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "131182": {
+      "name": "深州市",
+      "description": "深州市是河北省衡水市下辖的县级市。可以从「深州市博物馆」和「深州市粮仓博物馆」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%B7%9E%E5%B8%82",
+        "https://whly.hebei.gov.cn/c/2026-01-30/584097.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "140223": {
+      "name": "广灵县",
+      "description": "广灵县隶属山西省大同市。当地有「水神堂」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%BF%E7%81%B5%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=guangling-shuishen-temple",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "140224": {
+      "name": "灵丘县",
+      "description": "灵丘县隶属山西省大同市，位于山西省东北部。可以从「平型关大捷景区」和「车河有机社区」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%81%B5%E4%B8%98%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=lingqiu-pingxingguan-battle-site",
+        "https://www.atlasofchina.com/#place=lingqiu-chehe-organic-community",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "211422": {
+      "name": "建昌县",
+      "description": "建昌县隶属辽宁省葫芦岛市，位于辽宁省西部。当地游览点包括「龙潭大峡谷」和「东大杖子古墓群」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%98%8C%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jianchang-longtan-grand-canyon",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "330802": {
+      "name": "柯城区",
+      "description": "柯城区隶属浙江省衢州市，位于浙江省西部。可以从「衢州古城」和「桃源七里」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9F%AF%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/places/quzhou-ancient-city-walls/",
+        "https://www.atlasofchina.com/#place=kecheng-taoyuan-qili",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "330822": {
+      "name": "常山县",
+      "description": "常山县隶属浙江省衢州市，位于浙江省西部。可以从「三衢石林」和「梅树底」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B8%B8%E5%B1%B1%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=changshan-sanqu-stone-forest",
+        "https://www.atlasofchina.com/#place=changshan-meishudi",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "330824": {
+      "name": "开化县",
+      "description": "开化县隶属浙江省衢州市。当地游览点包括「根宫佛国」和「七彩长虹」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BC%80%E5%8C%96%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=kaihua-root-palace",
+        "https://www.atlasofchina.com/#place=kaihua-qicai-changhong",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "330881": {
+      "name": "江山市",
+      "description": "江山市隶属浙江省衢州市，位于浙江省西南部。当地游览点包括「仙霞关」和「大陈古村」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%B1%B1%E5%B8%82",
+        "https://www.atlasofchina.com/#place=jiangshan-xianxia-pass",
+        "https://www.atlasofchina.com/#place=jiangshan-dachen-ancient-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340722": {
+      "name": "枞阳县",
+      "description": "枞阳县隶属安徽省铜陵市。当地游览点包括「汉武文化生态园」和「浮山」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9E%9E%E9%98%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=zongyang-hanwu-cultural-park",
+        "https://www.atlasofchina.com/#place=zongyang-fushan-mountain",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340802": {
+      "name": "迎江区",
+      "description": "迎江区是安徽省安庆市下辖的市辖区。可以从「振风塔」和「安庆南关清真寺」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%BF%8E%E6%B1%9F%E5%8C%BA",
+        "https://www.atlasofchina.com/places/anqing-zhenfeng-pagoda/",
+        "https://www.atlasofchina.com/#place=anqing-nanguan-mosque",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340803": {
+      "name": "大观区",
+      "description": "大观区是安徽省安庆市下辖的市辖区。可以从「独秀园」和「菱湖」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A7%82%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=anqing-duxiu-park-chen-duxiu-tomb",
+        "https://www.atlasofchina.com/#place=anqing-linghu-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340811": {
+      "name": "宜秀区",
+      "description": "宜秀区是安徽省安庆市下辖的市辖区。当地游览点包括「大龙山乌龙溪」和「张四墩遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%9C%E7%A7%80%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=anqing-dalongshan-wulongxi",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340822": {
+      "name": "怀宁县",
+      "description": "怀宁县隶属安徽省安庆市，位于安徽省西南部。当地游览点包括「独秀山」和「孙家城遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%80%80%E5%AE%81%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=huaining-duxiu-mountain",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340825": {
+      "name": "太湖县",
+      "description": "太湖县隶属安徽省安庆市，位于安徽省西南部。当地游览点包括「五千年文博园」和「花亭湖」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%AA%E6%B9%96%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=taihu-wuqiannian-culture-park",
+        "https://www.atlasofchina.com/#place=taihu-huating-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340826": {
+      "name": "宿松县",
+      "description": "宿松县隶属安徽省安庆市，位于安徽省西南部，南临长江。可以从「白崖寨」和「石莲洞」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://tzcjj.anqing.gov.cn/zspt/14290912.html",
+        "https://www.atlasofchina.com/#place=susong-baiya-fortress",
+        "https://www.atlasofchina.com/#place=susong-shilian-cave-forest-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "local_overview"
+    },
+    "340827": {
+      "name": "望江县",
+      "description": "望江县隶属安徽省安庆市，位于安徽省西南部。当地游览点有「古雷池廉洁文化教育基地」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9C%9B%E6%B1%9F%E5%8E%BF",
+        "https://www.aqjjjc.gov.cn/index.php?a=show&c=index&catid=31&id=31451&m=content",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340828": {
+      "name": "岳西县",
+      "description": "岳西县隶属安徽省安庆市。可以从「大别山彩虹瀑布」和「天峡」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B2%B3%E8%A5%BF%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yuexi-dabie-rainbow-waterfall",
+        "https://www.atlasofchina.com/#place=yuexi-tianxia-gorge",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340881": {
+      "name": "桐城市",
+      "description": "桐城市隶属安徽省安庆市，位于安徽省中部偏南。当地游览点包括「嬉子湖」和「孔城老街」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A1%90%E5%9F%8E%E5%B8%82",
+        "https://www.atlasofchina.com/#place=tongcheng-xizi-lake",
+        "https://www.atlasofchina.com/#place=tongcheng-kongcheng-old-street",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "340882": {
+      "name": "潜山市",
+      "description": "潜山市隶属安徽省安庆市，位于安徽省西南部。可以从「天仙峡」和「天柱大峡谷」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BD%9C%E5%B1%B1%E5%B8%82",
+        "https://www.atlasofchina.com/#place=qianshan-tianxian-gorge",
+        "https://www.atlasofchina.com/#place=qianshan-tianzhu-grand-canyon",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341002": {
+      "name": "屯溪区",
+      "description": "屯溪区是安徽省黄山市下辖的市辖区。当地游览点包括「新安江滨水旅游区」和「花山谜窟」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B1%AF%E6%BA%AA%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=tunxi-xinan-riverside",
+        "https://www.atlasofchina.com/#place=tunxi-huashan-grottoes",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341003": {
+      "name": "黄山区",
+      "description": "黄山区是安徽省黄山市下辖的市辖区。可以从「东黄山度假区」和「九龙瀑」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=huangshanqu-east-huangshan-resort",
+        "https://www.atlasofchina.com/#place=tangkou-nine-dragon-waterfall",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341004": {
+      "name": "徽州区",
+      "description": "徽州区是安徽省黄山市下辖的市辖区。可以从「岩寺新四军军部旧址」和「谢裕大茶文化博物馆」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BE%BD%E5%B7%9E%E5%8C%BA",
+        "https://www.atlasofchina.com/places/huizhou-yansi-new-fourth-army-hq/",
+        "https://www.atlasofchina.com/#place=huizhou-xieyuda-tea-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341021": {
+      "name": "歙县",
+      "description": "歙县隶属安徽省黄山市，位于安徽省东南部。当地游览点包括「新安江山水画廊」和「雄村」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%99%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=shexian-xinan-river-gallery",
+        "https://www.atlasofchina.com/#place=shexian-xiongcun-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341022": {
+      "name": "休宁县",
+      "description": "休宁县隶属安徽省黄山市。可以从「古城岩」和「溪头三槐堂」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BC%91%E5%AE%81%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xiuning-guchengyan",
+        "https://www.atlasofchina.com/places/xiuning-xitou-sanhuai-hall/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341023": {
+      "name": "黟县",
+      "description": "黟县隶属安徽省黄山市。当地游览点包括「南屏村」和「屏山村」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%9F%E5%8E%BF",
+        "https://www.atlasofchina.com/places/yixian-nanping-village/",
+        "https://www.atlasofchina.com/#place=yixian-pingshan-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341024": {
+      "name": "祁门县",
+      "description": "祁门县隶属安徽省黄山市，位于安徽省南部。当地游览点包括「历溪」和「牯牛降观音堂」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%A5%81%E9%97%A8%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=qimen-lixi-village",
+        "https://www.atlasofchina.com/#place=qimen-guniujiang-guanyintang",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341702": {
+      "name": "贵池区",
+      "description": "贵池区隶属安徽省池州市，位于安徽省西南部。可以从「九华天池」和「大王洞」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B4%B5%E6%B1%A0%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=guichi-jiuhua-tianchi",
+        "https://www.atlasofchina.com/#place=guichi-dawang-cave",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341721": {
+      "name": "东至县",
+      "description": "东至县隶属安徽省池州市，位于安徽省南部。当地有「华龙洞」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E8%87%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/places/dongzhi-hualong-cave/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341722": {
+      "name": "石台县",
+      "description": "石台县隶属安徽省池州市，位于安徽省南部。可以从「仙寓山·榉根关古徽道」和「怪潭」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%8F%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=shitai-xianyu-mountain",
+        "https://www.atlasofchina.com/#place=shitai-guaitan-rafting",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "341723": {
+      "name": "青阳县",
+      "description": "青阳县隶属安徽省池州市，位于安徽省南部。可以从「九华神龙谷」和「九子岩」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E9%98%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=qingyang-jiuhua-shenlong-valley",
+        "https://www.atlasofchina.com/#place=qingyang-jiuziyan",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350421": {
+      "name": "明溪县",
+      "description": "明溪县位于福建省三明市中部。可以从「滴水岩」和「南山遗址」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%BA%AA%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=mingxi-dishuiyan-field-hospital",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350423": {
+      "name": "清流县",
+      "description": "清流县隶属福建省三明市。当地有「天芳悦潭」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%B5%81%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=qingliu-tianfang-yuetan",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350424": {
+      "name": "宁化县",
+      "description": "宁化县隶属福建省三明市。当地游览点包括「天鹅洞」和「石壁客家祖地」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%81%E5%8C%96%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=ninghua-tiane-cave",
+        "https://www.atlasofchina.com/#place=ninghua-shibi-hakka-ancestral-land",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350428": {
+      "name": "将乐县",
+      "description": "将乐县隶属福建省三明市，位于福建省西北部。可以从「玉华洞」和「岩仔洞遗址」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B0%86%E4%B9%90%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jiangle-yuhua-cave",
+        "https://www.gov.cn/zhengce/content/2019-10/16/content_5440577.htm",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350429": {
+      "name": "泰宁县",
+      "description": "泰宁县隶属福建省三明市，位于福建省西北部。当地游览点包括「九龙潭」和「明清园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%AE%81%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=taining-jiulongtan",
+        "https://www.atlasofchina.com/#place=taining-mingqing-garden",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350430": {
+      "name": "建宁县",
+      "description": "建宁县隶属福建省三明市，位于福建省西北部。可以从「闽江源·金铙山」和「中央苏区反“围剿”纪念园」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%AE%81%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jianning-jinnao-mountain-minjiang-source",
+        "https://www.atlasofchina.com/#place=jianning-anti-encirclement-memorial-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350703": {
+      "name": "建阳区",
+      "description": "建阳区是福建省南平市下辖的市辖区。可以从「武夷花花世界」和「朱熹墓」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BB%BA%E9%98%B3%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jianyang-wuyi-huahua-world",
+        "https://www.atlasofchina.com/#place=jianyang-zhu-xi-tomb",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350721": {
+      "name": "顺昌县",
+      "description": "顺昌县隶属福建省南平市，位于福建省西北部。可以从「洋口红色旅游小镇」和「宝山寺大殿」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A1%BA%E6%98%8C%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=shunchang-yangkou-red-tourism-town",
+        "https://www.atlasofchina.com/#place=shunchang-baoshan-temple-hall",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350722": {
+      "name": "浦城县",
+      "description": "浦城县隶属福建省南平市。当地游览点包括「中国包酒文化博览园」和「云峰寺大殿」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%A6%E5%9F%8E%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=pucheng-baojiu-culture-park",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350723": {
+      "name": "光泽县",
+      "description": "光泽县隶属福建省南平市，位于福建省西北部。当地有「池湖遗址」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%85%89%E6%B3%BD%E5%8E%BF",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350781": {
+      "name": "邵武市",
+      "description": "邵武市隶属福建省南平市，位于福建省西北部。当地游览点包括「云灵山」和「和平古镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%82%B5%E6%AD%A6%E5%B8%82",
+        "https://www.atlasofchina.com/#place=shaowu-yunling-mountain",
+        "https://www.atlasofchina.com/#place=shaowu-heping-ancient-town",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "350782": {
+      "name": "武夷山市",
+      "description": "武夷山市隶属福建省南平市，位于福建省西北部。当地游览点包括「中华武夷茶博园」和「大安源」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%A4%B7%E5%B1%B1%E5%B8%82",
+        "https://www.atlasofchina.com/#place=wuyishan-tea-expo-park",
+        "https://www.atlasofchina.com/#place=wuyishan-daanyuan",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360102": {
+      "name": "东湖区",
+      "description": "东湖区位于江西省南昌市东北部。可以从「滕王阁」和「江西省革命烈士纪念堂」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%B9%96%E5%8C%BA",
+        "https://www.nc.gov.cn/ncszf/zcwjc/202512/81a037da139c4f69a6b6e343d19f1cf8.shtml",
+        "https://www.atlasofchina.com/#place=nanchang-jiangxi-martyrs-memorial-hall",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360103": {
+      "name": "西湖区",
+      "description": "西湖区是江西省南昌市下辖的市辖区。可以从「万寿宫历史文化街区」和「南昌八一起义纪念馆」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E5%8C%BA_%28%E5%8D%97%E6%98%8C%E5%B8%82%29",
+        "https://www.atlasofchina.com/#place=nanchang-wanshou-palace-quarter",
+        "https://www.atlasofchina.com/places/nanchang-august-first-uprising-memorial/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360104": {
+      "name": "青云谱区",
+      "description": "青云谱区位于江西省南昌市南部。当地有「八大山人梅湖景区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E4%BA%91%E8%B0%B1%E5%8C%BA",
+        "https://qyp.nc.gov.cn/qypqrmzf/cxzf/202512/e88cabf15035414498763bab44c55a1d.shtml",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360111": {
+      "name": "青山湖区",
+      "description": "青山湖区是江西省南昌市下辖的市辖区。当地游览点包括「天香园」和「方大特钢工业旅游区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E6%B9%96%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=nanchang-tianxiang-garden",
+        "https://www.atlasofchina.com/#place=nanchang-fangda-steel-works-tour",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360112": {
+      "name": "新建区",
+      "description": "新建区位于江西省南昌市西北部。可以从「小平小道」和「怪石岭」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%BB%BA%E5%8C%BA",
+        "https://www.atlasofchina.com/places/nanchang-xiaoping-path/",
+        "https://www.atlasofchina.com/#place=xinjian-guaishiling",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360113": {
+      "name": "红谷滩区",
+      "description": "红谷滩区是江西省南昌市下辖的市辖区。当地游览点包括「南昌融创乐园」和「绿地中心303观光厅」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%BA%A2%E8%B0%B7%E6%BB%A9%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=nanchang-sunac-theme-park",
+        "https://www.atlasofchina.com/#place=nanchang-greenland-303-observation-hall",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360121": {
+      "name": "南昌县",
+      "description": "南昌县隶属江西省南昌市。可以从「凤凰沟」和「原城纪·南昌城市文化街区」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8C%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=nanchang-fenghuanggou",
+        "https://www.atlasofchina.com/#place=nanchang-yuanchengji-old-nanchang-quarter",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360123": {
+      "name": "安义县",
+      "description": "安义县在南昌西北。安义古村群由罗田、水南、京台三个村落组成，可以沿古街看老宅。黄洲镇还保留着宗山手工米粉的制作技艺。",
+      "sources": [
+        "https://anyi.nc.gov.cn/ayxzf/ggwhfw/202510/a728394a1ccb463cbecfa15146dd38ca.shtml",
+        "https://anyi.nc.gov.cn/ayxzf/xwgxljgggs2021/202507/62b791dafa064d6b860876d2c1941c30.shtml",
+        "https://anyi.nc.gov.cn/ayxzf/hzzu/nav_tt.shtml"
+      ],
+      "source_kind": "existing_sample"
+    },
+    "360124": {
+      "name": "进贤县",
+      "description": "进贤县隶属江西省南昌市。可以从「李渡烧酒作坊遗址」和「佐家寨生态乐园」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%BF%9B%E8%B4%A4%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jinxian-lidu-distillery-site",
+        "https://www.atlasofchina.com/#place=jinxian-zuojiazhai-eco-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360202": {
+      "name": "昌江区",
+      "description": "昌江区是江西省景德镇市下辖的市辖区。当地游览点包括「古窑民俗博览区」和「江西直升机科技馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%98%8C%E6%B1%9F%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jingdezhen-ancient-kiln-folk-customs-museum",
+        "https://www.atlasofchina.com/#place=jingdezhen-helicopter-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360203": {
+      "name": "珠山区",
+      "description": "珠山区隶属江西省景德镇市，位于江西省东北部。当地游览点包括「陶溪川文创街区」和「湖田古瓷窑址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%8F%A0%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jingdezhen-taoxichuan",
+        "https://www.atlasofchina.com/places/jingdezhen-hutian-kiln-site/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360222": {
+      "name": "浮梁县",
+      "description": "浮梁县隶属江西省景德镇市，位于江西省东北部。当地游览点包括「浮梁古县衙」和「名坊园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%AE%E6%A2%81%E5%8E%BF",
+        "https://www.atlasofchina.com/places/fuliang-ancient-county-yamen/",
+        "https://www.atlasofchina.com/#place=jingdezhen-mingfangyuan",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360281": {
+      "name": "乐平市",
+      "description": "乐平市是江西省景德镇市下辖的县级市。可以从「怪石林」和「洪岩仙境」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B9%90%E5%B9%B3%E5%B8%82",
+        "https://www.atlasofchina.com/#place=leping-guaishilin-stone-forest",
+        "https://www.atlasofchina.com/#place=leping-hongyan-xianjing",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360302": {
+      "name": "安源区",
+      "description": "安源区是江西省萍乡市下辖的市辖区。可以从「安源路矿工人运动纪念馆」和「安源路矿工人补习夜校旧址」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%BA%90%E5%8C%BA",
+        "https://www.atlasofchina.com/places/pingxiang-anyuan-miners-strike-memorial-hall/",
+        "https://www.atlasofchina.com/#place=pingxiang-anyuan-night-school-site",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360313": {
+      "name": "湘东区",
+      "description": "湘东区是江西省萍乡市下辖的市辖区。可以从「月上广寒」和「麻山幸福村」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B9%98%E4%B8%9C%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=xiangdong-yueshang-guanghan",
+        "https://www.atlasofchina.com/#place=xiangdong-mashan-xingfu-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360321": {
+      "name": "莲花县",
+      "description": "莲花县位于江西省萍乡市南部。当地有「莲花一支枪纪念馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8E%B2%E8%8A%B1%E5%8E%BF",
+        "https://www.celaj.gov.cn/col12/168799.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360322": {
+      "name": "上栗县",
+      "description": "上栗县位于江西省萍乡市北部。当地游览点包括「杨岐山」和「乘广禅师塔和甄叔禅师塔」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%A0%97%E5%8E%BF",
+        "https://www.atlasofchina.com/places/shangli-yangqi-shan/",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360323": {
+      "name": "芦溪县",
+      "description": "芦溪县隶属江西省萍乡市。可以从「仙凤三宝」和「武功山云顶」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8A%A6%E6%BA%AA%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=luxi-xianfeng-sanbao",
+        "https://www.atlasofchina.com/#place=luxi-wugong-shan-yunding",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360402": {
+      "name": "濂溪区",
+      "description": "濂溪区是江西省九江市下辖的市辖区。可以从「南山公园」和「九江姑塘海关旧址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BF%82%E6%BA%AA%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jiujiang-nanshan-park",
+        "https://www.gov.cn/zhengce/content/2019-10/16/content_5440577.htm",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360403": {
+      "name": "浔阳区",
+      "description": "浔阳区是江西省九江市下辖的市辖区。当地游览点包括「八里湖」和「浔阳江琵琶亭」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%94%E9%98%B3%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jiujiang-balihu-lake",
+        "https://www.atlasofchina.com/#place=jiujiang-pipa-pavilion-xunyang-river",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360404": {
+      "name": "柴桑区",
+      "description": "柴桑区隶属江西省九江市，位于江西省北部。当地游览点包括「中华贤母园」和「赛城湖」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9F%B4%E6%A1%91%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jiujiang-virtuous-mothers-park",
+        "https://www.atlasofchina.com/#place=jiujiang-saicheng-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360423": {
+      "name": "武宁县",
+      "description": "武宁县隶属江西省九江市，位于江西省西北部。可以从「西海湾」和「长水景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%AE%81%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=wuning-xihaiwan",
+        "https://www.atlasofchina.com/#place=wuning-changshui",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360424": {
+      "name": "修水县",
+      "description": "修水县隶属江西省九江市。可以从「东浒寨」和「陈门五杰故里」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BF%AE%E6%B0%B4%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xiushui-donghuzhai",
+        "https://www.atlasofchina.com/#place=xiushui-chen-family-hometown",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360425": {
+      "name": "永修县",
+      "description": "永修县位于江西省九江市南部。可以从「庐山西海」和「云居山真如寺」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B0%B8%E4%BF%AE%E5%8E%BF",
+        "https://www.atlasofchina.com/places/jiujiang-lushan-xihai/",
+        "https://www.atlasofchina.com/places/yongxiu-yunju-mountain-zhenru-temple/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360426": {
+      "name": "德安县",
+      "description": "德安县位于江西省九江市南部。当地游览点包括「万家岭大捷纪念园」和「博阳河」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%AE%89%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=dean-wanjialing-memorial-park",
+        "https://www.atlasofchina.com/#place=dean-boyang-river",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360428": {
+      "name": "都昌县",
+      "description": "都昌县隶属江西省九江市。当地游览点包括「鄱阳湖南山」和「鄡阳城遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%83%BD%E6%98%8C%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=duchang-nanshan",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360429": {
+      "name": "湖口县",
+      "description": "湖口县隶属江西省九江市，位于江西省北部。可以从「石钟山」和「台山公园」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E5%8E%BF",
+        "https://www.atlasofchina.com/places/hukou-shizhongshan/",
+        "https://www.atlasofchina.com/#place=hukou-taishan-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360430": {
+      "name": "彭泽县",
+      "description": "彭泽县隶属江西省九江市，位于江西省北部。可以从「龙宫洞」和「凯瑞田园综合体」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BD%AD%E6%B3%BD%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=pengze-longgong-cave",
+        "https://www.atlasofchina.com/#place=pengze-kairui-farm-complex",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360481": {
+      "name": "瑞昌市",
+      "description": "瑞昌市隶属江西省九江市，位于江西省北部。当地游览点包括「铜源剪影文化园」和「铜岭铜矿遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%91%9E%E6%98%8C%E5%B8%82",
+        "https://www.atlasofchina.com/#place=ruichang-tongyuan-paper-cutting-park",
+        "https://www.atlasofchina.com/#place=ruichang-tongling-copper-mine",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360482": {
+      "name": "共青城市",
+      "description": "共青城市是江西省九江市下辖的县级市。当地游览点包括「共青垦荒文化体验园」和「富华山」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%85%B1%E9%9D%92%E5%9F%8E%E5%B8%82",
+        "https://www.atlasofchina.com/#place=gongqingcheng-reclamation-culture-park",
+        "https://www.atlasofchina.com/#place=gongqingcheng-fuhua-mountain",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360483": {
+      "name": "庐山市",
+      "description": "庐山市位于江西省九江市南部。可以从「秀峰」和「庐山天沐温泉」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BA%90%E5%B1%B1%E5%B8%82",
+        "https://www.atlasofchina.com/places/lushan-city-xiufeng/",
+        "https://www.atlasofchina.com/#place=lushan-city-tianmu-hot-spring",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360502": {
+      "name": "渝水区",
+      "description": "渝水区位于江西省新余市东部。可以从「仙女湖」和「金石山」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B8%9D%E6%B0%B4%E5%8C%BA",
+        "https://www.atlasofchina.com/places/xinyu-fairy-lake/",
+        "https://www.atlasofchina.com/#place=xinyu-jinshishan-mine-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360521": {
+      "name": "分宜县",
+      "description": "分宜县隶属江西省新余市。当地游览点包括「中国洞都」和「介桥古村」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%88%86%E5%AE%9C%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=fenyi-dongcun-china-cave-capital",
+        "https://www.atlasofchina.com/#place=fenyi-jieqiao-ancient-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360602": {
+      "name": "月湖区",
+      "description": "月湖区隶属江西省鹰潭市，位于江西省东北部。当地有「角山板栗山遗址」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9C%88%E6%B9%96%E5%8C%BA",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360603": {
+      "name": "余江区",
+      "description": "余江区隶属江西省鹰潭市，位于江西省东北部。当地游览点包括「中国血防红旗博览区」和「灵溪湖」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BD%99%E6%B1%9F%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=yujiang-schistosomiasis-control-exhibition-area",
+        "https://www.atlasofchina.com/#place=yujiang-lingxi-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360681": {
+      "name": "贵溪市",
+      "description": "贵溪市隶属江西省鹰潭市，位于江西省东北部。可以从「白鹤湖嘻嘻哩」和「青茅境」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B4%B5%E6%BA%AA%E5%B8%82",
+        "https://www.atlasofchina.com/#place=guixi-baihe-lake-xixili",
+        "https://www.atlasofchina.com/#place=guixi-qingmaojing",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360730": {
+      "name": "宁都县",
+      "description": "宁都县隶属江西省赣州市，位于江西省东南部。可以从「中共苏区中央局旧址」和「翠微峰」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%81%E9%83%BD%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=ningdu-xiaobu-soviet-central-bureau-site",
+        "https://www.atlasofchina.com/#place=ningdu-cuiweifeng",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360732": {
+      "name": "兴国县",
+      "description": "兴国县隶属江西省赣州市。当地游览点包括「红兴谷」和「苏区干部好作风纪念园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%85%B4%E5%9B%BD%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xingguo-hongxinggu",
+        "https://www.atlasofchina.com/#place=xingguo-generals-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360735": {
+      "name": "石城县",
+      "description": "石城县隶属江西省赣州市，位于江西省东南部。可以从「八卦脑」和「赣江源」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%9F%8E%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=shicheng-bagua-nao",
+        "https://www.atlasofchina.com/#place=shicheng-ganjiang-source",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360802": {
+      "name": "吉州区",
+      "description": "吉州区隶属江西省吉安市，位于江西省中部。可以从「古后河人文谷」和「庐陵文化生态园」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%90%89%E5%B7%9E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=luling-new-area-renwengu",
+        "https://www.atlasofchina.com/#place=jian-luling-ecology-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360803": {
+      "name": "青原区",
+      "description": "青原区是江西省吉安市下辖的市辖区。当地游览点包括「东固革命根据地」和「渼陂古村」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%8E%9F%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=qingyuan-donggu-base-area",
+        "https://www.atlasofchina.com/#place=qingyuan-meibei-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360821": {
+      "name": "吉安县",
+      "description": "吉安县隶属江西省吉安市，位于江西省中部。可以从「云天麓谷」和「吉州窑」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%90%89%E5%AE%89%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jian-county-yuntian-lugu",
+        "https://www.atlasofchina.com/#place=jian-county-jizhou-kiln",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360822": {
+      "name": "吉水县",
+      "description": "吉水县隶属江西省吉安市，位于江西省中部。当地游览点包括「中国进士文化园」和「墨潭桃花岛」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%90%89%E6%B0%B4%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jishui-china-jinshi-culture-park",
+        "https://www.atlasofchina.com/#place=jishui-motan-peach-blossom-island",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360823": {
+      "name": "峡江县",
+      "description": "峡江县隶属江西省吉安市，位于江西省中部。当地游览点包括「玉笥养生谷」和「金梅花」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B3%A1%E6%B1%9F%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xiajiang-yuzhi-wellness-valley",
+        "https://www.atlasofchina.com/#place=xiajiang-jinmeihua",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360824": {
+      "name": "新干县",
+      "description": "新干县位于江西省吉安市北部。当地游览点包括「海木源」和「牛头城址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%B9%B2%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xingan-haimuyuan",
+        "https://www.gov.cn/gongbao/content/2006/content_346203.htm",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360825": {
+      "name": "永丰县",
+      "description": "永丰县隶属江西省吉安市，位于江西省中部。可以从「恩江古城」和「君埠红一方面军总司令部旧址」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B0%B8%E4%B8%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yongfeng-enjiang-old-town",
+        "https://www.atlasofchina.com/#place=yongfeng-junbu-first-front-army-hq",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360826": {
+      "name": "泰和县",
+      "description": "泰和县隶属江西省吉安市，位于江西省中部偏南。当地游览点包括「马家洲集中营旧址」和「蜀口生态岛」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%92%8C%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=taihe-majiazhou-camp-site",
+        "https://www.atlasofchina.com/#place=taihe-shukou-eco-island",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360827": {
+      "name": "遂川县",
+      "description": "遂川县隶属江西省吉安市。可以从「桃源梯田」和「白水仙」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%81%82%E5%B7%9D%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=suichuan-taoyuan-terraces",
+        "https://www.atlasofchina.com/#place=suichuan-baishuixian",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360828": {
+      "name": "万安县",
+      "description": "万安县隶属江西省吉安市，位于江西省中部。当地游览点包括「田北农民画村」和「红豆杉养生谷」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%AE%89%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=wanan-tianbei-farmers-painting-village",
+        "https://www.atlasofchina.com/#place=wanan-hongdoushan-wellness-valley",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360829": {
+      "name": "安福县",
+      "description": "安福县位于江西省吉安市西北部。可以从「羊狮慕」和「野牛瀑大峡谷」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%89%E7%A6%8F%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=anfu-yangshimu",
+        "https://www.atlasofchina.com/#place=anfu-yeniu-waterfall-canyon",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360830": {
+      "name": "永新县",
+      "description": "永新县隶属江西省吉安市。当地游览点包括「三湾改编」和「曲白院下」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B0%B8%E6%96%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yongxin-sanwan-reorganisation",
+        "https://www.atlasofchina.com/#place=yongxin-qubai-yuanxia-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360881": {
+      "name": "井冈山市",
+      "description": "井冈山市隶属江西省吉安市，位于江西省西南部。当地有「井冈山」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BA%95%E5%86%88%E5%B1%B1%E5%B8%82",
+        "https://www.atlasofchina.com/places/jinggangshan/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360902": {
+      "name": "袁州区",
+      "description": "袁州区隶属江西省宜春市，位于江西省西部。当地游览点包括「明月山」和「宜春宋城明月千古情」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A2%81%E5%B7%9E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=yichun-mingyue-mountain",
+        "https://www.atlasofchina.com/#place=yichun-mingyue-qianguqing",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360921": {
+      "name": "奉新县",
+      "description": "奉新县隶属江西省宜春市，位于江西省西北部。当地有「济美石坊」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A5%89%E6%96%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=fengxin-jimei-stone-archway",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360922": {
+      "name": "万载县",
+      "description": "万载县隶属江西省宜春市。可以从「万载古城」和「恒晖艺术农业」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%87%E8%BD%BD%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=wanzai-ancient-town",
+        "https://www.atlasofchina.com/#place=wanzai-henghui-art-agriculture-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360923": {
+      "name": "上高县",
+      "description": "上高县隶属江西省宜春市，位于江西省西北部。可以从「五谷村丛林酒博园」和「上高会战遗址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=shanggao-conglin-liquor-expo-park",
+        "https://www.atlasofchina.com/#place=shanggao-battle-sites",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360924": {
+      "name": "宜丰县",
+      "description": "宜丰县隶属江西省宜春市，位于江西省西北部。当地游览点包括「洞山」和「逢渠桥」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%9C%E4%B8%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yifeng-dongshan",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360925": {
+      "name": "靖安县",
+      "description": "靖安县位于江西省宜春市北部。当地游览点包括「三爪仑」和「中华传统文化园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%96%E5%AE%89%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jingan-sanzhualun",
+        "https://www.atlasofchina.com/#place=jingan-chinese-traditional-culture-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360926": {
+      "name": "铜鼓县",
+      "description": "铜鼓县隶属江西省宜春市，位于江西省西北部。可以从「天柱峰」和「七星岭」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%93%9C%E9%BC%93%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=tonggu-tianzhufeng",
+        "https://www.atlasofchina.com/#place=tonggu-qixingling",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360981": {
+      "name": "丰城市",
+      "description": "丰城市隶属江西省宜春市，位于江西省中部。可以从「爱情花卉小镇」和「洪州窑遗址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B0%E5%9F%8E%E5%B8%82",
+        "https://www.atlasofchina.com/#place=fengcheng-love-flower-town",
+        "https://www.atlasofchina.com/#place=fengcheng-hongzhou-kiln",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360982": {
+      "name": "樟树市",
+      "description": "樟树市隶属江西省宜春市，位于江西省中部。可以从「阁皂山」和「筑卫城遗址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A8%9F%E6%A0%91%E5%B8%82",
+        "https://www.atlasofchina.com/#place=zhangshu-gezao-mountain",
+        "https://www.atlasofchina.com/#place=zhangshu-zhuweicheng-site",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "360983": {
+      "name": "高安市",
+      "description": "高安市隶属江西省宜春市，位于江西省中部偏西。可以从「百峰岭」和「华林造纸作坊遗址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%AE%89%E5%B8%82",
+        "https://www.atlasofchina.com/#place=gaoan-baifengling",
+        "https://www.atlasofchina.com/#place=gaoan-hualin-papermaking-site",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361002": {
+      "name": "临川区",
+      "description": "临川区隶属江西省抚州市，位于江西省东部。当地游览点包括「三翁花园」和「仙盖山农业观光园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B4%E5%B7%9D%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=fuzhou-jx-sanweng-garden",
+        "https://www.atlasofchina.com/#place=fuzhou-jx-xiangaishan-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361003": {
+      "name": "东乡区",
+      "description": "东乡区隶属江西省抚州市，位于江西省东部。当地游览点有「佛岭国际公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E4%B9%A1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=dongxiang-foling-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361021": {
+      "name": "南城县",
+      "description": "南城县位于江西省抚州市中部。可以从「麻姑山」和「万年桥和聚星塔」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%9F%8E%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=nancheng-magu-mountain",
+        "https://www.atlasofchina.com/#place=nancheng-wannian-bridge",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361022": {
+      "name": "黎川县",
+      "description": "黎川县隶属江西省抚州市。当地游览点包括「同胜九曲东黎景区」和「黎川古城」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%8E%E5%B7%9D%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=lichuan-tongsheng-jiuqu-dongli",
+        "https://www.atlasofchina.com/#place=lichuan-old-town",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361023": {
+      "name": "南丰县",
+      "description": "南丰县隶属江西省抚州市。当地游览点包括「曾巩文化园」和「洽湾船形古镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%B8%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=nanfeng-zenggong-park",
+        "https://www.atlasofchina.com/#place=nanfeng-qiawan-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361024": {
+      "name": "崇仁县",
+      "description": "崇仁县隶属江西省抚州市。当地有「相山」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B4%87%E4%BB%81%E5%8E%BF",
+        "https://www.juour.cn/jiangxi/crxwlj/index.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361025": {
+      "name": "乐安县",
+      "description": "乐安县位于江西省抚州市西南部。可以从「流坑古村」和「九瀑峡」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B9%90%E5%AE%89%E5%8E%BF",
+        "https://www.atlasofchina.com/places/lean-liukeng-village/",
+        "https://www.atlasofchina.com/#place=lean-jiupu-gorge",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361026": {
+      "name": "宜黄县",
+      "description": "宜黄县位于江西省抚州市南部。可以从「曹山景区」和「大司马牌坊」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%9C%E9%BB%84%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yihuang-caoshan-scenic-area",
+        "https://www.atlasofchina.com/#place=yihuang-dasima-paifang",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361027": {
+      "name": "金溪县",
+      "description": "金溪县隶属江西省抚州市，位于江西省东部。当地游览点包括「竹桥古村」和「浒湾书坊建筑群」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%87%91%E6%BA%AA%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jinxi-zhuqiao-village",
+        "https://www.atlasofchina.com/#place=jinxi-huwan-printing-quarter",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361028": {
+      "name": "资溪县",
+      "description": "资溪县隶属江西省抚州市，位于江西省东部。可以从「大觉山」和「大觉溪旅游区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B5%84%E6%BA%AA%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=zixi-dajue-mountain",
+        "https://www.atlasofchina.com/#place=zixi-dajue-stream",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361030": {
+      "name": "广昌县",
+      "description": "广昌县位于江西省抚州市南部。当地游览点包括「中国莲花景区」和「旴源首镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%BF%E6%98%8C%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=guangchang-china-lotus-yaoxi",
+        "https://www.atlasofchina.com/#place=guangchang-ganzhu-old-street",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361102": {
+      "name": "信州区",
+      "description": "信州区隶属江西省上饶市，位于江西省东北部。可以从「上饶集中营」和「上饶市博物馆」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%B7%9E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=shangrao-concentration-camp",
+        "https://www.atlasofchina.com/#place=shangrao-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361103": {
+      "name": "广丰区",
+      "description": "广丰区是江西省上饶市下辖的市辖区。当地游览点包括「广丰红木文化创意产业园」和「铜钹山」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%B8%B0%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=guangfeng-redwood-culture-park",
+        "https://www.atlasofchina.com/#place=guangfeng-tongbo-mountain",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361104": {
+      "name": "广信区",
+      "description": "广信区隶属江西省上饶市，位于江西省东北部。可以从「云谷田园生态农业小镇」和「望仙谷」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%BF%A1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=shangrao-yungu-tianyuan-agri-town",
+        "https://www.atlasofchina.com/#place=shangrao-wangxian-valley",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361123": {
+      "name": "玉山县",
+      "description": "玉山县隶属江西省上饶市，位于江西省东部。当地游览点包括「七里街」和「三清山玉帘瀑布」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%8E%89%E5%B1%B1%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yushan-qili-street",
+        "https://www.atlasofchina.com/#place=yushan-sanqingshan-yulian-waterfalls",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361124": {
+      "name": "铅山县",
+      "description": "铅山县隶属江西省上饶市，位于江西省东北部。可以从「葛仙山」和「鹅湖书院」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%93%85%E5%B1%B1%E5%8E%BF",
+        "https://www.atlasofchina.com/places/yanshan-mount-gexian/",
+        "https://www.atlasofchina.com/places/yanshan-ehu-academy/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361125": {
+      "name": "横峰县",
+      "description": "横峰县位于江西省上饶市中部。当地有「闽浙赣省委机关旧址」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A8%AA%E5%B3%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/places/hengfeng-min-zhe-gan-provincial-offices/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361126": {
+      "name": "弋阳县",
+      "description": "弋阳县隶属江西省上饶市，位于江西省东北部。可以从「叠山文化园」和「南岩石窟」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BC%8B%E9%98%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yiyang-dieshan-culture-park",
+        "https://www.atlasofchina.com/places/yiyang-nanyan-grotto/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361127": {
+      "name": "余干县",
+      "description": "余干县隶属江西省上饶市，位于江西省东北部。当地游览点包括「大明花海」和「忠义文化园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BD%99%E5%B9%B2%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yugan-daming-flower-sea",
+        "https://www.atlasofchina.com/#place=yugan-zhongyi-culture-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361128": {
+      "name": "鄱阳县",
+      "description": "鄱阳县隶属江西省上饶市，位于江西省东北部。当地游览点包括「鄱阳湖国家湿地公园」和「饶州古镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%84%B1%E9%98%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=poyang-lake-national-wetland-park",
+        "https://www.atlasofchina.com/#place=poyang-raozhou-ancient-town",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361129": {
+      "name": "万年县",
+      "description": "万年县位于江西省上饶市中部。可以从「神农源」和「仙人洞、吊桶环遗址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%B9%B4%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=wannian-shennongyuan",
+        "https://www.atlasofchina.com/places/wannian-xianrendong-diaotonghuan/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361130": {
+      "name": "婺源县",
+      "description": "婺源县隶属江西省上饶市，位于江西省东北部。当地游览点包括「江湾」和「篁岭」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A9%BA%E6%BA%90%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=wuyuan-jiangwan",
+        "https://www.atlasofchina.com/places/wuyuan-huangling/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "361181": {
+      "name": "德兴市",
+      "description": "德兴市隶属江西省上饶市，位于江西省东北部。可以从「凤凰湖」和「大茅山」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%B4%E5%B8%82",
+        "https://www.atlasofchina.com/#place=dexing-phoenix-lake",
+        "https://www.atlasofchina.com/#place=dexing-mount-damao",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370102": {
+      "name": "历下区",
+      "description": "历下区是山东省济南市下辖的市辖区。可以从「千佛山」和「原齐鲁大学近现代建筑群」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8E%86%E4%B8%8B%E5%8C%BA",
+        "https://www.atlasofchina.com/places/jinan-thousand-buddha-mountain/",
+        "https://www.atlasofchina.com/#place=jinan-cheeloo-university-buildings",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370103": {
+      "name": "市中区",
+      "description": "市中区是山东省济南市下辖的市辖区。当地游览点包括「济南万竹园」和「济南纬二路近现代建筑群」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B8%82%E4%B8%AD%E5%8C%BA_%28%E6%B5%8E%E5%8D%97%E5%B8%82%29",
+        "https://www.gov.cn/zhengce/content/2019-10/16/content_5440577.htm",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370104": {
+      "name": "槐荫区",
+      "description": "槐荫区是山东省济南市下辖的市辖区。当地游览点包括「印象济南·泉世界」和「济南方特东方神画」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A7%90%E8%8D%AB%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jinan-impression-spring-world",
+        "https://www.atlasofchina.com/#place=jinan-fantawild-oriental-heritage",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370105": {
+      "name": "天桥区",
+      "description": "天桥区是山东省济南市下辖的市辖区。当地游览点包括「泺口黄河铁路大桥」和「原胶济铁路济南站近现代建筑群」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%A1%A5%E5%8C%BA",
+        "https://www.atlasofchina.com/places/jinan-luokou-yellow-river-railway-bridge/",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370112": {
+      "name": "历城区",
+      "description": "历城区是山东省济南市下辖的市辖区。当地游览点包括「九如山瀑布群」和「九顶塔中华民族欢乐园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8E%86%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jinan-jiuru-mountain-waterfalls",
+        "https://www.atlasofchina.com/#place=jinan-jiudingta-ethnic-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370113": {
+      "name": "长清区",
+      "description": "长清区是山东省济南市下辖的市辖区。可以从「济南国际园博园」和「孝堂山郭氏墓石祠」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B8%85%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=jinan-garden-expo-park",
+        "https://www.atlasofchina.com/places/jinan-xiaotang-mountain-han-shrine/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370114": {
+      "name": "章丘区",
+      "description": "章丘区是山东省济南市下辖的市辖区。当地游览点包括「百脉泉公园」和「朱家峪」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%AB%A0%E4%B8%98%E5%8C%BA",
+        "https://www.atlasofchina.com/places/zhangqiu-baimai-springs/",
+        "https://www.atlasofchina.com/#place=zhangqiu-zhujiayu-ancient-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370115": {
+      "name": "济阳区",
+      "description": "济阳区隶属山东省济南市，位于山东省西北部。当地游览点有「刘台子遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%8E%E9%98%B3%E5%8C%BA",
+        "https://www.gov.cn/zhengce/content/2019-10/16/content_5440577.htm",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370126": {
+      "name": "商河县",
+      "description": "商河县隶属山东省济南市。当地有「商河温泉基地」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%95%86%E6%B2%B3%E5%8E%BF",
+        "https://jnmhc.jinan.gov.cn/col120179/art/2025/art_120179_4828018.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370302": {
+      "name": "淄川区",
+      "description": "淄川区位于山东省淄博市中部。可以从「蒲松龄故居·聊斋城」和「潭溪山」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B7%84%E5%B7%9D%E5%8C%BA",
+        "https://www.atlasofchina.com/places/zichuan-pu-songling-liaozhai-city/",
+        "https://www.atlasofchina.com/#place=zichuan-tanxishan",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370303": {
+      "name": "张店区",
+      "description": "张店区是山东省淄博市下辖的市辖区。可以从「淄博陶瓷琉璃博物馆」和「淄博市博物馆」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%BA%97%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=zibo-ceramics-glass-museum",
+        "https://www.atlasofchina.com/places/zibo-museum/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370304": {
+      "name": "博山区",
+      "description": "博山区位于山东省淄博市南部。可以从「博山陶瓷琉璃艺术中心」和「原山国家森林公园」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=boshan-ceramics-glass-art-centre",
+        "https://www.atlasofchina.com/#place=boshan-yuanshan-forest-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370305": {
+      "name": "临淄区",
+      "description": "临淄区隶属山东省淄博市，位于山东省中部。当地游览点包括「中国古车博物馆」和「临淄墓群」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B4%E6%B7%84%E5%8C%BA",
+        "https://www.atlasofchina.com/places/linzi-china-ancient-cart-museum/",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370306": {
+      "name": "周村区",
+      "description": "周村区是山东省淄博市下辖的市辖区。当地有「周村古商城景区」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%91%A8%E6%9D%91%E5%8C%BA",
+        "https://boftec.zibo.gov.cn/cec/news/detail?newsid=1762",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370321": {
+      "name": "桓台县",
+      "description": "桓台县隶属山东省淄博市，位于山东省中部偏北。可以从「王渔洋故里」和「马踏湖国家湿地公园」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A1%93%E5%8F%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=huantai-wang-yuyang-hometown",
+        "https://www.atlasofchina.com/#place=huantai-mati-lake-wetland-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370322": {
+      "name": "高青县",
+      "description": "高青县隶属山东省淄博市。当地游览点包括「国井酒文化博览园」和「天鹅湖国际慢城」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9D%92%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=gaoqing-guojing-liquor-culture-park",
+        "https://www.atlasofchina.com/#place=gaoqing-swan-lake-slow-city",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370502": {
+      "name": "东营区",
+      "description": "东营区是山东省东营市下辖的市辖区。当地游览点包括「揽翠湖旅游度假区」和「黄河三角洲动物园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E8%90%A5%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=dongying-lancuihu-resort",
+        "https://www.atlasofchina.com/#place=dongying-yellow-river-delta-zoo",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370503": {
+      "name": "河口区",
+      "description": "河口区是山东省东营市下辖的市辖区。可以从「孤岛槐树林温泉」和「鸣翠湖湿地」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=dongying-gudao-locust-forest",
+        "https://www.atlasofchina.com/#place=dongying-mingcuihu-wetland",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370505": {
+      "name": "垦利区",
+      "description": "垦利区是山东省东营市下辖的市辖区。当地游览点包括「天宁寺」和「红滩湿地」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%9E%A6%E5%88%A9%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=dongying-tianning-temple",
+        "https://www.atlasofchina.com/#place=dongying-hongtan-wetland",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370522": {
+      "name": "利津县",
+      "description": "利津县隶属山东省东营市，位于山东省北部。当地游览点有「老街长巷」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%B4%A5%E5%8E%BF",
+        "https://www.sdxc.gov.cn/fzgg/whtzgg/202410/t20241008_14913816.htm",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370523": {
+      "name": "广饶县",
+      "description": "广饶县位于山东省东营市南部。当地游览点包括「孙子文化旅游区」和「红色刘集」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%BF%E9%A5%B6%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=guangrao-sunzi-culture-tourism-area",
+        "https://www.atlasofchina.com/#place=guangrao-red-liuji",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370781": {
+      "name": "青州市",
+      "description": "青州市是山东省潍坊市下辖的县级市。当地游览点包括「九龙峪」和「仰天山国家森林公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B7%9E%E5%B8%82",
+        "https://www.atlasofchina.com/#place=qingzhou-jiulongyu",
+        "https://www.atlasofchina.com/#place=qingzhou-yangtianshan-forest-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "370783": {
+      "name": "寿光市",
+      "description": "寿光市是山东省潍坊市下辖的县级市。当地游览点包括「寿光极地海洋世界」和「寿光蔬菜高科技示范园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AF%BF%E5%85%89%E5%B8%82",
+        "https://www.atlasofchina.com/#place=shouguang-polar-ocean-world",
+        "https://www.atlasofchina.com/#place=shouguang-vegetable-hi-tech-demonstration-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371402": {
+      "name": "德城区",
+      "description": "德城区是山东省德州市下辖的市辖区。当地游览点包括「董子园」和「德州市博物馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=dezhou-dongzi-garden",
+        "https://www.atlasofchina.com/places/dezhou-museum/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371403": {
+      "name": "陵城区",
+      "description": "陵城区隶属山东省德州市，地处鲁西北平原。当地游览点有「颜真卿公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%99%B5%E5%9F%8E%E5%8C%BA",
+        "https://zgjjjc.ccdi.gov.cn/bqml/bqxx/202507/t20250721_435787.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371422": {
+      "name": "宁津县",
+      "description": "宁津县隶属山东省德州市，位于山东省西北部。当地有「德百杂技蟋蟀谷」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%AE%81%E6%B4%A5%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=ningjin-debai-acrobatics-cricket-valley",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371423": {
+      "name": "庆云县",
+      "description": "庆云县隶属山东省德州市。当地有「海岛金山寺」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BA%86%E4%BA%91%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=qingyun-haidao-jinshan-temple",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371424": {
+      "name": "临邑县",
+      "description": "临邑县隶属山东省德州市。当地游览点有「祢衡公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B4%E9%82%91%E5%8E%BF",
+        "https://wap.dm.ttdm.cn/landscape/60/henggongyuan.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371425": {
+      "name": "齐河县",
+      "description": "齐河县隶属山东省德州市。可以从「泉城欧乐堡梦幻世界」和「泉城欧乐堡海洋极地世界」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BD%90%E6%B2%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=qihe-ole-fortress-dream-world",
+        "https://www.atlasofchina.com/#place=qihe-ole-fortress-polar-ocean-world",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371426": {
+      "name": "平原县",
+      "description": "平原县隶属山东省德州市，位于山东省西北部。当地游览点有「琵琶湾公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%8E%9F%E5%8E%BF",
+        "https://www.amap.com/place/B0FFG1TJJU",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371427": {
+      "name": "夏津县",
+      "description": "夏津县隶属山东省德州市。当地有「德百温泉度假村」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%8F%E6%B4%A5%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xiajin-debai-hot-spring-resort",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371428": {
+      "name": "武城县",
+      "description": "武城县隶属山东省德州市。当地有「四女寺风景区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%9F%8E%E5%8E%BF",
+        "https://dezhou.dzwww.com/qx/wc/202404/t20240429_14085902.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371481": {
+      "name": "乐陵市",
+      "description": "乐陵市隶属山东省德州市，位于山东省北部。当地有「千年枣林景区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B9%90%E9%99%B5%E5%B8%82",
+        "https://www.atlasofchina.com/#place=leling-thousand-year-jujube-forest",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371482": {
+      "name": "禹城市",
+      "description": "禹城市是山东省德州市下辖的县级市。当地有「禹王亭博物馆」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%A6%B9%E5%9F%8E%E5%B8%82",
+        "https://www.dezhoudaily.com/tupian/p/1680723.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371503": {
+      "name": "茌平区",
+      "description": "茌平区隶属山东省聊城市，位于山东省西部。当地有「金牛湖国家湿地公园」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8C%8C%E5%B9%B3%E5%8C%BA",
+        "https://liaocheng.iqilu.com/ztxq/chiping/2024/0704/5679394.shtml",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371526": {
+      "name": "高唐县",
+      "description": "高唐县隶属山东省聊城市。当地有「兴国寺塔」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%94%90%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=gaotang-xingguo-temple-pagoda",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371581": {
+      "name": "临清市",
+      "description": "临清市是山东省聊城市下辖的县级市。当地游览点包括「宛园」和「临清运河钞关」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B4%E6%B8%85%E5%B8%82",
+        "https://www.atlasofchina.com/#place=linqing-wanyuan-garden",
+        "https://www.atlasofchina.com/#place=linqing-canal-customs-house",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371602": {
+      "name": "滨城区",
+      "description": "滨城区是山东省滨州市下辖的市辖区。可以从「杜受田故居」和「蒲湖风景区」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BB%A8%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=binzhou-du-shoutian-residence",
+        "https://www.atlasofchina.com/#place=binzhou-puhu-scenic-area",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371603": {
+      "name": "沾化区",
+      "description": "沾化区是山东省滨州市下辖的市辖区。当地有「沾化冬枣生态旅游区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B2%BE%E5%8C%96%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=zhanhua-winter-jujube-eco-tourism-area",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371621": {
+      "name": "惠民县",
+      "description": "惠民县隶属山东省滨州市。可以从「魏集古镇」和「孙武古城」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%83%A0%E6%B0%91%E5%8E%BF",
+        "https://www.atlasofchina.com/places/huimin-weiji-ancient-town/",
+        "https://www.atlasofchina.com/#place=huimin-sun-wu-ancient-city",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371622": {
+      "name": "阳信县",
+      "description": "阳信县隶属山东省滨州市。当地游览点有「鲁北民俗文化产业园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%98%B3%E4%BF%A1%E5%8E%BF",
+        "https://www.yxctjt.com/show-39-19-1.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371623": {
+      "name": "无棣县",
+      "description": "无棣县隶属山东省滨州市。当地有「无棣古城」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%97%A0%E6%A3%A3%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=wudi-ancient-city",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371625": {
+      "name": "博兴县",
+      "description": "博兴县位于山东省滨州市南部。可以从「打渔张森林公园」和「麻大湖」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%85%B4%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=boxing-dayuzhang-forest-park",
+        "https://www.atlasofchina.com/#place=boxing-mada-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "371681": {
+      "name": "邹平市",
+      "description": "邹平市是山东省滨州市下辖的县级市。当地有「鹤伴山旅游景区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%82%B9%E5%B9%B3%E5%B8%82",
+        "https://hebanshan.net/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420102": {
+      "name": "江岸区",
+      "description": "江岸区是湖北省武汉市下辖的市辖区。当地游览点包括「武汉规划展示馆」和「京汉铁路总工会旧址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%B2%B8%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuhan-planning-exhibition-hall",
+        "https://www.atlasofchina.com/places/wuhan-jinghan-railway-union-site/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420103": {
+      "name": "江汉区",
+      "description": "江汉区是湖北省武汉市下辖的市辖区。可以从「武汉博物馆」和「国民政府第六战区受降堂旧址」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%B1%89%E5%8C%BA",
+        "https://www.atlasofchina.com/places/wuhan-museum/",
+        "https://www.atlasofchina.com/#place=wuhan-sixth-war-zone-surrender-hall",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420104": {
+      "name": "硚口区",
+      "description": "硚口区是湖北省武汉市下辖的市辖区。当地游览点包括「武汉园博园」和「长江文明馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%A1%9A%E5%8F%A3%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuhan-garden-expo-park",
+        "https://www.atlasofchina.com/#place=wuhan-changjiang-civilization-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420105": {
+      "name": "汉阳区",
+      "description": "汉阳区是湖北省武汉市下辖的市辖区。当地游览点包括「知音文化旅游区」和「晴川阁」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B1%89%E9%98%B3%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuhan-zhiyin-cultural-area",
+        "https://www.atlasofchina.com/places/wuhan-qingchuan-pavilion/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420106": {
+      "name": "武昌区",
+      "description": "武昌区是湖北省武汉市下辖的市辖区。可以从「武汉农民运动讲习所旧址」和「辛亥革命博物院」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuhan-peasant-movement-institute",
+        "https://www.atlasofchina.com/places/wuhan-xinhai-revolution-museum/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420107": {
+      "name": "青山区",
+      "description": "青山区是湖北省武汉市下辖的市辖区。当地有「武钢文化旅游区」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E5%8C%BA_%28%E6%AD%A6%E6%B1%89%E5%B8%82%29",
+        "https://www.atlasofchina.com/#place=wuhan-wisco-steelworks-tourism-zone",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420111": {
+      "name": "洪山区",
+      "description": "洪山区是湖北省武汉市下辖的市辖区。当地游览点包括「武汉植物园」和「中国地质大学逸夫博物馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%8C%BA",
+        "https://wbg.cas.cn/lxfs/",
+        "https://www.atlasofchina.com/places/wuhan-cug-yifu-museum/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420112": {
+      "name": "东西湖区",
+      "description": "东西湖区是湖北省武汉市下辖的市辖区。当地游览点有「武汉极地海洋度假区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%9C%E8%A5%BF%E6%B9%96%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuhan-polar-ocean-resort",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420113": {
+      "name": "汉南区",
+      "description": "汉南区是湖北省武汉市下辖的市辖区。当地游览点有「纱帽江滩广场」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8D%97%E5%8C%BA",
+        "https://www.whkfq.gov.cn/xxgk/fdzdgk/shgysy/whty/202005/t20200510_1301817.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420114": {
+      "name": "蔡甸区",
+      "description": "蔡甸区隶属湖北省武汉市，地处江汉平原。当地游览点包括「武汉体育中心」和「九真山」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%94%A1%E7%94%B8%E5%8C%BA",
+        "https://www.atlasofchina.com/places/wuhan-sports-center/",
+        "https://www.atlasofchina.com/#place=caidian-jiuzhen-mountain",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420115": {
+      "name": "江夏区",
+      "description": "江夏区是湖北省武汉市下辖的市辖区。可以从「中山舰博物馆」和「梁湖漫乡」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%A4%8F%E5%8C%BA",
+        "https://www.atlasofchina.com/places/jiangxia-zhongshan-warship-museum/",
+        "https://www.atlasofchina.com/#place=jiangxia-lianghu-manxiang",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420116": {
+      "name": "黄陂区",
+      "description": "黄陂区是湖北省武汉市下辖的市辖区。可以从「木兰文化生态旅游区」和「盘龙城遗址」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%99%82%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuhan-mulan-cultural-ecological-tourist-area",
+        "https://www.atlasofchina.com/places/huangpi-panlongcheng/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420117": {
+      "name": "新洲区",
+      "description": "新洲区是湖北省武汉市下辖的市辖区。当地游览点包括「武汉紫薇都市田园」和「凤娃古寨」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B4%B2%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=wuhan-ziwei-urban-pastoral-park",
+        "https://www.atlasofchina.com/#place=wuhan-fengwa-ancient-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420202": {
+      "name": "黄石港区",
+      "description": "黄石港区是湖北省黄石市下辖的市辖区。当地有「华新水泥厂旧址」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E7%9F%B3%E6%B8%AF%E5%8C%BA",
+        "https://www.atlasofchina.com/places/huangshi-huaxin-cement-works/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420203": {
+      "name": "西塞山区",
+      "description": "西塞山区位于湖北省黄石市东部。当地有「汉冶萍煤铁厂矿旧址」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A1%9E%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=huangshi-hanyeping-ironworks-site",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420204": {
+      "name": "下陆区",
+      "description": "下陆区是湖北省黄石市下辖的市辖区。当地有「东方山」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%8B%E9%99%86%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=huangshi-dongfang-mountain",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420205": {
+      "name": "铁山区",
+      "description": "铁山区位于湖北省黄石市西部。当地有「黄石国家矿山公园」，可以了解这一带的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=huangshi-national-mine-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420222": {
+      "name": "阳新县",
+      "description": "阳新县隶属湖北省黄石市。可以从「仙岛湖」和「滴水涯」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%98%B3%E6%96%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yangxin-xiandao-lake",
+        "https://www.atlasofchina.com/#place=yangxin-dishuiya-waterfalls",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420281": {
+      "name": "大冶市",
+      "description": "大冶市隶属湖北省黄石市，位于湖北省东南部，地处幕阜山脉北侧。当地游览点包括「铜绿山古铜矿遗址」和「上冯古村」。",
+      "sources": [
+        "https://www.hbdaye.gov.cn/zjdy/zrdl/201107/t20110729_438106.html",
+        "https://www.atlasofchina.com/places/daye-tonglushan-ancient-copper-mine/",
+        "https://www.atlasofchina.com/#place=daye-shangfeng-ancient-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "local_overview"
+    },
+    "420702": {
+      "name": "梁子湖区",
+      "description": "梁子湖区是湖北省鄂州市下辖的市辖区。当地游览点包括「梁子岛」和「凤栖绿洲生态文明博览园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%AD%90%E6%B9%96%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=liangzihu-liangzi-island",
+        "https://www.atlasofchina.com/#place=liangzihu-fengqi-oasis-expo-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420703": {
+      "name": "华容区",
+      "description": "华容区是湖北省鄂州市下辖的市辖区。当地有「杏福园」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%AE%B9%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=huarong-xingfuyuan-farm-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420704": {
+      "name": "鄂城区",
+      "description": "鄂城区是湖北省鄂州市下辖的市辖区。可以从「莲花山」和「西山风景区」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%84%82%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=ezhou-lianhua-mountain-park",
+        "https://www.atlasofchina.com/#place=ezhou-xishan-scenic-area",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "420984": {
+      "name": "汉川市",
+      "description": "汉川市隶属湖北省孝感市，地处江汉平原腹地。当地有「天屿湖」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202512/t20251223_2700344.html",
+        "https://www.atlasofchina.com/#place=hanchuan-tianyu-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "local_overview"
+    },
+    "421083": {
+      "name": "洪湖市",
+      "description": "洪湖市是湖北省荆州市下辖的县级市。当地游览点包括「洪湖湿地生态旅游区」和「悦兮半岛」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B4%AA%E6%B9%96%E5%B8%82",
+        "https://www.atlasofchina.com/#place=honghu-wetland-tourist-area",
+        "https://www.atlasofchina.com/#place=honghu-yuexi-peninsula-hot-spring-resort",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421102": {
+      "name": "黄州区",
+      "description": "黄州区是湖北省黄冈市下辖的市辖区。可以从「东坡赤壁」和「遗爱湖」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%B7%9E%E5%8C%BA",
+        "https://www.atlasofchina.com/places/huanggang-dongpo-chibi/",
+        "https://www.atlasofchina.com/places/huanggang-yiai-lake/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421121": {
+      "name": "团风县",
+      "description": "团风县隶属湖北省黄冈市。当地有「大崎山森林公园」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%9B%A2%E9%A3%8E%E5%8E%BF",
+        "https://www.hgswly.cn/show/scenicspot/detail?id=97&nodeId=1368",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421123": {
+      "name": "罗田县",
+      "description": "罗田县隶属湖北省黄冈市，位于湖北省东北部。可以从「天堂寨」和「薄刀峰」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%BD%97%E7%94%B0%E5%8E%BF",
+        "https://www.atlasofchina.com/places/luotian-tiantangzhai/",
+        "https://www.atlasofchina.com/#place=luotian-bodaofeng",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421124": {
+      "name": "英山县",
+      "description": "英山县隶属湖北省黄冈市，位于湖北省东北部。可以从「四季花海」和「毕昇墓」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%B1%B1%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=yingshan-four-seasons-flower-sea",
+        "https://www.atlasofchina.com/#place=yingshan-bi-sheng-tomb",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421125": {
+      "name": "浠水县",
+      "description": "浠水县隶属湖北省黄冈市。可以从「三角山」和「万年台戏台」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%A0%E6%B0%B4%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xishui-sanjiaoshan",
+        "https://www.atlasofchina.com/#place=xishui-wanniantai-stage",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421126": {
+      "name": "蕲春县",
+      "description": "蕲春县隶属湖北省黄冈市，位于湖北省东部。当地游览点包括「普阳观」和「李山生态旅游区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%95%B2%E6%98%A5%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=qichun-puyang-temple",
+        "https://www.atlasofchina.com/#place=qichun-lishan-eco-tourism-area",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421127": {
+      "name": "黄梅县",
+      "description": "黄梅县隶属湖北省黄冈市。当地游览点包括「五祖寺」和「四祖寺」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%A2%85%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=huangmei-wuzu-temple",
+        "https://www.atlasofchina.com/#place=huangmei-sizu-temple",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421181": {
+      "name": "麻城市",
+      "description": "麻城市隶属湖北省黄冈市，位于湖北省东北部。可以从「龟峰山」和「五脑山国家森林公园」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%BA%BB%E5%9F%8E%E5%B8%82",
+        "https://www.atlasofchina.com/#place=macheng-guifeng-mountain",
+        "https://www.atlasofchina.com/#place=macheng-wunaoshan-forest-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421182": {
+      "name": "武穴市",
+      "description": "武穴市隶属湖北省黄冈市，位于湖北省东南部。当地游览点包括「广济时光景区」和「通天河景区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%AD%A6%E7%A9%B4%E5%B8%82",
+        "https://www.atlasofchina.com/#place=wuxue-guangji-shiguang-park",
+        "https://www.atlasofchina.com/#place=wuxue-tongtian-river-scenic-area",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421202": {
+      "name": "咸安区",
+      "description": "咸安区是湖北省咸宁市下辖的市辖区。可以从「三江森林温泉」和「太乙温泉」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%92%B8%E5%AE%89%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=xianning-sanjiang-forest-hot-spring",
+        "https://www.atlasofchina.com/#place=xianning-taiyi-hot-spring",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421221": {
+      "name": "嘉鱼县",
+      "description": "嘉鱼县隶属湖北省咸宁市。可以从「山湖温泉」和「田野乡村公园」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%98%89%E9%B1%BC%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=jiayu-shanhu-hot-spring",
+        "https://www.atlasofchina.com/#place=jiayu-tianye-countryside-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421222": {
+      "name": "通城县",
+      "description": "通城县隶属湖北省咸宁市，位于湖北省东南部。当地有「药姑山·古瑶村」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%9F%8E%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=tongcheng-yaogu-mountain-guyao-village",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421223": {
+      "name": "崇阳县",
+      "description": "崇阳县隶属湖北省咸宁市，位于湖北省东南部。当地有「柃蜜小镇·白崖山」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B4%87%E9%98%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=chongyang-lingmi-town-baiyashan",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421224": {
+      "name": "通山县",
+      "description": "通山县隶属湖北省咸宁市，位于湖北省东南部。可以从「九宫山」和「隐水洞」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%B1%B1%E5%8E%BF",
+        "https://www.atlasofchina.com/places/tongshan-jiugong-mountain/",
+        "https://www.atlasofchina.com/#place=tongshan-yinshui-cave",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "421281": {
+      "name": "赤壁市",
+      "description": "赤壁市是湖北省咸宁市下辖的县级市。可以从「陆水湖」和「龙佑赤壁温泉」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%B5%A4%E5%A3%81%E5%B8%82",
+        "https://www.atlasofchina.com/#place=chibi-lushui-lake",
+        "https://www.atlasofchina.com/#place=chibi-longyou-hot-spring-resort",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "429004000": {
+      "name": "仙桃市",
+      "description": "仙桃市是湖北省下辖的县级市。当地游览点包括「梦里水乡」和「沔阳小镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BB%99%E6%A1%83%E5%B8%82",
+        "https://www.atlasofchina.com/#place=xiantao-mengli-shuixiang",
+        "https://www.atlasofchina.com/#place=xiantao-mianyang-town",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430102": {
+      "name": "芙蓉区",
+      "description": "芙蓉区是湖南省长沙市下辖的市辖区。当地游览点包括「天心阁」和「隆平水稻文化园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8A%99%E8%93%89%E5%8C%BA",
+        "https://www.atlasofchina.com/places/changsha-tianxin-pavilion/",
+        "https://www.atlasofchina.com/#place=changsha-longping-rice-culture-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430103": {
+      "name": "天心区",
+      "description": "天心区是湖南省长沙市下辖的市辖区。可以从「长沙生态动物园」和「湖南省地质博物馆」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%BF%83%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=changsha-ecological-zoo",
+        "https://www.atlasofchina.com/places/changsha-hunan-museum-of-geology/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430104": {
+      "name": "岳麓区",
+      "description": "岳麓区是湖南省长沙市下辖的市辖区。当地游览点包括「洋湖湿地公园」和「华谊兄弟电影小镇」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%BA%93%E5%8C%BA",
+        "https://www.atlasofchina.com/places/changsha-yanghu-wetland-park/",
+        "https://www.atlasofchina.com/#place=changsha-huayi-brothers-movie-town",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430105": {
+      "name": "开福区",
+      "description": "开福区是湖南省长沙市下辖的市辖区。可以从「清水塘」和「长沙园林生态园」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%BC%80%E7%A6%8F%E5%8C%BA",
+        "https://www.atlasofchina.com/places/changsha-qingshuitang-xiang-district-committee-site/",
+        "https://www.atlasofchina.com/#place=changsha-landscape-ecology-garden",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430111": {
+      "name": "雨花区",
+      "description": "雨花区位于湖南省长沙市东南部。可以从「湖南省植物园」和「石燕湖」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%9B%A8%E8%8A%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=changsha-hunan-botanical-garden",
+        "https://www.atlasofchina.com/#place=changsha-shiyan-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430112": {
+      "name": "望城区",
+      "description": "望城区是湖南省长沙市下辖的市辖区。可以从「长沙铜官窑遗址」和「千龙湖」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9C%9B%E5%9F%8E%E5%8C%BA",
+        "https://www.atlasofchina.com/places/wangcheng-tongguan-kiln-site/",
+        "https://www.atlasofchina.com/#place=wangcheng-qianlong-lake",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430121": {
+      "name": "长沙县",
+      "description": "长沙县隶属湖南省长沙市。可以从「三珍虎园」和「影珠山」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=changsha-county-sanzhen-tiger-park",
+        "https://www.atlasofchina.com/#place=changsha-county-yingzhu-mountain",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430181": {
+      "name": "浏阳市",
+      "description": "浏阳市位于湖南省长沙市东部。可以从「胡耀邦故居」和「周洛大峡谷」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B5%8F%E9%98%B3%E5%B8%82",
+        "https://www.atlasofchina.com/places/liuyang-hu-yaobang-former-residence/",
+        "https://www.atlasofchina.com/#place=liuyang-zhouluo-grand-canyon",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430202": {
+      "name": "荷塘区",
+      "description": "荷塘区是湖南省株洲市下辖的市辖区。当地游览点有「仙庾岭旅游度假区」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%A1%98%E5%8C%BA",
+        "https://www.hunan.gov.cn/topic/qdgj/nxkl/gzjxs/szx/202601/t20260112_33890674.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430203": {
+      "name": "芦淞区",
+      "description": "芦淞区是湖南省株洲市下辖的市辖区。当地有「大京风景区」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8A%A6%E6%B7%9E%E5%8C%BA",
+        "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/201909/t20190910_5470926.html",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430204": {
+      "name": "石峰区",
+      "description": "石峰区是湖南省株洲市下辖的市辖区。当地游览点有「株洲方特欢乐世界」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%B3%B0%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=zhuzhou-fantawild-adventure",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430211": {
+      "name": "天元区",
+      "description": "天元区位于湖南省株洲市西南部。当地游览点包括「神农城」和「株洲博物馆」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%85%83%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=zhuzhou-shennong-city",
+        "https://www.atlasofchina.com/#place=zhuzhou-museum",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430212": {
+      "name": "渌口区",
+      "description": "渌口区隶属湖南省株洲市，位于湖南省中部偏东。当地有「磨山遗址」，可以了解这一带的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B8%8C%E5%8F%A3%E5%8C%BA",
+        "https://www.gov.cn/zhengce/content/2019-10/16/content_5440577.htm",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430281": {
+      "name": "醴陵市",
+      "description": "醴陵市隶属湖南省株洲市，位于湖南省东部。可以从「李立三故居」和「渌江书院」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%86%B4%E9%99%B5%E5%B8%82",
+        "https://www.atlasofchina.com/#place=liling-li-lisan-former-residence",
+        "https://www.atlasofchina.com/#place=liling-lujiang-academy",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430304": {
+      "name": "岳塘区",
+      "description": "岳塘区是湖南省湘潭市下辖的市辖区。可以从「昭山」和「盘龙大观园」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B2%B3%E5%A1%98%E5%8C%BA",
+        "https://www.atlasofchina.com/places/yuetang-mount-zhao/",
+        "https://www.atlasofchina.com/#place=yuetang-panlong-grand-view-garden",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430602": {
+      "name": "岳阳楼区",
+      "description": "岳阳楼区是湖南省岳阳市下辖的市辖区。当地游览点包括「圣安寺」和「慈氏塔」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%98%B3%E6%A5%BC%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=yueyang-shengan-temple",
+        "https://www.atlasofchina.com/places/yueyang-cishi-pagoda/",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430603": {
+      "name": "云溪区",
+      "description": "云溪区隶属湖南省岳阳市，位于湖南省东北部。当地游览点包括「大矶头遗址」和「铜鼓山遗址」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BA%91%E6%BA%AA%E5%8C%BA",
+        "http://www.ncha.gov.cn/module/download/downfile.jsp?classid=0&filename=1406261621052128423.pdf",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430611": {
+      "name": "君山区",
+      "description": "君山区是湖南省岳阳市下辖的市辖区。可以从「君山野生荷花世界」和「江豚湾」了解当地的山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%B1%B1%E5%8C%BA",
+        "https://www.atlasofchina.com/#place=junshan-wild-lotus-world",
+        "https://www.atlasofchina.com/#place=junshan-jiangtun-bay",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430621": {
+      "name": "岳阳县",
+      "description": "岳阳县位于湖南省岳阳市中部。可以从「张谷英村」和「大云山」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%98%B3%E5%8E%BF",
+        "https://www.atlasofchina.com/places/yueyang-county-zhangguying-village/",
+        "https://www.atlasofchina.com/#place=yueyang-county-dayunshan",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430624": {
+      "name": "湘阴县",
+      "description": "湘阴县隶属湖南省岳阳市。可以从「左宗棠文化园」和「洋沙湖」了解当地的历史文化和山水风光。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B9%98%E9%98%B4%E5%8E%BF",
+        "https://www.atlasofchina.com/#place=xiangyin-zuo-zongtang-cultural-park",
+        "https://www.atlasofchina.com/#place=xiangyin-yangsha-lake-resort",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430626": {
+      "name": "平江县",
+      "description": "平江县隶属湖南省岳阳市，位于湖南省东北部。可以从「幕阜山」和「平江起义纪念馆」了解当地的山水风光和历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%9F%E5%8E%BF",
+        "https://www.atlasofchina.com/places/pingjiang-mufu-mountain/",
+        "https://www.atlasofchina.com/#place=pingjiang-uprising-memorial",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430681": {
+      "name": "汨罗市",
+      "description": "汨罗市隶属湖南省岳阳市，位于湖南省东北部。可以从「屈子文化园」和「任弼时故居」了解当地的历史文化。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B1%A8%E7%BD%97%E5%B8%82",
+        "https://www.atlasofchina.com/places/miluo-quzi-cultural-park/",
+        "https://www.atlasofchina.com/#place=miluo-ren-bishi-residence",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    },
+    "430682": {
+      "name": "临湘市",
+      "description": "临湘市是湖南省岳阳市下辖的县级市。当地游览点包括「6501景区」和「五尖山国家森林公园」。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%B4%E6%B9%98%E5%B8%82",
+        "https://www.atlasofchina.com/#place=linxiang-6501-tunnels",
+        "https://www.atlasofchina.com/#place=linxiang-wujianshan-forest-park",
+        "https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov/releases/tag/2025.251231.260403"
+      ],
+      "source_kind": "verified_encyclopedia"
+    }
+  }
+}

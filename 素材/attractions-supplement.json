@@ -1,0 +1,274 @@
+[
+  {
+    "county_id": "120115",
+    "name": "小辛码头村",
+    "category": "乡村旅游",
+    "summary": "宝坻区黄庄镇潮白河畔的村落，是文旅部推荐线路「稻香宝地游」的一站。",
+    "source": "https://zhuanti.mct.gov.cn/dhxlsfn2022/tianjin/detail/2397.html",
+    "level": null
+  },
+  {
+    "county_id": "130111",
+    "name": "三苏祖籍文化博物馆",
+    "category": "博物馆",
+    "summary": "馆内设苏东坡祖籍纪念馆及东栾、西眉展厅，介绍苏味道事迹和三苏的家族渊源。",
+    "source": "https://wenwu.hebei.gov.cn/system/2026/03/30/030379400.shtml",
+    "level": null
+  },
+  {
+    "county_id": "130125",
+    "name": "牛王寨风景区",
+    "category": "自然景观",
+    "summary": "位于行唐县城寨乡的郜河流域，可沿山路游览峡谷和水边景观。",
+    "source": "https://gs.ctrip.com/html5/you/sight/xingtang2534/5716017.html",
+    "level": null
+  },
+  {
+    "county_id": "130127",
+    "name": "赵南星祠堂",
+    "category": "历史遗迹",
+    "summary": "由赵氏宗祠改名而来，馆内用图文和实物介绍明代政治家、文学家赵南星。",
+    "source": "https://www.gyx.gov.cn/columns/9fe9f395-e1da-40b5-9382-a9fd83321c4d/index.html",
+    "level": null
+  },
+  {
+    "county_id": "130128",
+    "name": "北极台",
+    "category": "历史遗迹",
+    "summary": "深泽县城区的古建筑，登台可俯瞰周边街区。",
+    "source": "https://www.xiongan.gov.cn/2024-07/12/c_1212379963.htm",
+    "level": null
+  },
+  {
+    "county_id": "130204",
+    "name": "金山森林公园",
+    "category": "城市公园",
+    "summary": "位于古冶区城区西北部，园内有登山步道和观景台。",
+    "source": "https://visitcn.com.cn/zh/provinces/hebei/tangshan/tangshan-guye",
+    "level": null
+  },
+  {
+    "county_id": "130205",
+    "name": "唐山花海南区",
+    "category": "城市公园",
+    "summary": "开平区开平镇的花卉景观区，是唐山花海的南片。",
+    "source": "https://you.ctrip.com/sight/tangshan200/145715583.html",
+    "level": null
+  },
+  {
+    "county_id": "130635",
+    "name": "蠡县博物馆",
+    "category": "博物馆",
+    "summary": "展馆设梁斌、黄胄专题展和蠡县历史文化陈列。",
+    "source": "https://wenwu.hebei.gov.cn/system/2023/09/27/030253914.shtml",
+    "level": null
+  },
+  {
+    "county_id": "130927",
+    "name": "南皮县博物馆",
+    "category": "博物馆",
+    "summary": "南皮县的地方博物馆，可从馆方资料了解当地历史文化陈列。",
+    "source": "https://wenwu.hebei.gov.cn/system/2023/09/27/030253888.shtml",
+    "level": null
+  },
+  {
+    "county_id": "130930",
+    "name": "八极拳展演馆",
+    "category": "非遗场馆",
+    "summary": "由孟村八极拳国际培训中心改扩建而来，承担八极拳展演和交流活动。",
+    "source": "https://mw.hebei.gov.cn/system/2023/12/25/030269834.shtml",
+    "level": null
+  },
+  {
+    "county_id": "131028",
+    "name": "大厂影视小镇",
+    "category": "文化场馆或景观",
+    "summary": "廊坊市政府介绍的影视产业小镇，有影视制作和拍摄场景。",
+    "source": "https://www.lf.gov.cn/Item/151586.aspx",
+    "level": null
+  },
+  {
+    "county_id": "340827",
+    "name": "古雷池廉洁文化教育基地",
+    "category": "文化场馆或景观",
+    "summary": "借雷池典故串起望江地方历史与孝德文化，是当地的廉洁文化教育场所。",
+    "source": "https://www.aqjjjc.gov.cn/index.php?a=show&c=index&catid=31&id=31451&m=content",
+    "level": null
+  },
+  {
+    "county_id": "360104",
+    "name": "八大山人梅湖景区",
+    "category": "文化场馆或景观",
+    "summary": "青云谱区以画家八大山人为主题的文化景区，游览内容包括纪念场馆和梅湖景观。",
+    "source": "https://qyp.nc.gov.cn/qypqrmzf/cxzf/202512/e88cabf15035414498763bab44c55a1d.shtml",
+    "level": "4A"
+  },
+  {
+    "county_id": "360321",
+    "name": "莲花一支枪纪念馆",
+    "category": "纪念馆",
+    "summary": "纪念馆由清代宾兴馆改建，介绍莲花一支枪的革命故事。",
+    "source": "https://www.celaj.gov.cn/col12/168799.html",
+    "level": null
+  },
+  {
+    "county_id": "361024",
+    "name": "相山",
+    "category": "自然景观",
+    "summary": "位于崇仁县相山镇，山地景观与相山道教遗迹相连。",
+    "source": "https://www.juour.cn/jiangxi/crxwlj/index.html",
+    "level": null
+  },
+  {
+    "county_id": "370126",
+    "name": "商河温泉基地",
+    "category": "温泉",
+    "summary": "位于商河县商西路8号，以当地温泉资源为基础，设有泡汤和康养项目。",
+    "source": "https://jnmhc.jinan.gov.cn/col120179/art/2025/art_120179_4828018.html",
+    "level": "3A"
+  },
+  {
+    "county_id": "370306",
+    "name": "周村古商城景区",
+    "category": "历史街区",
+    "summary": "位于淄博市周村区，老街保留了明清商业建筑与传统商号，是当地鲁商文化的展示地。",
+    "source": "https://boftec.zibo.gov.cn/cec/news/detail?newsid=1762",
+    "level": "5A"
+  },
+  {
+    "county_id": "370522",
+    "name": "老街长巷",
+    "category": "非遗街区",
+    "summary": "利津县利用旧街巷打造的非遗文化街，集中展示沿黄民俗与传统技艺。",
+    "source": "https://www.sdxc.gov.cn/fzgg/whtzgg/202410/t20241008_14913816.htm",
+    "level": null
+  },
+  {
+    "county_id": "371403",
+    "name": "颜真卿公园",
+    "category": "城市公园",
+    "summary": "陵城区的家风文化主题公园，园内文博苑保存颜真卿书写的《东方朔画赞碑》。",
+    "source": "https://zgjjjc.ccdi.gov.cn/bqml/bqxx/202507/t20250721_435787.html",
+    "level": null
+  },
+  {
+    "county_id": "371424",
+    "name": "祢衡公园",
+    "category": "城市公园",
+    "summary": "位于临邑县德平镇，以东汉人物祢衡为主题，陈列其作品及后世题咏。",
+    "source": "https://wap.dm.ttdm.cn/landscape/60/henggongyuan.html",
+    "level": null
+  },
+  {
+    "county_id": "371426",
+    "name": "琵琶湾公园",
+    "category": "城市公园",
+    "summary": "位于平原县城，园内有形似琵琶的湖和文昌阁。",
+    "source": "https://www.amap.com/place/B0FFG1TJJU",
+    "level": null
+  },
+  {
+    "county_id": "371428",
+    "name": "四女寺风景区",
+    "category": "自然与人文景观",
+    "summary": "位于武城县四女寺一带，可沿古运河观景并了解当地孝德传说。",
+    "source": "https://dezhou.dzwww.com/qx/wc/202404/t20240429_14085902.html",
+    "level": null
+  },
+  {
+    "county_id": "371482",
+    "name": "禹王亭博物馆",
+    "category": "博物馆",
+    "summary": "禹城市的博物馆，以当地大禹治水文化和禹王亭为主题。",
+    "source": "https://www.dezhoudaily.com/tupian/p/1680723.html",
+    "level": null
+  },
+  {
+    "county_id": "371503",
+    "name": "金牛湖国家湿地公园",
+    "category": "湿地公园",
+    "summary": "茌平区的湖滨湿地公园，设有观湖和观鸟的景观步道。",
+    "source": "https://liaocheng.iqilu.com/ztxq/chiping/2024/0704/5679394.shtml",
+    "level": null
+  },
+  {
+    "county_id": "371622",
+    "name": "鲁北民俗文化产业园",
+    "category": "非遗场馆",
+    "summary": "位于阳信县水落坡镇，以鲁北民俗和传统器物展示为特色。",
+    "source": "https://www.yxctjt.com/show-39-19-1.html",
+    "level": null
+  },
+  {
+    "county_id": "371681",
+    "name": "鹤伴山旅游景区",
+    "category": "自然景观",
+    "summary": "位于邹平市西董街道，是以山林景观为主的游览地。",
+    "source": "https://hebanshan.net/",
+    "level": null
+  },
+  {
+    "county_id": "420113",
+    "name": "纱帽江滩广场",
+    "category": "公共休闲空间",
+    "summary": "位于汉南区纱帽街，列入武汉开发区公布的当地文化广场名录。",
+    "source": "https://www.whkfq.gov.cn/xxgk/fdzdgk/shgysy/whty/202005/t20200510_1301817.html",
+    "level": null
+  },
+  {
+    "county_id": "421121",
+    "name": "大崎山森林公园",
+    "category": "森林公园",
+    "summary": "位于团风县贾庙乡，以大崎山一带的山地森林为主要游览内容。",
+    "source": "https://www.hgswly.cn/show/scenicspot/detail?id=97&nodeId=1368",
+    "level": null
+  },
+  {
+    "county_id": "430202",
+    "name": "仙庾岭旅游度假区",
+    "category": "旅游度假区",
+    "summary": "位于株洲市荷塘区仙庾镇，是以山林和乡村休闲为特色的省级旅游度假区。",
+    "source": "https://www.hunan.gov.cn/topic/qdgj/nxkl/gzjxs/szx/202601/t20260112_33890674.html",
+    "level": null
+  },
+  {
+    "county_id": "430203",
+    "name": "大京风景区",
+    "category": "自然景观",
+    "summary": "位于株洲市芦淞区白关镇大京片区，是当地山水游览地。",
+    "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/201909/t20190910_5470926.html",
+    "level": null
+  },
+  {
+    "county_id": "120119",
+    "name": "盘山风景名胜区",
+    "category": "自然景观",
+    "summary": "天津蓟州区的山地景区，游览线路可见古塔、寺院和山林。",
+    "source": "https://www.tj.gov.cn/sq/yztj/jqjs/202005/t20200520_2467998.html",
+    "level": "5A"
+  },
+  {
+    "county_id": "120119",
+    "name": "黄崖关长城",
+    "category": "历史遗迹",
+    "summary": "位于蓟州北部山区，可游览关城与沿山脊分布的长城。",
+    "source": "https://www.tj.gov.cn/sy/zwdt/gqdt/202609/t20260918_7377074.html",
+    "level": null
+  },
+  {
+    "county_id": "360123",
+    "name": "安义古村群",
+    "category": "历史村落",
+    "summary": "位于安义县石鼻镇，由罗田、水南、京台三个村落相连，保留多处明清民居。",
+    "source": "https://anyi.nc.gov.cn/ayxzf/xwgxljgggs2021/202507/62b791dafa064d6b860876d2c1941c30.shtml",
+    "level": "4A"
+  },
+  {
+    "county_id": "360123",
+    "name": "宗山米粉小镇",
+    "category": "乡村旅游",
+    "summary": "位于安义县黄洲镇，有米粉博物馆与手工作坊，可以了解宗山手工米粉的制作技艺。",
+    "source": "https://anyi.nc.gov.cn/ayxzf/hzzu/nav_tt.shtml",
+    "level": null
+  }
+]
