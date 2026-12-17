@@ -1,0 +1,808 @@
+{
+  "county-110101-1": {
+    "name": "便宜坊焖炉烤鸭",
+    "source": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsayh6399136.shtml",
+    "source_image": "https://n.sinaimg.cn/spider20261210/533/w800h533/20261210/6777-f7b79f22b75926738089b57ee6337f01.png",
+    "publisher": "北京市文旅局 · 新浪新闻",
+    "sha256": "8cfed89f49722d3f34598d690e979a2fd350ddba4db922591b63c8699a9fb6c7",
+    "county": "110101"
+  },
+  "county-110101-2": {
+    "name": "都一处烧麦",
+    "source": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsayh6399136.shtml",
+    "source_image": "https://n.sinaimg.cn/spider20261210/434/w800h434/20261210/2742-1fa82a4866bec77059b7221a64afbe12.png",
+    "publisher": "北京市文旅局 · 新浪新闻",
+    "sha256": "efb01a4ab15a8a36c9da079c30e6fa34744de2a077f704b35a8522c853770dfd",
+    "county": "110101"
+  },
+  "county-110102-1": {
+    "name": "护国寺小吃",
+    "source": "https://www.visitbeijing.com.cn/article/47QmSWkULM5",
+    "source_image": "https://img-rs.visitbeijing.com.cn/image/31702c797332da2ca80c9f60480cc400c5.jpg",
+    "publisher": "北京旅游网",
+    "sha256": "10129c867cdbacead28ca61a5e554a82d93ceb4bb46b12eb7b7f899cb00e7742",
+    "county": "110102"
+  },
+  "county-110102-2": {
+    "name": "全聚德挂炉烤鸭",
+    "source": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsayh6399136.shtml",
+    "source_image": "https://n.sinaimg.cn/spider20261210/375/w800h375/20261210/1ef3-8d70dc89afccf322919dc8c45ef4eec6.png",
+    "publisher": "北京市文旅局 · 新浪新闻",
+    "sha256": "b31fb1776a4ec1c6f59dbf81174bd87f9db66b3e4070441f16d9853601b2e837",
+    "county": "110102"
+  },
+  "county-120106-1": {
+    "name": "耳朵眼炸糕",
+    "source": "https://www.baike.com/wiki/%E8%80%B3%E6%9C%B5%E7%9C%BC%E7%82%B8%E7%B3%95",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/0afb5b9969464adcb171f7f89db25309~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "d34e717e31aebe8288ad3f0f9cddddd35eca8316316d87d8a0d3f95bbd2787a5",
+    "county": "120106"
+  },
+  "county-120106-2": {
+    "name": "大福来锅巴菜",
+    "source": "https://www.sohu.com/a/220723257_701632",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20180203/f38c5f9cfb384faa8371b3c1900f1122.jpeg",
+    "publisher": "搜狐",
+    "sha256": "09cc5bfe8932c480afc79b1eb10e7e5e82ca91effc7929df7a2c2045478c0590",
+    "county": "120106"
+  },
+  "county-120114-1": {
+    "name": "杨村糕干",
+    "source": "https://www.tesegu.com/techan/263004.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/002/034/32/9737028bf2bf11f7e8734f39fe1bfb8067sKnw.jpg",
+    "publisher": "特色谷",
+    "sha256": "7088383efc6cc394f6a9144000471310cbc533bd2dec9b38a3e026f958414eaa",
+    "county": "120114"
+  },
+  "county-120119-1": {
+    "name": "子火烧",
+    "source": "https://www.baike.com/wiki/%E5%AD%90%E7%81%AB%E7%83%A7",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/fe265c0f57734b69879d6e946e2193af~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "0c344113eb9ef28fdb5a890ea571b5991b7ea97a57f178f4df0d4b6ebf0b1de5",
+    "county": "120119"
+  },
+  "county-130109-1": {
+    "name": "藁城宫面",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/726.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "4f4e7cbda8f0c2e549e4122f80862b863635cb825336b527043a8186386cd5fb",
+    "county": "130109"
+  },
+  "county-130121-1": {
+    "name": "井陉抿须儿",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/721.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "d778af017b8cc8101a6e36efd4a7517eb0382060ce1600f1b25769b5f0994b58",
+    "county": "130121"
+  },
+  "county-130123-1": {
+    "name": "正定崩肝儿",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/720.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "03252c433212b4ec7b87613575427537aa20f3e1da565059cf60b19da142509d",
+    "county": "130123"
+  },
+  "county-130126-1": {
+    "name": "灵寿腌肉面",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/727.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "32ae61c8e809905b3c0d79cda141b1e40f61eeb0d194729cddf633834a52128a",
+    "county": "130126"
+  },
+  "county-130128-1": {
+    "name": "西河肉糕",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/722.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "8bf4577a7d5fe222eb09754b3c566e01533d12b2999c193ddac558190f12369b",
+    "county": "130128"
+  },
+  "county-130129-1": {
+    "name": "菜锅煮饺子",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/723.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "ddc5c510aab4234637fbc3e9271436640751f81be8c664a6ef50cbbdf44c4f7c",
+    "county": "130129"
+  },
+  "county-130130-1": {
+    "name": "无极饸饹",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/728.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "9532e40226d3e98c0908135a380e1a364b31ecc0dc1cf40cc52aba7e70d5b124",
+    "county": "130130"
+  },
+  "county-130131-1": {
+    "name": "平山油鬼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/729.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "0e8e3f3a4f7191fb1f256c60dfba495c4c06bddf67a072b733acd750439f692b",
+    "county": "130131"
+  },
+  "county-130132-1": {
+    "name": "因村驴肉",
+    "source": "https://www.tesegu.com/techan/53977.html",
+    "source_image": "https://www.tesegu.com/public/upload/2018/T6d1fO23E2LHCfj9JambOg0uSXJtaKAf7kOS0o_240x240.jpg",
+    "publisher": "特色谷",
+    "sha256": "bcaa1dd29c876b1e92543f1dd242e07319fade9be2d44cfaeb3ee7ee0f27fab9",
+    "county": "130132"
+  },
+  "county-130133-1": {
+    "name": "猴爬杆炒饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/724.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "3512a7be1f8b0c1f792d17a8aeebe352deb389508626fcaa0ccbd42e4fa27a57",
+    "county": "130133"
+  },
+  "county-130181-1": {
+    "name": "辛集盘丝饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/817.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "10f2097634ad1e6e4ce34fb02b002ebe16a2fa1a054cd6452df82311b626eb32",
+    "county": "130181"
+  },
+  "county-130208-1": {
+    "name": "丰润蜂蜜麻糖",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/254e3870383a48c19b779f8d807aac4c.jpeg",
+    "publisher": "搜狐",
+    "sha256": "3fd3a047d0ebb73669f46a9ead4ac33e01df56a63a95a7447acda7bfcc494634",
+    "county": "130208"
+  },
+  "county-130225-1": {
+    "name": "吊桥缸炉烧饼",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/85cdb731a5cc4b4db6496bb239af1f9b.jpeg",
+    "publisher": "搜狐",
+    "sha256": "7c58f75efde323eae4d5957360178372d25e169200f70ed02d7a607eada87f43",
+    "county": "130225"
+  },
+  "county-130229-1": {
+    "name": "玉田酸溜粉坨",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/757.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "ef10766a575f24308e6d5d94a2434c0d1596662f614c2394134ed7702a593647",
+    "county": "130229"
+  },
+  "county-130302-1": {
+    "name": "老二位饺子",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/bb347d98e0e940e6a51eb44dd8610e74.jpeg",
+    "publisher": "搜狐",
+    "sha256": "1d9a964fbb117c140bd006e635a3d8c771d56c540810dcd910a7487ea1d0fd56",
+    "county": "130302"
+  },
+  "county-130303-1": {
+    "name": "长城饽椤饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/747.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "c5a4773d7d39c31e99efce221b0c39be4c9d6c560d41cd807167840caf1368b3",
+    "county": "130303"
+  },
+  "county-130321-1": {
+    "name": "青龙粘豆包",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/749.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "1236664b64b9cda1451f87bebb09a9408319b13199a8bf3ff185a7479b9bb0e4",
+    "county": "130321"
+  },
+  "county-130322-1": {
+    "name": "昌黎赵家馆饺子",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/5aa9ca972e65430ba0d7df865b6d229e.jpeg",
+    "publisher": "搜狐",
+    "sha256": "a6b25705269d158eccb26a21812e47c4859544acad68cb259c397657698aa8b0",
+    "county": "130322"
+  },
+  "county-130525-1": {
+    "name": "隆尧羊汤",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/797.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "cb57863223f972e0b0148a24a80becdd644cb1fbc2df5b83237ef9f7438c4c3b",
+    "county": "130525"
+  },
+  "county-130528-1": {
+    "name": "西关饸饹面",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/dc6714830f9f48d284a5a6e2cf417b71.jpeg",
+    "publisher": "搜狐",
+    "sha256": "f784b79923b6bddd02c6ce6314e087235f25c3cd915b4faa802808f332eab784",
+    "county": "130528"
+  },
+  "county-130531-1": {
+    "name": "广宗薄饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/792.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "5eea9bb4f514d57f0bcd6ff84d7d8d73290096d261d2ade20b09379061c30889",
+    "county": "130531"
+  },
+  "county-130532-1": {
+    "name": "平乡卷蒸子",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/794.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "115668d3afeaff254953a21d38707f4c9b0892c92ce6b5e21ebae15dcac2c9eb",
+    "county": "130532"
+  },
+  "county-130534-1": {
+    "name": "清河菜豆腐",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/796.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "97009e4adfec3658a25100e723385c83a5a8fa349eab1eb7cd910bdae99e50b2",
+    "county": "130534"
+  },
+  "county-130606-1": {
+    "name": "白运章包子",
+    "source": "https://www.baike.com/wiki/%E7%99%BD%E8%BF%90%E7%AB%A0%E5%8C%85%E5%AD%90",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/4a54d03780c7417897f47b4c99c1d1c4~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "b4fc3c6b6a3964cd951a699af3493a8105135bb98014d063a7f2cd7766280b15",
+    "county": "130606"
+  },
+  "county-130606-2": {
+    "name": "白家牛肉罩饼",
+    "source": "https://www.sohu.com/a/534226369_121106842",
+    "source_image": "https://p2.itc.cn/q_70/images03/20220331/50749e32a4374992acdbadb386bed6cd.jpeg",
+    "publisher": "搜狐",
+    "sha256": "1b8b834063bdd1b4a74ce76838a74c3e06e319c6198dc0f4fcac58f72d26be3a",
+    "county": "130606"
+  },
+  "county-130609-1": {
+    "name": "漕河驴肉火烧",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/764.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "ec649debd08b2de6b144a867ae8ccc897f1fc2692e3e3f25ec7d7c995042261c",
+    "county": "130609"
+  },
+  "county-130626-1": {
+    "name": "棒子面饽饽",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/774.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "ba7e0198e03bcf8ec9ca91874f74f68be67e6e9955af63e29c0d89b7f09b60a7",
+    "county": "130626"
+  },
+  "county-130630-1": {
+    "name": "涞源黄米粘糕",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/766.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "0a75899a00b8c7f200ebbc9720907613cc1fe2405c8f77e56a67756791935bc7",
+    "county": "130630"
+  },
+  "county-130634-1": {
+    "name": "曲阳黑闺女饺子",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/767.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "8d3cb4f7010f2952e4707ecc8f6328e21725b05398ba5fd414df115940d818e3",
+    "county": "130634"
+  },
+  "county-130638-1": {
+    "name": "雄县炸千子",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/818.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "6a01adc78a9025de3396347117eb6fba1f3732b9b3aa02822c7e47e71de4b163",
+    "county": "130638"
+  },
+  "county-130682-1": {
+    "name": "定州焖子",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/816.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "ef053c393aa4303c15fe07e6fc7d494cc5eb369d5e3249871feb6f7d98bb2c71",
+    "county": "130682"
+  },
+  "county-130682-2": {
+    "name": "定州新宗熏肉",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/83d7e93638a3463aa097361c91f4bbfe.jpeg",
+    "publisher": "搜狐",
+    "sha256": "c84a455cdce3c5cb1335b8428d4557712cf3e4e6a7c07fc1ae400e36f7466a0c",
+    "county": "130682"
+  },
+  "county-130683-1": {
+    "name": "安国马蹄烧饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/770.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "3e06a132c2b56eec0a1ce90688b7a757134471d362dc2b867ecd1a6b2c27bf31",
+    "county": "130683"
+  },
+  "county-130683-2": {
+    "name": "安国清真油酥烧饼",
+    "source": "https://www.sohu.com/a/759648166_121106842",
+    "source_image": "https://q0.itc.cn/q_70/images03/20240223/f4eba79f220e413198be8c759d844f1c.jpeg",
+    "publisher": "搜狐",
+    "sha256": "547a85a4645ab04f5fe155e1f50e07de304b950a3a7897c5036fad33f26b7264",
+    "county": "130683"
+  },
+  "county-130684-1": {
+    "name": "高碑店豆腐丝",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/771.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "e5e77263c6aed165eb4ec3495b4e8298ff3824ebafd9dd4c2035817b8675a7eb",
+    "county": "130684"
+  },
+  "county-130726-1": {
+    "name": "蔚县粉坨",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/741.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "7fb5c9b7f5dffb98d3ebe98f6f69e09a88e32dfe08d3cd60cbe02a40d2ba486b",
+    "county": "130726"
+  },
+  "county-130727-1": {
+    "name": "阳原圪渣饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/743.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "18fcaea4111c9c072efd8d111f185aac3694ccac614ddcfc3f58ffb8e6be11bd",
+    "county": "130727"
+  },
+  "county-130728-1": {
+    "name": "柴沟堡熏肉",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/742.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "7ab1bc25676043c8d6420aa463fe66c9992231659449de2572f1ae28841b7a7f",
+    "county": "130728"
+  },
+  "county-130730-1": {
+    "name": "怀来菜焙子",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/740.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "24abe0778feb38b5ab4fd6b30a2130013df22ddda533dcec5dbfc76100b88cc2",
+    "county": "130730"
+  },
+  "county-130731-1": {
+    "name": "涿鹿玉米凉粉",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/744.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "aac6920c01fffe742d0b3740092874b5b8857fbada35a3660a84d78759f1467e",
+    "county": "130731"
+  },
+  "county-130821-1": {
+    "name": "承德县烙糕",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/732.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "3726875d89f373349d6571c4b217586c2b8b3194a0d284d2468664f12aa4bfd8",
+    "county": "130821"
+  },
+  "county-130824-1": {
+    "name": "煎饼卷酸菜",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/734.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "a3ee445cb7c6886c5c05d7dc9da8a3459b49724957af1d7f54a86c51e582f142",
+    "county": "130824"
+  },
+  "county-130826-1": {
+    "name": "丰宁黄油烙饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/733.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "891419968ec0adef094c65bba77c60bc4834bb4515981158b15d9738a97fd846",
+    "county": "130826"
+  },
+  "county-130827-1": {
+    "name": "都山水豆腐",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/731.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "5a4c9dbcd1c66ee682288f29c5d43f9dc366ebe57f54eadfa5a32bb4d31d6fd6",
+    "county": "130827"
+  },
+  "county-130881-1": {
+    "name": "平泉御膳糖饼",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/2c4c2468923d489bb7b72433fc9c0059.jpeg",
+    "publisher": "搜狐",
+    "sha256": "263be236bbef00dc19e7a508b0625e64a8ce56e3dacc9510de694346a7587c5c",
+    "county": "130881"
+  },
+  "county-130923-1": {
+    "name": "东光全卤面",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/775.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "31407ad4f425fd0a55183fe693bfb93f339d674342049b1d3a96bf8e97b9e106",
+    "county": "130923"
+  },
+  "county-130926-1": {
+    "name": "窝北香肠",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/780.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "77f432fa02d5e81c9f13dfb81c6b089fb8ceef2747ed5cbb8e131637c6455460",
+    "county": "130926"
+  },
+  "county-130927-1": {
+    "name": "小米面窝头",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/783.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "b30ed14ad6077974b0bae061bbfb46692a77302371eb0e8fb29dc1050bd8fd7a",
+    "county": "130927"
+  },
+  "county-130981-1": {
+    "name": "泊头老豆腐",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/782.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "6cd382bce0a19d310bef41bd78d71bf6c6c1bd34adf2fe7ec2b28f23bba48727",
+    "county": "130981"
+  },
+  "county-130982-1": {
+    "name": "任丘茄子饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/779.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "84b00975ada753938f0b96698b668de3d088e8236281cfbfa8d68681b4cd4fd6",
+    "county": "130982"
+  },
+  "county-130983-1": {
+    "name": "黄骅吊炉烧饼",
+    "source": "https://www.sohu.com/a/334270992_652727",
+    "source_image": "http://5b0988e595225.cdn.sohucs.com/images/20190816/7c6c81a068e64a749ac234eee62b35c4.jpeg",
+    "publisher": "搜狐",
+    "sha256": "aadbc3a33df4e56da8d39fb14b41144245c7a4801b86a6eda87e0433f3cb8e5a",
+    "county": "130983"
+  },
+  "county-131022-1": {
+    "name": "固安豆泡汤",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/759.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "4fc567c6e2adb3343b1932d21849c2546f43963c37fd87087ed8d420d11d4a5f",
+    "county": "131022"
+  },
+  "county-131023-1": {
+    "name": "烧饼熏肉夹肠",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/761.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "73814b62929dc77a37838fa52b717c01be018d8a3e7c498e07b119d8cca2884d",
+    "county": "131023"
+  },
+  "county-131024-1": {
+    "name": "香河肉饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/758.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "13364f0831b9d6c5faefe0694041fc91e6343c4bca44d3fab50022108e45320a",
+    "county": "131024"
+  },
+  "county-131081-1": {
+    "name": "霸州素冒汤",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/762.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "9be9b6ab5e61608c40a3f2087c27241602d82450c47af2a25fb9fcba789cc985",
+    "county": "131081"
+  },
+  "county-131082-1": {
+    "name": "三河豆腐丝",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/760.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "3a20a9a2bd65fc6d468b515242e7f5fedae3bd45b02ac3878bf88ab2ca4ba521",
+    "county": "131082"
+  },
+  "county-131103-1": {
+    "name": "冀州焖饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/789.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "73d07e90375953158ce4b78d469068249b1e53d7ed86867d7e4bcb7f7bd4bfe9",
+    "county": "131103"
+  },
+  "county-131124-1": {
+    "name": "饶阳金丝杂面",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/785.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "7cc1bd0edcc834600bd759c410b14a343dd96f59ada93357a2bcf6c59c5af234",
+    "county": "131124"
+  },
+  "county-131126-1": {
+    "name": "郭庄旋饼",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/787.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "8fed52b906372ae15beb5f9673598b3188ff82cc48da3c006820690d98f2770b",
+    "county": "131126"
+  },
+  "county-131127-1": {
+    "name": "景县粉玍大",
+    "source": "https://www.thepaper.cn/newsDetail_forward_2663847",
+    "source_image": "https://image.thepaper.cn/www/image/12/507/786.jpg",
+    "publisher": "澎湃新闻 · 河北百县百味",
+    "sha256": "3e5fc7204b46354eeb0ada37f034ebf1f73c772ccfa86549ccca9b6ae8c6d523",
+    "county": "131127"
+  },
+  "county-140223-1": {
+    "name": "广灵豆腐干",
+    "source": "https://www.baike.com/wiki/%E5%B9%BF%E7%81%B5%E8%B1%86%E8%85%90%E5%B9%B2",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/9165e7dbe4e744b6b7a80d647e65c905~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "cb19b774eee79c1c65b39ed43c16deb05f2314e176e3f8fa2246caae8a63accf",
+    "county": "140223"
+  },
+  "county-140224-1": {
+    "name": "灵丘苦荞凉粉",
+    "source": "https://www.sohu.com/a/757707207_120161493",
+    "source_image": "https://q3.itc.cn/images01/20240212/9083e15f1bb546c49380d49896caa8f0.png",
+    "publisher": "搜狐",
+    "sha256": "fb54c1d1da4062774e530b7f6bf498f9cdbb0d440a080b2374378d8f5a36067c",
+    "county": "140224"
+  },
+  "county-140224-2": {
+    "name": "灵丘黄烧饼",
+    "source": "https://www.sohu.com/a/894212679_253235",
+    "source_image": "https://q7.itc.cn/images01/20250512/c23cda13076f4551979192b0f3380fb2.jpeg",
+    "publisher": "搜狐",
+    "sha256": "87549ea9eb46ba097baa3eb0020e34bbbdc0372f582ded21796eb186f2b45aaa",
+    "county": "140224"
+  },
+  "county-330802-1": {
+    "name": "邵永丰麻饼",
+    "source": "https://www.tesegu.com/techan/262321.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/002/024/73/883e21f60b4d5096b21ff86e889b1056AIzc9c.jpg",
+    "publisher": "特色谷",
+    "sha256": "a8198217b6b043b122c974e5a93f552b4705ce28c812a45f0731b225b99cd4d7",
+    "county": "330802"
+  },
+  "county-330822-1": {
+    "name": "常山贡面",
+    "source": "https://www.tesegu.com/techan/39204.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/001/385/94/91a382e1431656e70fda07e93ed51378PFOyrd_240x240.jpg",
+    "publisher": "特色谷",
+    "sha256": "eaed1afef4402cda39ce3ecc3f11fee428517d3fce51c976fa89815919112f28",
+    "county": "330822"
+  },
+  "county-331122-1": {
+    "name": "缙云烧饼",
+    "source": "https://www.baike.com/wiki/%E7%BC%99%E4%BA%91%E7%83%A7%E9%A5%BC",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/0efa2c13579142fa94d728c1f4c0c6f3~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "12c661511f1ef1e655346f42834ba3f67e61810df28639ff1442fd3523e8ab53",
+    "county": "331122"
+  },
+  "county-341702-1": {
+    "name": "贵池小粑",
+    "source": "https://www.thepaper.cn/newsDetail_forward_21687472",
+    "source_image": "https://imagepphcloud.thepaper.cn/pph/image/235/669/85.jpg",
+    "publisher": "澎湃新闻",
+    "sha256": "ef28903e0a8ebb8342e5cf1cedc5acf44b72bcdc246ed9300b67449cbf7a5399",
+    "county": "341702"
+  },
+  "county-350405-1": {
+    "name": "沙县小吃",
+    "source": "https://www.tesegu.com/techan/31728.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/001/127/12/95a1a2e05c06925ba8c4af4ee8c860965k55q5_240x240.jpg",
+    "publisher": "特色谷",
+    "sha256": "65a8dd257753c4c084ade5340a8243822db8eaf675c3b69cb62afb179f0a82e9",
+    "county": "350405"
+  },
+  "county-350429-1": {
+    "name": "泰宁碧玉卷",
+    "source": "https://swt.fj.gov.cn/xxgk/jgzn/jgcs/fwyfzc/mcpx/202209/t20220912_5990891.htm",
+    "source_image": "https://swt.fj.gov.cn/xxgk/jgzn/jgcs/fwyfzc/mcpx/202209/W020220912552041320494.jpg",
+    "publisher": "福建省商务厅",
+    "sha256": "0e406bc3180560159f1f5745a73b59edf3b266056b6da208dc7b724d242a2eb9",
+    "county": "350429"
+  },
+  "county-350429-2": {
+    "name": "泰宁状元糍",
+    "source": "https://www.sohu.com/a/895923824_121123837",
+    "source_image": "https://q8.itc.cn/q_70/images03/20250516/b0cf9fb20a0b4851aa6c2f08fb5f186e.png",
+    "publisher": "搜狐",
+    "sha256": "755f52e44f147374341bdf67b4040472dae5ed7874792edc071a56e243ffcb85",
+    "county": "350429"
+  },
+  "county-350429-3": {
+    "name": "泰宁暖菇包",
+    "source": "https://www.sohu.com/a/895923824_121123837",
+    "source_image": "https://q7.itc.cn/q_70/images03/20250516/ce8be984d8a64eeab5d4fb051ddaf51a.png",
+    "publisher": "搜狐",
+    "sha256": "1419dbbf81cfe044fecac854f1b826d00080b1ae538c3525c8bc78b680c85fed",
+    "county": "350429"
+  },
+  "county-360203-1": {
+    "name": "景德镇饺子粑",
+    "source": "https://www.jdz.gov.cn/zjcd/mljdz/ms/t932930.shtml",
+    "source_image": "https://www.jdz.gov.cn/zjcd/mljdz/ms/W020231117372457800022_ORIGIN.jpg",
+    "publisher": "景德镇市人民政府",
+    "sha256": "bedfd3774511a174ce02e7a307bd52687ddf791341606acd1d81e64c4c06a722",
+    "county": "360203"
+  },
+  "county-360681-1": {
+    "name": "贵溪灯芯糕",
+    "source": "https://www.tesegu.com/techan/27266.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/000/977/60/6809e91a793cc4f3ad5860f2c2d657f144w67Q_240x240.jpg",
+    "publisher": "特色谷",
+    "sha256": "fcf836f47b459822ed329482d887e9908204280ae6ff896665e54eeb48e7e7ee",
+    "county": "360681"
+  },
+  "county-360735-1": {
+    "name": "石城鱼头粉",
+    "source": "https://www.shicheng.gov.cn/scxzf/c114478/202509/7f8977c6398c4336b2168024e6df7c82.shtml",
+    "source_image": "https://mmbiz.qpic.cn/mmbiz_jpg/stRSf5bAQQWiapaiahQRyiaoibvZvIaw3qyQZFs67n0MdsoFsMQJdSvZCPX5S5Z4rNywcQlOHx4r9tAjIQhe0F569A/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1#imgIndex=29",
+    "publisher": "石城县人民政府",
+    "sha256": "8a56ef1dedfa5c070070e6d6e4ed9e275e45c15a2c7fb60ac9d246602dd40495",
+    "county": "360735"
+  },
+  "county-360735-2": {
+    "name": "石城肉丸",
+    "source": "https://www.shicheng.gov.cn/scxzf/c114478/202501/4dc18a05925b42ab822c4d2b59b41462.shtml",
+    "source_image": "https://mmbiz.qpic.cn/mmbiz_jpg/stRSf5bAQQVMgIOLia6LVrwibr50MFGsxCOk9pGsoPnABBz5wkmhFhtMYKibAo5U856GiaRf9FwJhfUDyR71kFpOxg/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1",
+    "publisher": "石城县人民政府",
+    "sha256": "56732af87397c03b8622104dc26fe4ea2c1997ed9b6003fa0e831e9784bda192",
+    "county": "360735"
+  },
+  "county-360735-3": {
+    "name": "石城薯芋饺",
+    "source": "https://www.shicheng.gov.cn/scxzf/c114478/202501/4dc18a05925b42ab822c4d2b59b41462.shtml",
+    "source_image": "https://mmbiz.qpic.cn/mmbiz_jpg/stRSf5bAQQVMgIOLia6LVrwibr50MFGsxCVBh3dib0ef7AKfWTfsmldqstNrvHImUiaBYeeHVuK3fNx3pynRMKmuVQ/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1",
+    "publisher": "石城县人民政府",
+    "sha256": "5dcf06e54b2a8a360c5bbbefd72e5f1d10a98e6f344a3b01546d664545db8e42",
+    "county": "360735"
+  },
+  "county-361028-1": {
+    "name": "资溪畲味花生",
+    "source": "https://k.sina.cn/article_2001717811_774fca33019016g5o.html?from=news&subch=onews",
+    "source_image": "http://k.sinaimg.cn/n/sinakd20241001s/200/w600h400/20241001/7cde-c0f3c872e7751a432d3f69a55b28efed.jpg/w700d1q75cms.jpg",
+    "publisher": "新浪新闻",
+    "sha256": "922312b55ed49a45908a53c585d2b4a2b372fbb5e20776009cd0d945aed51203",
+    "county": "361028"
+  },
+  "county-361028-2": {
+    "name": "资溪面包",
+    "source": "https://www.baike.com/wiki/%E8%B5%84%E6%BA%AA%E9%9D%A2%E5%8C%85",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/ec42839751e7456b8251accbb1c4aef7~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "57b589297da2ef6e334637732fadee8dd295d1d2d397a5ce6df1ebf6786a6010",
+    "county": "361028"
+  },
+  "county-361124-2": {
+    "name": "铅山灯盏粿",
+    "source": "https://www.thepaper.cn/newsDetail_forward_25397593",
+    "source_image": "https://imagepphcloud.thepaper.cn/pph/image/279/482/999.jpg",
+    "publisher": "澎湃新闻",
+    "sha256": "e5bbdc5570dd75e7716fccebee4947a82ae85375a0482810feb0065353fecc04",
+    "county": "361124"
+  },
+  "county-371526-1": {
+    "name": "高唐老豆腐",
+    "source": "https://www.baike.com/wiki/%E9%AB%98%E5%94%90%E8%80%81%E8%B1%86%E8%85%90",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/6d56e4ece99c4f2f9490eb030ccb298e~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "83ba4e5a58f826fec9f0c6af6bf5fb5d2408daf9d9fa60bdfbd8988163630ed7",
+    "county": "371526"
+  },
+  "county-411622-1": {
+    "name": "逍遥胡辣汤",
+    "source": "https://www.tesegu.com/techan/27369.html",
+    "source_image": "https://www.tesegu.com/public/upload/2018/m4vMw3VI22dwd6Y27Ep0vr8h3vDrZpet8slUHx.jpg",
+    "publisher": "特色谷",
+    "sha256": "ce68dba0233d20a6e3f34be99b6177365c14c79459848bb37d39a4fc3aec9d6d",
+    "county": "411622"
+  },
+  "county-420102-1": {
+    "name": "老通城豆皮",
+    "source": "https://m.thepaper.cn/newsDetail_forward_25386263",
+    "source_image": "https://imagepphcloud.thepaper.cn/pph/image/279/352/91.jpg",
+    "publisher": "澎湃新闻",
+    "sha256": "cba4869488c4d180967faca58e1512b32710db08391b03799e02cb47f2625f20",
+    "county": "420102"
+  },
+  "county-420106-1": {
+    "name": "曹祥泰酥京果",
+    "source": "https://www.tesegu.com/techan/263790.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/002/055/57/919e7e1c869a637007c9cfb3622708d1a771Lt.jpg",
+    "publisher": "特色谷",
+    "sha256": "3ef0e9f73ff0016f7c0472d924d7d51bb95c73f990945c7f728bc479a8d0503c",
+    "county": "420106"
+  },
+  "county-420222-1": {
+    "name": "浮屠玉油面",
+    "source": "https://www.sohu.com/a/479376962_100265243",
+    "source_image": "https://p1.itc.cn/images01/20210724/95ef605ae88e4f41a20907607e9c54dc.jpeg",
+    "publisher": "搜狐",
+    "sha256": "0e40736f77e70d25d8f1ce49900996f93033372e426ba2e226abfc508dfee459",
+    "county": "420222"
+  },
+  "county-420281-1": {
+    "name": "还地桥鱼面",
+    "source": "https://www.sohu.com/a/479376962_100265243",
+    "source_image": "https://p8.itc.cn/images01/20210724/e0bfac3bee27412386f33455032e286b.jpeg",
+    "publisher": "搜狐",
+    "sha256": "0344ad0fcf2363da9e5c923ad1349bfb5f887e93bfd3c31e7886f1f99e0801f1",
+    "county": "420281"
+  },
+  "county-421102-1": {
+    "name": "黄州烧梅",
+    "source": "https://www.sohu.com/a/557579649_121124450",
+    "source_image": "https://p8.itc.cn/q_70/images03/20220615/05fdaefc756a415b9902c9a5a16c1205.jpeg",
+    "publisher": "搜狐",
+    "sha256": "0d835a80050f98140de04be8e7edd8ed455bd4a60037a9e3b6144585ba0b7ea1",
+    "county": "421102"
+  },
+  "county-421123-1": {
+    "name": "罗田手工油面",
+    "source": "https://www.tesegu.com/techan/40833.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/001/442/95/5f8d3d310fcf7903af59e8a71e2064f8GsLYZP_240x240.jpg",
+    "publisher": "特色谷",
+    "sha256": "a6b40f11c0ecd6c58bd101297c21cfe034d8766d3951a69b8602f0d89c242fcd",
+    "county": "421123"
+  },
+  "county-421182-1": {
+    "name": "武穴酥糖",
+    "source": "https://www.baike.com/wiki/%E6%AD%A6%E7%A9%B4%E9%85%A5%E7%B3%96",
+    "source_image": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/2151123ccaf948a5ad92719a1a9501de~tplv-xv4ileqgde-image.image",
+    "publisher": "快懂百科",
+    "sha256": "fc4eb8443a71d930694ebaf6183d996730d66a1ebe4678c8ab940b3ae3864688",
+    "county": "421182"
+  },
+  "county-430626-1": {
+    "name": "平江法饼",
+    "source": "https://www.pingjiang.gov.cn/35040/35046/content_2375925.html",
+    "source_image": "https://www.pingjiang.gov.cn/uploadfiles/202605/20260505192632703143_s.jpg",
+    "publisher": "平江县人民政府",
+    "sha256": "3d74e747c20a66476ac9b889692f8eab9a4c6f0b6b8240f6ed6c3b1425f46c27",
+    "county": "430626"
+  },
+  "county-430626-2": {
+    "name": "平江酱干",
+    "source": "https://www.pingjiang.gov.cn/35040/35046/content_2375925.html",
+    "source_image": "https://www.pingjiang.gov.cn/uploadfiles/202605/20260505192631668661_s.jpg",
+    "publisher": "平江县人民政府",
+    "sha256": "c039d25492754dd8e18cf8cb6a48fffcea953f1dd3e1228f93c86b2c10f08ab9",
+    "county": "430626"
+  },
+  "county-430626-3": {
+    "name": "平江辣条",
+    "source": "https://www.pingjiang.gov.cn/35040/35046/content_2375925.html",
+    "source_image": "https://www.pingjiang.gov.cn/uploadfiles/202605/20260505192631303392_s.jpg",
+    "publisher": "平江县人民政府",
+    "sha256": "31b5ad3e58bbe1695f151494ca85bee738b8f20c55057972bd4093fb3dbd4050",
+    "county": "430626"
+  },
+  "dish-28487": {
+    "name": "河间驴肉火烧",
+    "source": "https://www.tesegu.com/techan/28487.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/001/014/35/2e3fc7727a4e3e5dc5191fc7a4e2751504VmHc.jpg",
+    "publisher": "特色谷",
+    "sha256": "ad2c4be37a147f6630b03f50d448dc38b271ee82ab074f239c84a73962011c8a"
+  },
+  "dish-50213": {
+    "name": "开封杏仁茶",
+    "source": "https://www.tesegu.com/techan/50213.html",
+    "source_image": "https://www.tesegu.com/public/upload/photos/000/001/756/59/99b98cdc77be389c1589cce6936fa6b1Soe1I1.jpg",
+    "publisher": "特色谷",
+    "sha256": "8bd35083f292175e669c760d79fac45b260e2943f887d4619a2ac1459b81a32d"
+  }
+}
