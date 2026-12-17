@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-370832.webp",
+    "image_caption": "水泊梁山",
+    "source": "https://commons.wikimedia.org/wiki/File:Shuipo_Liangshan_(2910779405).jpg",
+    "evidence": "https://www.atlasofchina.com/places/liangshan-shuipo-liangshan/",
+    "attraction": "水泊梁山"
+  },
+  "credit": {
+    "file": "county-370832.webp",
+    "original": "Mount Liang (Shuipo Liangshan Scenic Area) (水泊梁山)",
+    "author": "kanegen from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shuipo_Liangshan_(2910779405).jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/liangshan-shuipo-liangshan/",
+    "source_image": "https://www.atlasofchina.com/media/sites/liangshan-shuipo-liangshan.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

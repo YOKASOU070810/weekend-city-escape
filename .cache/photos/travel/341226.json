@@ -1,0 +1,18 @@
+{
+  "file": "place-341226.jpg",
+  "caption": "阜阳市八里河风景区",
+  "attraction": "八里河",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x7cafec8cd577",
+  "source_image": "https://img2.baidu.com/it/u=3243889016,2562415879&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "7c45a7dd11d69da690d2bbc114427d145a56641af1d4751835a5c56194d6243c",
+  "width": 667,
+  "height": 500,
+  "title": "阜阳市八里河风景区",
+  "gcj02": [
+    116.2794696,
+    32.5650507
+  ],
+  "precision": "geocoded"
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-331127.webp",
+    "image_caption": "时思寺",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg",
+    "evidence": "https://www.atlasofchina.com/places/jingning-shisi-temple/",
+    "attraction": "时思寺"
+  },
+  "credit": {
+    "file": "county-331127.webp",
+    "original": "Shisi Temple (时思寺)",
+    "author": "三猎",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/jingning-shisi-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/jingning-shisi-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

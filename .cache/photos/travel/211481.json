@@ -1,0 +1,18 @@
+{
+  "file": "place-211481.jpg",
+  "caption": "兴城海滨风景区",
+  "attraction": "兴城海滨",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw437986745",
+  "source_image": "https://img2.baidu.com/it/u=1321255079,3366497318&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
+  "sha256": "6203ddd6583286d65bfa16cc46d39cbb69799b51dd075e0d17ed6df88693962f",
+  "width": 889,
+  "height": 500,
+  "title": "兴城海滨风景区主要景观有",
+  "gcj02": [
+    120.8010998,
+    40.6098376
+  ],
+  "precision": "exact"
+}

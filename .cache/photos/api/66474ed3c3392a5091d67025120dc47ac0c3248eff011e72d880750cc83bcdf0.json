@@ -1,0 +1,487 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 6552,
+        "ns": 0,
+        "title": "海拉尔区",
+        "pageimage": "海拉尔_俯瞰城区_01.jpg",
+        "pageprops": {
+          "page_image_free": "海拉尔_俯瞰城区_01.jpg",
+          "wikibase_item": "Q986724"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Hulunbuir.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Airport Sign.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHulunbuirHailar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Russia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GenghisKhanMonumentInHulunbuir.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 332(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Hulunbuir Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Map of Manchuria 1942.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:呼伦贝尔市人民医院.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:呼伦贝尔市人民政府 - panoramio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:海拉尔 俯瞰城区 01.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:海拉尔东山机场.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:海拉尔河畔 Hailar River - panoramio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:海拉尔站站房 01.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 270646,
+        "ns": 0,
+        "title": "东胜区",
+        "pageimage": "Dongsheng_District_2016.jpg",
+        "pageprops": {
+          "page_image_free": "Dongsheng_District_2016.jpg",
+          "wikibase_item": "Q1241464"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosDongsheng.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dongsheng District 2016.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          }
+        ]
+      },
+      {
+        "pageid": 270664,
+        "ns": 0,
+        "title": "准格尔旗",
+        "pageimage": "Magnificent_building_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "Magnificent_building_-_panoramio.jpg",
+          "wikibase_item": "Q1342508"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosZhungeer.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Confusion grey.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Magnificent building - panoramio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zh conversion icon m.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 270668,
+        "ns": 0,
+        "title": "乌审旗",
+        "pageimage": "Uxin,_Ordos,_Inner_Mongolia,_China_-_panoramio_(13).jpg",
+        "pageprops": {
+          "page_image_free": "Uxin,_Ordos,_Inner_Mongolia,_China_-_panoramio_(13).jpg",
+          "wikibase_item": "Q1202349"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosWushen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 338(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uxin, Ordos, Inner Mongolia, China - panoramio (13).jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 274213,
+        "ns": 0,
+        "title": "伊金霍洛旗",
+        "pageimage": "GhinggisKhanMausoleum.jpg",
+        "pageprops": {
+          "page_image_free": "GhinggisKhanMausoleum.jpg",
+          "wikibase_item": "Q1321963"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosYijinhuoluo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GhinggisKhanMausoleum.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 210(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 274216,
+        "ns": 0,
+        "title": "鄂托克旗",
+        "pageimage": "ChinaOrdosEtuoke.png",
+        "pageprops": {
+          "page_image_free": "ChinaOrdosEtuoke.png",
+          "wikibase_item": "Q1202183"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:20130801内蒙鄂托克旗镇东宽阔大道2 - panoramio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosEtuoke.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 338(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Republic of China edcp location map (disputed territories) Suiyüan.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 274218,
+        "ns": 0,
+        "title": "鄂托克前旗",
+        "pageimage": "Otog_Qianqi,_Ordos,_Inner_Mongolia,_China_-_panoramio_(14).jpg",
+        "pageprops": {
+          "page_image_free": "Otog_Qianqi,_Ordos,_Inner_Mongolia,_China_-_panoramio_(14).jpg",
+          "wikibase_item": "Q1202322"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosEtuokeqianqi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 338(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Otog Qianqi, Ordos, Inner Mongolia, China - panoramio (14).jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 274219,
+        "ns": 0,
+        "title": "杭锦旗",
+        "pageimage": "Hanggin,_Ordos,_Inner_Mongolia,_China_-_panoramio_-_18600025200.jpg",
+        "pageprops": {
+          "page_image_free": "Hanggin,_Ordos,_Inner_Mongolia,_China_-_panoramio_-_18600025200.jpg",
+          "wikibase_item": "Q253642"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosHangjin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hanggin, Ordos, Inner Mongolia, China - panoramio - 18600025200.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Republic of China edcp location map (disputed territories) Suiyüan.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 274222,
+        "ns": 0,
+        "title": "达拉特旗",
+        "pageimage": "沙漠船_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "沙漠船_-_panoramio.jpg",
+          "wikibase_item": "Q187433"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Ordos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaOrdosDalat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 210(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Ordos Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Republic of China edcp location map (disputed territories) Suiyüan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:沙漠船 - panoramio.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 277599,
+        "ns": 0,
+        "title": "阿荣旗",
+        "pageimage": "ISS066-E-7602_-_View_of_Earth.jpg",
+        "pageprops": {
+          "page_image_free": "ISS066-E-7602_-_View_of_Earth.jpg",
+          "wikibase_item": "Q716484"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Hulunbuir.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHulunbuirArun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Expwy G5511 sign no name.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ISS066-E-7602 - View of Earth.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 111(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 301(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Hulunbuir Prefecture within Inner Mongolia (China).png"
+          }
+        ]
+      },
+      {
+        "pageid": 439512,
+        "ns": 0,
+        "title": "扎赉诺尔区",
+        "pageimage": "扎赉诺尔_新区金龙湖夜景_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "扎赉诺尔_新区金龙湖夜景_-_panoramio.jpg",
+          "wikibase_item": "Q11075879"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Hulunbuir.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHulunbuirZhalainor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Inner Mongolia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jailanuer Opencast Mine.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location of Hulunbuir Prefecture within Inner Mongolia (China).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikisource-logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:扎赉诺尔 新区金龙湖夜景 - panoramio.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

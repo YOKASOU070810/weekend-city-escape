@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-530702.webp",
+    "image_caption": "黑龙潭",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Dragon_Pool.jpg",
+    "evidence": "https://www.atlasofchina.com/places/lijiang-black-dragon-pool/",
+    "attraction": "黑龙潭"
+  },
+  "credit": {
+    "file": "county-530702.webp",
+    "original": "Black Dragon Pool (黑龙潭)",
+    "author": "Chris from Canada",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Dragon_Pool.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/lijiang-black-dragon-pool/",
+    "source_image": "https://www.atlasofchina.com/media/sites/lijiang-black-dragon-pool.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

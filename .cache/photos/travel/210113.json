@@ -1,0 +1,18 @@
+{
+  "file": "place-210113.jpg",
+  "caption": "沈阳怪坡风景区",
+  "attraction": "沈阳怪坡",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw297043222",
+  "source_image": "https://img1.baidu.com/it/u=2442816219,1137784238&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "04bf7b7d99dd32c9777691602e4612aa1cefd159def453e5208e9449f63be8cd",
+  "width": 667,
+  "height": 500,
+  "title": "位于辽宁省沈阳市沈北新区清水台镇内的帽山西麓,在沈阳怪坡风景区内",
+  "gcj02": [
+    123.636884,
+    42.060522
+  ],
+  "precision": "exact"
+}

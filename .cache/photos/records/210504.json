@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-210504.jpg",
+    "image_caption": "明山区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%A4%A9%E7%BF%A0%E8%B0%B7_-_panoramio_(1).jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%B1%B1%E5%8C%BA"
+  },
+  "credit": {
+    "original": "青天翠谷 - panoramio (1).jpg",
+    "author": "沈阳刘继鲁",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%A4%A9%E7%BF%A0%E8%B0%B7_-_panoramio_(1).jpg",
+    "file": "county-210504.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%B1%B1%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

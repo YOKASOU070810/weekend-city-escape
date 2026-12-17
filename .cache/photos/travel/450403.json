@@ -1,0 +1,18 @@
+{
+  "file": "place-450403.jpg",
+  "caption": "白云山",
+  "attraction": "白云山",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn6874405334",
+  "source_image": "https://img1.baidu.com/it/u=1708335043,2089869039&fm=253&fmt=auto&app=138&f=JPEG?w=664&h=440",
+  "sha256": "31381570ed00cfe87f7953f96376914c4a7daf847b4e225662c03f93e27b0bbd",
+  "width": 664,
+  "height": 440,
+  "title": "梧州白云山公园",
+  "gcj02": [
+    111.320113,
+    23.4844705
+  ],
+  "precision": "exact"
+}

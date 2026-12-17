@@ -1,0 +1,18 @@
+{
+  "file": "place-654201.jpg",
+  "caption": "塔城地区博物馆",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x1ac8040b9cb4",
+  "source_image": "https://img0.baidu.com/it/u=4272883948,101215219&fm=253&fmt=auto&app=138&f=JPEG?w=806&h=500",
+  "sha256": "cbc2d60acd5872ab1e73dc754ea034529f56c6d46771e92671decb4768a869a1",
+  "width": 806,
+  "height": 500,
+  "title": "塔城地区博物馆",
+  "gcj02": [
+    82.9791049,
+    46.7507496
+  ],
+  "precision": "geocoded"
+}

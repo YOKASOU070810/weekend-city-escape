@@ -1,0 +1,18 @@
+{
+  "file": "place-610826.jpg",
+  "caption": "合龙山庙",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.cnhnb.com",
+  "source": "https://mapi.aabb.live/a/osmn5299556939",
+  "source_image": "https://img1.baidu.com/it/u=2775695732,1306556701&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "ce8a3e2df6f218a4e89f82ea2064b7fa72f46bc55f3ee13c9ef293cdfc0eb077",
+  "width": 750,
+  "height": 500,
+  "title": "绥德合龙山庙群",
+  "gcj02": [
+    110.222654,
+    37.50308
+  ],
+  "precision": "exact"
+}

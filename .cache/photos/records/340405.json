@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-340405.webp",
+    "image_caption": "八公山",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagong_Shan.jpg",
+    "evidence": "https://www.atlasofchina.com/places/huainan-bagong-mountain/",
+    "attraction": "八公山"
+  },
+  "credit": {
+    "file": "county-340405.webp",
+    "original": "Bagong Mountain Scenic Area (八公山)",
+    "author": "Virgil Guo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagong_Shan.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/huainan-bagong-mountain/",
+    "source_image": "https://www.atlasofchina.com/media/sites/huainan-bagong-mountain.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

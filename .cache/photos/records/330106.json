@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-330106.webp",
+    "image_caption": "保俶塔",
+    "source": "https://commons.wikimedia.org/wiki/File:BaoChuTa.jpg",
+    "evidence": "https://www.atlasofchina.com/places/hangzhou-baochu-pagoda/",
+    "attraction": "保俶塔"
+  },
+  "credit": {
+    "file": "county-330106.webp",
+    "original": "Baochu Pagoda (保俶塔)",
+    "author": "Chrisguilbeau (talk) (Uploads)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:BaoChuTa.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/hangzhou-baochu-pagoda/",
+    "source_image": "https://www.atlasofchina.com/media/sites/hangzhou-baochu-pagoda.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-341126.webp",
+    "image_caption": "明中都",
+    "source": "https://commons.wikimedia.org/wiki/File:20240807_Fengyang_Gulou.jpg",
+    "evidence": "https://www.atlasofchina.com/places/fengyang-ming-zhongdu-imperial-city/",
+    "attraction": "明中都"
+  },
+  "credit": {
+    "file": "county-341126.webp",
+    "original": "Ming Zhongdu Imperial City (明中都)",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20240807_Fengyang_Gulou.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/fengyang-ming-zhongdu-imperial-city/",
+    "source_image": "https://www.atlasofchina.com/media/sites/fengyang-ming-zhongdu-imperial-city.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

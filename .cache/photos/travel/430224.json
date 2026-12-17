@@ -1,0 +1,18 @@
+{
+  "file": "place-430224.jpg",
+  "caption": "株洲市茶陵云阳山景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x2ed0c9181f0d",
+  "source_image": "https://img0.baidu.com/it/u=3312873285,3967125956&fm=253&fmt=auto&app=138&f=JPEG?w=785&h=500",
+  "sha256": "7a0aa7ceaf0020ef675714c610e1cd3049da69da0e446732719fa4864f664b17",
+  "width": 785,
+  "height": 500,
+  "title": "株洲市茶陵云阳山景区",
+  "gcj02": [
+    113.4825308,
+    26.7571425
+  ],
+  "precision": "geocoded"
+}

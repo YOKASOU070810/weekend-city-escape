@@ -1,0 +1,18 @@
+{
+  "file": "place-650107.jpg",
+  "caption": "新疆天山野生动物园",
+  "attraction": "新疆天山野生动物园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw1421514212",
+  "source_image": "https://img1.baidu.com/it/u=1934308920,2979133711&fm=253&fmt=auto&app=138&f=JPEG?w=666&h=500",
+  "sha256": "182c14fd2cd77991bbcdb7989455c47599c40be239c99897b92d4dec7b5c1661",
+  "width": 666,
+  "height": 500,
+  "title": "新疆天山野生动物园",
+  "gcj02": [
+    87.8128746,
+    43.6833223
+  ],
+  "precision": "exact"
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-652824.webp",
+    "image_caption": "米兰古城",
+    "source": "https://commons.wikimedia.org/wiki/File:Miran_BLP466_PHOTO1187_2_165.jpg",
+    "evidence": "https://www.atlasofchina.com/places/ruoqiang-miran-ruins/",
+    "attraction": "米兰古城"
+  },
+  "credit": {
+    "file": "county-652824.webp",
+    "original": "Miran (米兰古城)",
+    "author": "Vic Swift",
+    "license": "CC BY-SA 1.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Miran_BLP466_PHOTO1187_2_165.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/ruoqiang-miran-ruins/",
+    "source_image": "https://www.atlasofchina.com/media/sites/ruoqiang-miran-ruins.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

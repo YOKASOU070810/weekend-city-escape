@@ -1,0 +1,18 @@
+{
+  "file": "place-511922.jpg",
+  "caption": "巴中市光雾山旅游景区",
+  "attraction": "光雾山",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn4294176476",
+  "source_image": "https://img1.baidu.com/it/u=2718490727,3223215397&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "404c0e78894b07984761f09cbe393af3d98a7f8d9625869071407b5364fe6a1a",
+  "width": 750,
+  "height": 500,
+  "title": "巴中市光雾山旅游景区",
+  "gcj02": [
+    106.7429553,
+    32.5745883
+  ],
+  "precision": "exact"
+}

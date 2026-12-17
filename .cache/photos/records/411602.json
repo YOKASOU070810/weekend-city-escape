@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-411602.webp",
+    "image_caption": "周口关帝庙",
+    "source": "https://commons.wikimedia.org/wiki/File:20260913_Zhoukou_Emperor_Guan_Temple_03.jpg",
+    "evidence": "https://www.atlasofchina.com/places/zhoukou-guandi-temple/",
+    "attraction": "周口关帝庙"
+  },
+  "credit": {
+    "file": "county-411602.webp",
+    "original": "Guandi Temple, Zhoukou (周口关帝庙)",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20260913_Zhoukou_Emperor_Guan_Temple_03.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/zhoukou-guandi-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/zhoukou-guandi-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320114.webp",
+    "image_caption": "浡泥国王墓",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_the_King_of_Boni_(Brunei)_Nanjing.JPG",
+    "evidence": "https://www.atlasofchina.com/places/nanjing-boni-king-tomb/",
+    "attraction": "浡泥国王墓"
+  },
+  "credit": {
+    "file": "county-320114.webp",
+    "original": "Tomb of the King of Boni (浡泥国王墓)",
+    "author": "Shallowell",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_the_King_of_Boni_(Brunei)_Nanjing.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/nanjing-boni-king-tomb/",
+    "source_image": "https://www.atlasofchina.com/media/sites/nanjing-boni-king-tomb.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

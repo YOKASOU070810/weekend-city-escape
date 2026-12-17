@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140406.webp",
+    "image_caption": "原起寺",
+    "source": "https://commons.wikimedia.org/wiki/File:20260405_Yuanqi_Temple_04.jpg",
+    "evidence": "https://www.atlasofchina.com/places/lucheng-yuanqi-temple/",
+    "attraction": "原起寺"
+  },
+  "credit": {
+    "file": "county-140406.webp",
+    "original": "Yuanqi Temple (原起寺)",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20260405_Yuanqi_Temple_04.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/lucheng-yuanqi-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/lucheng-yuanqi-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

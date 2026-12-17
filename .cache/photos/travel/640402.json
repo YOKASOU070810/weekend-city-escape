@@ -1,0 +1,18 @@
+{
+  "file": "place-640402.jpg",
+  "caption": "开城遗址",
+  "attraction": "开城遗址",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw630158072",
+  "source_image": "https://img0.baidu.com/it/u=426440962,2939439609&fm=253&fmt=auto&app=138&f=JPEG?w=654&h=437",
+  "sha256": "90baccf3a269b9d2837274a448a4850635f75cf9526649ec912d274e2e7b4132",
+  "width": 654,
+  "height": 437,
+  "title": "开城遗址",
+  "gcj02": [
+    106.2541581,
+    35.8521755
+  ],
+  "precision": "exact"
+}

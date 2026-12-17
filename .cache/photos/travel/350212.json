@@ -1,0 +1,18 @@
+{
+  "file": "place-350212.jpg",
+  "caption": "同安孔庙",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.sohu.com",
+  "source": "https://mapi.aabb.live/a/osmw1072488165",
+  "source_image": "https://img2.baidu.com/it/u=1433871333,395308582&fm=253&fmt=auto&app=138&f=JPEG?w=743&h=500",
+  "sha256": "f5115bc107d4f18c307fddc442dccf63c82ce740c2bcbfa7bf10d0ae11eba484",
+  "width": 743,
+  "height": 500,
+  "title": "厦门同安孔庙,始建于五代时期,闽南地区现存最古老的孔庙建筑群",
+  "gcj02": [
+    118.1564842,
+    24.7310103
+  ],
+  "precision": "exact"
+}

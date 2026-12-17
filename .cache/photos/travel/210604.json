@@ -1,0 +1,18 @@
+{
+  "file": "place-210604.jpg",
+  "caption": "珍珠公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "touch.travel.qunar.com",
+  "source": "https://mapi.aabb.live/a/osmw490949140",
+  "source_image": "https://img0.baidu.com/it/u=1646213430,1199272005&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "ef4a6f8ebd97ba9766d5bb5451a009e49a42f789b294902a9dfc6c76de4f7448",
+  "width": 667,
+  "height": 500,
+  "title": "丹东珍珠公园位于辽宁省丹东市振安区滨江东路50号是一片沿着鸭绿江而",
+  "gcj02": [
+    124.4290056,
+    40.1481214
+  ],
+  "precision": "exact"
+}

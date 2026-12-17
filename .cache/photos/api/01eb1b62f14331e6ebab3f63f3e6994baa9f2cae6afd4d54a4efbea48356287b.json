@@ -1,0 +1,1103 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 14673495,
+        "ns": 6,
+        "title": "File:ChinaHingganTuquan.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 32240,
+            "width": 598,
+            "height": 612,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/ChinaHingganTuquan.png/500px-ChinaHingganTuquan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 512,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/60/ChinaHingganTuquan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/ChinaHingganTuquan.png/500px-ChinaHingganTuquan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 512,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/60/ChinaHingganTuquan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/ChinaHingganTuquan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHingganTuquan.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14673495",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Locator map of Tuquan County in Hinggan League, Inner Mongolia, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 14673575,
+        "ns": 6,
+        "title": "File:ChinaHingganJalaid.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 31373,
+            "width": 598,
+            "height": 612,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ChinaHingganJalaid.png/500px-ChinaHingganJalaid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 512,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/4/4c/ChinaHingganJalaid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ChinaHingganJalaid.png/500px-ChinaHingganJalaid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 512,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/4/4c/ChinaHingganJalaid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/ChinaHingganJalaid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHingganJalaid.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14673575",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Locator map of Jalaid Banner in Hinggan League, Inner Mongolia, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 26035065,
+        "ns": 6,
+        "title": "File:ChinaUlanqabHuade.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 73778,
+            "width": 566,
+            "height": 528,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/ChinaUlanqabHuade.png/500px-ChinaUlanqabHuade.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 466,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/d1/ChinaUlanqabHuade.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/ChinaUlanqabHuade.png/500px-ChinaUlanqabHuade.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 466,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d1/ChinaUlanqabHuade.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/ChinaUlanqabHuade.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaUlanqabHuade.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/26035065",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Locator map of Huade County in Ulanqab City, Inner Mongolia, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 26035068,
+        "ns": 6,
+        "title": "File:ChinaUlanqabLiangcheng.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 73518,
+            "width": 566,
+            "height": 528,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/ChinaUlanqabLiangcheng.png/500px-ChinaUlanqabLiangcheng.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 466,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ChinaUlanqabLiangcheng.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/ChinaUlanqabLiangcheng.png/500px-ChinaUlanqabLiangcheng.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 466,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ChinaUlanqabLiangcheng.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ChinaUlanqabLiangcheng.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaUlanqabLiangcheng.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/26035068",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Locator map of Liangcheng County in Ulanqab City, Inner Mongolia, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 48508049,
+        "ns": 6,
+        "title": "File:卓资山 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1150273,
+            "width": 2048,
+            "height": 1536,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg/500px-%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg/1280px-%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg/500px-%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg/1280px-%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E5%8D%93%E8%B5%84%E5%B1%B1_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/48508049",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "40.900539",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "112.567978",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "卓资山",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161012150334/http://www.panoramio.com/user/926953?with_photo_id=11342194\">天王星</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 54447101,
+        "ns": 6,
+        "title": "File:风力风电场 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2246287,
+            "width": 3648,
+            "height": 2736,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg/500px-%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg/1280px-%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg/500px-%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg/1280px-%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E9%A3%8E%E5%8A%9B%E9%A3%8E%E7%94%B5%E5%9C%BA_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/54447101",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "41.142949",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "112.687430",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​风力风电场 乌兰察布市 内蒙古自治区",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161019220125/http://www.panoramio.com/user/926953?with_photo_id=65778558\">天王星</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 54942935,
+        "ns": 6,
+        "title": "File:Horqin Youyi Zhongqi, Hinggan, Inner Mongolia, China - panoramio (7).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1607042,
+            "width": 3264,
+            "height": 2448,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg/500px-Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg/1280px-Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg/500px-Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg/1280px-Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Horqin_Youyi_Zhongqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Horqin_Youyi_Zhongqi,_Hinggan,_Inner_Mongolia,_China_-_panoramio_(7).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/54942935",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "45.799408",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "119.796434",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Horqin Youyi Zhongqi, Hinggan, Inner Mongolia, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161026202825/http://www.panoramio.com/user/4907462?with_photo_id=76731783\">陈呼和</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 56443468,
+        "ns": 6,
+        "title": "File:Horqin Youyi Qianqi, Hinggan, Inner Mongolia, China - panoramio (2).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5247663,
+            "width": 3264,
+            "height": 2448,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg/500px-Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg/1280px-Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg/500px-Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg/1280px-Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Horqin_Youyi_Qianqi%2C_Hinggan%2C_Inner_Mongolia%2C_China_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Horqin_Youyi_Qianqi,_Hinggan,_Inner_Mongolia,_China_-_panoramio_(2).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56443468",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "45.846667",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "122.595500",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Horqin Youyi Qianqi, Hinggan, Inner Mongolia, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161028104518/http://www.panoramio.com/user/6159083?with_photo_id=90721902\">ping lin</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 56603270,
+        "ns": 6,
+        "title": "File:格根塔拉草原旅游区饭店 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1155329,
+            "width": 1600,
+            "height": 1200,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg/500px-%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg/1280px-%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg/500px-%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg/1280px-%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%A0%BC%E6%A0%B9%E5%A1%94%E6%8B%89%E8%8D%89%E5%8E%9F%E6%97%85%E6%B8%B8%E5%8C%BA%E9%A5%AD%E5%BA%97_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56603270",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "41.790155",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "111.845011",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "格根塔拉草原旅游区饭店",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161031152143/http://www.panoramio.com/user/4409275?with_photo_id=92339952\">wanghongliu</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 56784410,
+        "ns": 6,
+        "title": "File:20130807五原县城街边楼顶夕阳余晖 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8158720,
+            "width": 7675,
+            "height": 3642,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg/500px-20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 237,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg/1280px-20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg/500px-20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 237,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg/1280px-20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:20130807%E4%BA%94%E5%8E%9F%E5%8E%BF%E5%9F%8E%E8%A1%97%E8%BE%B9%E6%A5%BC%E9%A1%B6%E5%A4%95%E9%98%B3%E4%BD%99%E6%99%96_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56784410",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "41.088777",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "108.271142",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "20130807五原县城街边楼顶夕阳余晖",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029143555/http://www.panoramio.com/user/4197371?with_photo_id=95869919\">fish4fish</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 57440733,
+        "ns": 6,
+        "title": "File:曾经的兴隆路收费所 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1365776,
+            "width": 2560,
+            "height": 1920,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg/500px-%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg/1280px-%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg/500px-%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg/1280px-%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%9B%BE%E7%BB%8F%E7%9A%84%E5%85%B4%E9%9A%86%E8%B7%AF%E6%94%B6%E8%B4%B9%E6%89%80_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57440733",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "40.827599",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "113.761475",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "曾经的兴隆路收费所",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029162248/http://www.panoramio.com/user/3899642?with_photo_id=98274192\">nmgjnzxy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 61704387,
+        "ns": 6,
+        "title": "File:Chahar Youyi Houqi with Niumingcun and Guangmingcun village and open pit mine west of Hongge'ertuzhen with highway G55 IMG 4061 Ulanqab Inner Mongolia.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1703920,
+            "width": 3777,
+            "height": 1969,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg/500px-Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 261,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg/1280px-Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg/500px-Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 261,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg/1280px-Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Chahar_Youyi_Houqi_with_Niumingcun_and_Guangmingcun_village_and_open_pit_mine_west_of_Hongge%27ertuzhen_with_highway_G55_IMG_4061_Ulanqab_Inner_Mongolia.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/61704387",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "41.715569",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "113.235000",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Niumingcun (left) and Guangmingcun (right) villages, With the enormous open-pit mine and metallurgical Works to the right. Chahar Right Back  Banner county, Ulanqab District - Inner Mongolia.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bjoertvedt\" title=\"User:Bjoertvedt\">Bjoertvedt</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 63232874,
+        "ns": 6,
+        "title": "File:Jiningnan Railway Station (20171007174552).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8151200,
+            "width": 4608,
+            "height": 3072,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jiningnan_Railway_Station_%2820171007174552%29.jpg/500px-Jiningnan_Railway_Station_%2820171007174552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 333,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jiningnan_Railway_Station_%2820171007174552%29.jpg/1280px-Jiningnan_Railway_Station_%2820171007174552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jiningnan_Railway_Station_%2820171007174552%29.jpg/500px-Jiningnan_Railway_Station_%2820171007174552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 333,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jiningnan_Railway_Station_%2820171007174552%29.jpg/1280px-Jiningnan_Railway_Station_%2820171007174552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jiningnan_Railway_Station_%2820171007174552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jiningnan_Railway_Station_(20171007174552).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/63232874",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "This one is in the old city.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:N509FZ\" title=\"User:N509FZ\">N509FZ</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 121425526,
+        "ns": 6,
+        "title": "File:阿尔山 三潭泉 (1).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6146316,
+            "width": 5184,
+            "height": 3456,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg/500px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 333,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg/1280px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg/500px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 333,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg/1280px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%B8%89%E6%BD%AD%E6%B3%89_(1).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/121425526",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "​阿尔山照片",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%B6%AD%E5%9F%BA%E5%B0%8F%E9%9C%B8%E7%8E%8B\" title=\"User:維基小霸王\">維基小霸王</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 121425667,
+        "ns": 6,
+        "title": "File:阿尔山 市区 河流 2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4551405,
+            "width": 5184,
+            "height": 3456,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg/500px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 333,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg/1280px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg/500px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 333,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg/1280px-%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/121425667",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "​阿尔山照片",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%B6%AD%E5%9F%BA%E5%B0%8F%E9%9C%B8%E7%8E%8B\" title=\"User:維基小霸王\">維基小霸王</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 122072904,
+        "ns": 6,
+        "title": "File:乌兰浩特 01.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2397640,
+            "width": 4096,
+            "height": 3072,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg/500px-%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg/1280px-%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg/500px-%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg/1280px-%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E5%85%B0%E6%B5%A9%E7%89%B9_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/122072904",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "46.070107",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "122.058340",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​乌兰浩特照片",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%B6%AD%E5%9F%BA%E5%B0%8F%E9%9C%B8%E7%8E%8B\" title=\"User:維基小霸王\">維基小霸王</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 164479953,
+        "ns": 6,
+        "title": "File:Fengzhenbei Railway Station 20250501.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1107232,
+            "width": 3911,
+            "height": 2206,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Fengzhenbei_Railway_Station_20250501.jpg/500px-Fengzhenbei_Railway_Station_20250501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 282,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Fengzhenbei_Railway_Station_20250501.jpg/1280px-Fengzhenbei_Railway_Station_20250501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Fengzhenbei_Railway_Station_20250501.jpg/500px-Fengzhenbei_Railway_Station_20250501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 282,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Fengzhenbei_Railway_Station_20250501.jpg/1280px-Fengzhenbei_Railway_Station_20250501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Fengzhenbei_Railway_Station_20250501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fengzhenbei_Railway_Station_20250501.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/164479953",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "40.441759",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "113.124620",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​丰镇北站站房",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:1969%E7%A4%BE%E8%AE%BA\" title=\"User:1969社论\">1969社论</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 175890087,
+        "ns": 6,
+        "title": "File:乌拉特中 海流图镇之西南的草原 01.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5120366,
+            "width": 4096,
+            "height": 3072,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg/500px-%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg/1280px-%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg/500px-%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg/1280px-%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E6%8B%89%E7%89%B9%E4%B8%AD_%E6%B5%B7%E6%B5%81%E5%9B%BE%E9%95%87%E4%B9%8B%E8%A5%BF%E5%8D%97%E7%9A%84%E8%8D%89%E5%8E%9F_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/175890087",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "41.567056",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "108.501444",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​巴彦淖尔市乌拉特中旗海流图镇之西南的草原",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Liuxingy\" title=\"User:Liuxingy\">Liuxingy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 197286921,
+        "ns": 6,
+        "title": "File:内蒙古自治区察哈尔右翼前旗友谊大道.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2791979,
+            "width": 4096,
+            "height": 3072,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg/500px-%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg/1280px-%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg/500px-%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg/1280px-%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%AF%9F%E5%93%88%E5%B0%94%E5%8F%B3%E7%BF%BC%E5%89%8D%E6%97%97%E5%8F%8B%E8%B0%8A%E5%A4%A7%E9%81%93.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/197286921",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "40.946735",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "113.131989",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​内蒙古自治区乌兰察布市察哈尔右翼前旗友谊大道学校景观",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:SUKIWANG7728\" title=\"User:SUKIWANG7728\">SUKIWANG7728</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 200229008,
+        "ns": 6,
+        "title": "File:Shanba Town Central Landmark in Daytime.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3191448,
+            "width": 4080,
+            "height": 2296,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Shanba_Town_Central_Landmark_in_Daytime.jpg/500px-Shanba_Town_Central_Landmark_in_Daytime.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 281,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Shanba_Town_Central_Landmark_in_Daytime.jpg/1280px-Shanba_Town_Central_Landmark_in_Daytime.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Shanba_Town_Central_Landmark_in_Daytime.jpg/500px-Shanba_Town_Central_Landmark_in_Daytime.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 281,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Shanba_Town_Central_Landmark_in_Daytime.jpg/1280px-Shanba_Town_Central_Landmark_in_Daytime.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Shanba_Town_Central_Landmark_in_Daytime.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Shanba_Town_Central_Landmark_in_Daytime.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/200229008",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Daytime view of the central landmark and surrounding streets in Shanba Town, Hanggin Rear Banner, Bayannur, Inner Mongolia, China, on 25 September 2026.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ysn2382617094&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ysn2382617094 (page does not exist)\">Ysn2382617094</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    ]
+  }
+}

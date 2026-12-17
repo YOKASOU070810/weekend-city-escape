@@ -1,0 +1,18 @@
+{
+  "file": "place-231225.jpg",
+  "caption": "神泉广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.meipian.cn",
+  "source": "https://mapi.aabb.live/a/osmw1033360292",
+  "source_image": "https://img0.baidu.com/it/u=853421372,1952951635&fm=253&fmt=auto&app=138&f=JPEG?w=666&h=500",
+  "sha256": "681ba05ce0c00279c7ff2e2a8092a4cfbbf9b8ad9c02a68058c50270e4a741de",
+  "width": 666,
+  "height": 500,
+  "title": "神泉广场步行街明水县南城区最新的明水商厦明水县最早的蛋糕店老药厂",
+  "gcj02": [
+    125.9196069,
+    47.1729024
+  ],
+  "precision": "exact"
+}

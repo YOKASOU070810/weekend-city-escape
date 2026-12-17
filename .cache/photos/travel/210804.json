@@ -1,0 +1,18 @@
+{
+  "file": "place-210804.jpg",
+  "caption": "望儿山景区",
+  "attraction": "望儿山",
+  "license": "网络来源（未核实授权）",
+  "publisher": "whly.ln.gov.cn",
+  "source": "https://mapi.aabb.live/a/x781528a9582e",
+  "source_image": "https://img0.baidu.com/it/u=268775507,2847624360&fm=253&fmt=auto&app=120&f=JPEG?w=750&h=500",
+  "sha256": "c016a6646daf6841f74be6096f0510b8a62d589efe0495f8c14bf3cd684b3e9b",
+  "width": 750,
+  "height": 500,
+  "title": "营口市·鲅鱼圈区望儿山景区",
+  "gcj02": [
+    122.2135681,
+    40.2963573
+  ],
+  "precision": "geocoded"
+}

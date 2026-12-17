@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140321.webp",
+    "image_caption": "娘子关",
+    "source": "https://commons.wikimedia.org/wiki/File:Niangziguan,_Great_Wall_-_panoramio.jpg",
+    "evidence": "https://www.atlasofchina.com/places/pingding-niangzi-pass/",
+    "attraction": "娘子关"
+  },
+  "credit": {
+    "file": "county-140321.webp",
+    "original": "Niangzi Pass (娘子关)",
+    "author": "danmairen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Niangziguan,_Great_Wall_-_panoramio.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/pingding-niangzi-pass/",
+    "source_image": "https://www.atlasofchina.com/media/sites/pingding-niangzi-pass.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

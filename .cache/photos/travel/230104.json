@@ -1,0 +1,18 @@
+{
+  "file": "place-230104.png",
+  "caption": "白渔泡湿地公园",
+  "attraction": "白渔泡湿地公园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/x852cb4b97136",
+  "source_image": "https://img1.baidu.com/it/u=2004912729,2439650202&fm=253&fmt=auto&app=138&f=PNG?w=778&h=500",
+  "sha256": "1d62679b417dbbc9ee7a1f5e5e8fee25337a0b1fe1279572784dac5224ae01b8",
+  "width": 778,
+  "height": 500,
+  "title": "哈尔滨白渔泡湿地公园:尽享江南水乡风情",
+  "gcj02": [
+    126.9056433,
+    45.9050275
+  ],
+  "precision": "geocoded"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "place-230404.jpg",
+  "caption": "五指山公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw646128724",
+  "source_image": "https://img1.baidu.com/it/u=1251294785,3472068668&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+  "sha256": "76d5af7daedeef82a6b6788f13170d6df0a109cd5303c53a191d1143bc777a14",
+  "width": 500,
+  "height": 667,
+  "title": "鹤岗五指山公园游玩攻略",
+  "gcj02": [
+    130.2777161,
+    47.3086847
+  ],
+  "precision": "exact"
+}

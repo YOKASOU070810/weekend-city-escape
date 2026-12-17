@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-610723.webp",
+    "image_caption": "开明寺塔",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E4%BB%A3%E4%BD%9B%E5%A1%94_-_panoramio_(3).jpg",
+    "evidence": "https://www.atlasofchina.com/places/yangxian-kaiming-temple-pagoda/",
+    "attraction": "开明寺塔"
+  },
+  "credit": {
+    "file": "county-610723.webp",
+    "original": "Kaiming Temple Pagoda (开明寺塔)",
+    "author": "ping lin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E4%BB%A3%E4%BD%9B%E5%A1%94_-_panoramio_(3).jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yangxian-kaiming-temple-pagoda/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yangxian-kaiming-temple-pagoda.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

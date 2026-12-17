@@ -1,0 +1,18 @@
+{
+  "file": "place-410411.jpg",
+  "caption": "平顶山植物园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.meipian.cn",
+  "source": "https://mapi.aabb.live/a/osmn4984580794",
+  "source_image": "https://img2.baidu.com/it/u=864799615,716754029&fm=253&fmt=auto&app=138&f=JPEG?w=749&h=500",
+  "sha256": "8586ac263fa7d221146ba6e7ece35b0f9218a61dbf2c459da67bbef474e8191e",
+  "width": 749,
+  "height": 500,
+  "title": "本溪平顶山植物园",
+  "gcj02": [
+    113.2967793,
+    33.7279648
+  ],
+  "precision": "exact"
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-450102.webp",
+    "image_caption": "人民公园",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD_-_%E6%AD%A3%E9%97%A8_-_2023-07-17_10.jpg",
+    "evidence": "https://www.atlasofchina.com/places/nanning-peoples-park/",
+    "attraction": "人民公园"
+  },
+  "credit": {
+    "file": "county-450102.webp",
+    "original": "People's Park, Nanning (人民公园)",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD_-_%E6%AD%A3%E9%97%A8_-_2023-07-17_10.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/nanning-peoples-park/",
+    "source_image": "https://www.atlasofchina.com/media/sites/nanning-peoples-park.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

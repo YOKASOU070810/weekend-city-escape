@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-331126.webp",
+    "image_caption": "如龙桥",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E5%B1%B1%E5%A6%82%E9%BE%99%E6%A1%A5,_2022-09-30_12.jpg",
+    "evidence": "https://www.atlasofchina.com/places/qingyuan-rulong-bridge/",
+    "attraction": "如龙桥"
+  },
+  "credit": {
+    "file": "county-331126.webp",
+    "original": "Rulong Bridge (如龙桥)",
+    "author": "Siyuwj",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E5%B1%B1%E5%A6%82%E9%BE%99%E6%A1%A5,_2022-09-30_12.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/qingyuan-rulong-bridge/",
+    "source_image": "https://www.atlasofchina.com/media/sites/qingyuan-rulong-bridge.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

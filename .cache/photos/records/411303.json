@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-411303.webp",
+    "image_caption": "卧龙岗武侯祠",
+    "source": "https://commons.wikimedia.org/wiki/File:WuHou_3.JPG",
+    "evidence": "https://www.atlasofchina.com/places/nanyang-wolong-gang/",
+    "attraction": "卧龙岗武侯祠"
+  },
+  "credit": {
+    "file": "county-411303.webp",
+    "original": "Wolong Gang (卧龙岗武侯祠)",
+    "author": "w:zh:User:jetli83",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:WuHou_3.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/nanyang-wolong-gang/",
+    "source_image": "https://www.atlasofchina.com/media/sites/nanyang-wolong-gang.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

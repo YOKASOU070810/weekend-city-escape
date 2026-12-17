@@ -1,0 +1,18 @@
+{
+  "file": "place-230304.jpg",
+  "caption": "滴道东山",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.xiaohongshu.com",
+  "source": "https://mapi.aabb.live/a/osmn5313491192",
+  "source_image": "https://img0.baidu.com/it/u=1552136700,2714762781&fm=253&fmt=auto&app=138&f=JPEG?w=888&h=500",
+  "sha256": "09b84dec56e30e5bd8db2ee477c7b97410c110d378b22cd6f73ec4c6de494d55",
+  "width": 888,
+  "height": 500,
+  "title": "这里是鸡西市滴道区",
+  "gcj02": [
+    130.8667265,
+    45.3579656
+  ],
+  "precision": "exact"
+}

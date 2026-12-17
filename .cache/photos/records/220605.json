@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-220605.jpg",
+    "image_caption": "江源区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Road_covered_by_snow.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%BA%90%E5%8C%BA"
+  },
+  "credit": {
+    "original": "Road covered by snow.jpg",
+    "author": "Jacky Lee",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Road_covered_by_snow.jpg",
+    "file": "county-220605.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%BA%90%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

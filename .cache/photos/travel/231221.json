@@ -1,0 +1,18 @@
+{
+  "file": "place-231221.jpg",
+  "caption": "望奎县林枫故居纪念馆景区",
+  "attraction": "林枫故居纪念馆",
+  "license": "网络来源（未核实授权）",
+  "publisher": "k.sina.com.cn",
+  "source": "https://mapi.aabb.live/a/xc44cbae9e36d",
+  "source_image": "https://img0.baidu.com/it/u=1388251219,3556475963&fm=253&fmt=auto&app=138&f=JPEG?w=749&h=500",
+  "sha256": "79266cc82001542fcdb9dcf68e8f2df40f0a3f01801da6344c943fdcf5e9eb50",
+  "width": 749,
+  "height": 500,
+  "title": "望奎林枫故居",
+  "gcj02": [
+    126.4894996,
+    46.8308221
+  ],
+  "precision": "geocoded"
+}

@@ -1,0 +1,18 @@
+{
+  "file": "place-141030.jpg",
+  "caption": "大宁县马斗关景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.douyin.com",
+  "source": "https://mapi.aabb.live/a/xe673581998b0",
+  "source_image": "https://img1.baidu.com/it/u=2999454761,2684623029&fm=253&fmt=auto&app=138&f=JPEG?w=1200&h=800",
+  "sha256": "6de6a250848684cd695e34292532c925e6566fb60d692ff6f4ffa90cd4eb6682",
+  "width": 1200,
+  "height": 800,
+  "title": "马斗关",
+  "gcj02": [
+    110.5044234,
+    36.5118989
+  ],
+  "precision": "geocoded"
+}

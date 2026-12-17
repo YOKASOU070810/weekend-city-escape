@@ -1,0 +1,18 @@
+{
+  "file": "place-370404.jpg",
+  "caption": "大光明寺",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn4918766659",
+  "source_image": "https://img2.baidu.com/it/u=287903884,3466676335&fm=253&fmt=auto&app=120&f=JPEG?w=1441&h=800",
+  "sha256": "cf0008896f23f93c2c30fbb11a7da58c4ec07b0f385c8850df36a00278253a6d",
+  "width": 1441,
+  "height": 800,
+  "title": "大光明寺位于山东枣庄市峄城区棠阴乡境内马头山,是枣庄规模最大的",
+  "gcj02": [
+    117.4334091,
+    34.7689371
+  ],
+  "precision": "exact"
+}

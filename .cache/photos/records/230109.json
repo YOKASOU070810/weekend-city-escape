@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-230109.webp",
+    "image_caption": "东北虎林园",
+    "source": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_altaica_%E6%9D%B1%E5%8C%97%E8%99%8E_-_panoramio.jpg",
+    "evidence": "https://www.atlasofchina.com/places/songbei-siberian-tiger-park/",
+    "attraction": "东北虎林园"
+  },
+  "credit": {
+    "file": "county-230109.webp",
+    "original": "Siberian Tiger Park (东北虎林园)",
+    "author": "lienyuan lee",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_altaica_%E6%9D%B1%E5%8C%97%E8%99%8E_-_panoramio.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/songbei-siberian-tiger-park/",
+    "source_image": "https://www.atlasofchina.com/media/sites/songbei-siberian-tiger-park.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

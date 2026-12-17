@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-130408.webp",
+    "image_caption": "弘济桥",
+    "source": "https://commons.wikimedia.org/wiki/File:Hongji_Bridge_5.jpg",
+    "evidence": "https://www.atlasofchina.com/places/yongnian-hongji-bridge/",
+    "attraction": "弘济桥"
+  },
+  "credit": {
+    "file": "county-130408.webp",
+    "original": "Hongji Bridge (弘济桥)",
+    "author": "我乃野云鹤",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hongji_Bridge_5.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yongnian-hongji-bridge/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yongnian-hongji-bridge.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

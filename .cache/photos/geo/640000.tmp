@@ -1,0 +1,2516 @@
+{
+  "640104": [
+    {
+      "name": "黄河军事文化博览园",
+      "score": 164.9,
+      "uid": "x4a1d143ffe1f",
+      "url": "https://img0.baidu.com/it/u=2922991676,2020017500&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": "黄河军事文化博览园",
+      "coord": [
+        106.4900349,
+        38.3983283
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "黄河横城旅游度假区",
+      "score": 83.3,
+      "uid": "osmn11496721883",
+      "url": "https://img2.baidu.com/it/u=618559145,3583932668&fm=253&fmt=auto&app=138&f=JPEG?w=687&h=500",
+      "match": null,
+      "coord": [
+        106.4413724,
+        38.3651783
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "黄河外滩国家湿地公园",
+      "score": 67.3,
+      "uid": "x046dcd783850",
+      "url": "https://img1.baidu.com/it/u=1317910626,4073508038&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.4537239,
+        38.3845549
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "银川凤凰花溪谷生态旅游观光园",
+      "score": 65.9,
+      "uid": "x353912c802ed",
+      "url": "https://img0.baidu.com/it/u=2382942638,2415115644&fm=253&fmt=auto&app=120&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.3988942,
+        38.4337737
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "黄沙古渡原生态旅游区",
+      "score": 64.9,
+      "uid": "x5c0d91617bc8",
+      "url": "https://img0.baidu.com/it/u=1181869463,4191769269&fm=253&fmt=auto?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.5648112,
+        38.5645824
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "天山海世界·黄河明珠文化旅游城",
+      "score": 57.3,
+      "uid": "xa68fcb256711",
+      "url": "https://img1.baidu.com/it/u=345973214,1521043578&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.5041589,
+        38.3982313
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "银川景城公园",
+      "score": 54.9,
+      "uid": "osmw473061124",
+      "url": "https://img0.baidu.com/it/u=2023668080,2292011359&fm=253&fmt=auto&app=138&f=JPEG?w=514&h=500",
+      "match": null,
+      "coord": [
+        106.5091763,
+        38.3794671
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "同心清真大寺",
+      "score": 49.2,
+      "uid": "wd98074247",
+      "url": "https://img2.baidu.com/it/u=3305131449,3191168672&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.2800205,
+        38.4553592
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "银川黄河军事文化博览园-银川舰",
+      "score": 44.9,
+      "uid": "osmn11556346693",
+      "url": "https://img2.baidu.com/it/u=233916274,3845398636&fm=253&fmt=auto&app=138&f=JPEG?w=686&h=500",
+      "match": null,
+      "coord": [
+        106.4900349,
+        38.3983283
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "新月广场",
+      "score": 44.9,
+      "uid": "osmw473986601",
+      "url": "https://img0.baidu.com/it/u=3721604589,3278213000&fm=253&fmt=auto&app=138&f=JPEG?w=664&h=443",
+      "match": null,
+      "coord": [
+        106.3012218,
+        38.4691152
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640105": [
+    {
+      "name": "西夏风情园旅游景区",
+      "score": 174.9,
+      "uid": "x774c5d7d31a7",
+      "url": "https://img1.baidu.com/it/u=4063716736,2195293336&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=668",
+      "match": "西夏风情园",
+      "coord": [
+        106.0366791,
+        38.4840608
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "蒙牛乳业(银川)旅游景区",
+      "score": 79.2,
+      "uid": "x6150ce47251e",
+      "url": "https://img0.baidu.com/it/u=1454703364,3532192704&fm=253&fmt=auto&app=120&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.0984529,
+        38.4553149
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "西夏王陵",
+      "score": 76.2,
+      "uid": "wd1069411",
+      "url": "https://img1.baidu.com/it/u=1996093376,769969218&fm=253&fmt=auto&app=120&f=JPEG?w=800&h=1044",
+      "match": null,
+      "coord": [
+        105.9914478,
+        38.4354379
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "西夏陵",
+      "score": 74.5,
+      "uid": "osmw1384833335",
+      "url": "https://img1.baidu.com/it/u=3222609381,2363038392&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        105.9751669,
+        38.4423381
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "漫葡看见贺兰沉浸式演艺小镇",
+      "score": 73.9,
+      "uid": "x9c6f9da876a9",
+      "url": "https://img0.baidu.com/it/u=473409764,3911230327&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.0688761,
+        38.622498
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "西夏陵",
+      "score": 73.3,
+      "uid": "osmw975528420",
+      "url": "https://img1.baidu.com/it/u=3222609381,2363038392&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        106.0172421,
+        38.4426139
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "宁夏张裕龙谕酒庄",
+      "score": 63.9,
+      "uid": "x24e6123e9ac2",
+      "url": "https://img1.baidu.com/it/u=503861723,738981163&fm=253&fmt=auto&app=120&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        106.107509,
+        38.4522496
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "滚钟口风景区",
+      "score": 60.2,
+      "uid": "x5de2efb0e12c",
+      "url": "https://img0.baidu.com/it/u=1219488446,1798459740&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=568",
+      "match": null,
+      "coord": [
+        106.0926165,
+        38.6055481
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "红玛瑙枸杞观光园",
+      "score": 55.9,
+      "uid": "x31bfcf552e23",
+      "url": "https://img0.baidu.com/it/u=1732191196,3663925300&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.0767857,
+        38.5258929
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "西夏广场",
+      "score": 54.9,
+      "uid": "osmw907309707",
+      "url": "https://img1.baidu.com/it/u=68715291,253745315&fm=253&fmt=auto&app=138&f=JPEG?w=753&h=500",
+      "match": null,
+      "coord": [
+        106.0308114,
+        38.4864277
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640106": [
+    {
+      "name": "宁夏地质博物馆",
+      "score": 74.3,
+      "uid": "osmw337526439",
+      "url": "https://img0.baidu.com/it/u=855098116,3064090643&fm=253&fmt=auto&app=138&f=JPEG?w=1111&h=500",
+      "match": null,
+      "coord": [
+        106.2361435,
+        38.499115
+      ],
+      "level": "3A",
+      "precision": "exact"
+    },
+    {
+      "name": "阅海国家湿地公园",
+      "score": 67.3,
+      "uid": "x46f3a14659b0",
+      "url": "https://img0.baidu.com/it/u=2070683462,2864002274&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.198415,
+        38.5592893
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "银川文化艺术博览中心",
+      "score": 64.9,
+      "uid": "xe8f3edc7e039",
+      "url": "https://img0.baidu.com/it/u=206621635,954962939&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        106.2231568,
+        38.4298659
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "银川文化城凤凰幻城",
+      "score": 64.9,
+      "uid": "xa726d44cd56d",
+      "url": "https://img0.baidu.com/it/u=3659691622,1945137040&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.2060651,
+        38.485094
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "沃福百瑞枸杞博物馆",
+      "score": 58.3,
+      "uid": "xa2f64ee1b78f",
+      "url": "https://img1.baidu.com/it/u=3677115861,4241742487&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=650",
+      "match": null,
+      "coord": [
+        106.2174329,
+        38.4393614
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "森淼生态旅游区",
+      "score": 55.9,
+      "uid": "xbecf98050639",
+      "url": "https://img1.baidu.com/it/u=2309052487,2431064122&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.1776903,
+        38.420604
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "伊百盛羊胎素馆",
+      "score": 54.9,
+      "uid": "x87df31887791",
+      "url": "https://img0.baidu.com/it/u=2471693947,4119081548&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.1548591,
+        38.4512231
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "宁夏博物馆",
+      "score": 50.4,
+      "uid": "wd27490888",
+      "url": "https://img0.baidu.com/it/u=4173705580,2686424649&fm=253&fmt=auto&app=138&f=JPEG?w=686&h=500",
+      "match": null,
+      "coord": [
+        106.2351279,
+        38.484917
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "利思酒庄",
+      "score": 45.9,
+      "uid": "xf53a91a30290",
+      "url": "https://img2.baidu.com/it/u=2219859542,2271764957&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=654",
+      "match": null,
+      "coord": [
+        106.1871465,
+        38.5189597
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "西环清真大寺",
+      "score": 44.9,
+      "uid": "osmw423097093",
+      "url": "https://img0.baidu.com/it/u=164580051,1085902400&fm=253&fmt=auto&app=138&f=JPEG?w=871&h=500",
+      "match": null,
+      "coord": [
+        106.2479623,
+        38.4794797
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640121": [
+    {
+      "name": "华夏河图银川艺术小镇景区",
+      "score": 183.9,
+      "uid": "xddf318744909",
+      "url": "https://img2.baidu.com/it/u=3256058927,334290451&fm=253&fmt=auto&app=120&f=JPEG?w=791&h=500",
+      "match": "华夏河图银川艺术小镇",
+      "coord": [
+        106.3682215,
+        38.3663934
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "玉泉国际酒庄旅游景区",
+      "score": 173.9,
+      "uid": "x17db6c8952ed",
+      "url": "https://img0.baidu.com/it/u=4071975448,2812764805&fm=253&fmt=auto&app=138&f=JPEG?w=751&h=500",
+      "match": "玉泉国际酒庄",
+      "coord": [
+        106.0430547,
+        38.2633938
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "中粮长城天赋酒庄景区",
+      "score": 167.3,
+      "uid": "x180477ad9202",
+      "url": "https://img0.baidu.com/it/u=1286162036,1057836668&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
+      "match": "中粮长城天赋酒庄",
+      "coord": [
+        105.9379876,
+        38.3784984
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "纳家户清真寺",
+      "score": 151.6,
+      "uid": "wd15955540",
+      "url": "https://img0.baidu.com/it/u=2335955080,4169517535&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": "纳家户清真寺",
+      "coord": [
+        106.2410209,
+        38.2828527
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "宋澄湖旅游景区",
+      "score": 58.3,
+      "uid": "x314fb55f395d",
+      "url": "https://img1.baidu.com/it/u=1629689755,2034041422&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=653",
+      "match": null,
+      "coord": [
+        106.1641816,
+        38.2603571
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "闽宁新貌展示中心",
+      "score": 54.9,
+      "uid": "xefa6a93f002d",
+      "url": "https://img0.baidu.com/it/u=3356876973,1352382152&fm=253&fmt=auto&app=138&f=JPEG?w=888&h=500",
+      "match": null,
+      "coord": [
+        105.9755986,
+        38.2430337
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "贺兰红酒庄",
+      "score": 54.9,
+      "uid": "x850397143a61",
+      "url": "https://img1.baidu.com/it/u=31858447,2740414952&fm=253&fmt=auto&app=120&f=JPEG?w=890&h=500",
+      "match": null,
+      "coord": [
+        105.9663608,
+        38.2474504
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "永宁县人民公园",
+      "score": 54.9,
+      "uid": "osmw1063556422",
+      "url": "https://img1.baidu.com/it/u=642255483,2761280272&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.271315,
+        38.2720153
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "长城天赋酒庄",
+      "score": 44.9,
+      "uid": "osmn8463269874",
+      "url": "https://img0.baidu.com/it/u=2691090649,3754526873&fm=253&fmt=auto&app=138&f=JPEG?w=1175&h=500",
+      "match": null,
+      "coord": [
+        105.9379876,
+        38.3784984
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "宁河广场",
+      "score": 44.9,
+      "uid": "osmw461703756",
+      "url": "https://img1.baidu.com/it/u=256985765,1849879632&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.2585707,
+        38.2877422
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640122": [
+    {
+      "name": "贺兰山国家森林公园",
+      "score": 181.6,
+      "uid": "x62b1a163752b",
+      "url": "https://img2.baidu.com/it/u=4209951527,4230495819&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=666",
+      "match": "贺兰山国家森林公园",
+      "coord": [
+        106.0187659,
+        38.7476352
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "贺兰山岩画",
+      "score": 178.6,
+      "uid": "osmw687881233",
+      "url": "https://img1.baidu.com/it/u=3649169283,728924386&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=655",
+      "match": "贺兰山岩画",
+      "coord": [
+        106.0187659,
+        38.7476352
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "拜寺口双塔",
+      "score": 141.6,
+      "uid": "wd19841435",
+      "url": "https://img0.baidu.com/it/u=4146928944,2645541823&fm=253&fmt=auto&app=120&f=JPEG?w=1067&h=800",
+      "match": "拜寺口双塔",
+      "coord": [
+        105.9674679,
+        38.6815218
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "宁夏百瑞源枸杞博物馆",
+      "score": 76.3,
+      "uid": "x4aba42020f7f",
+      "url": "https://img1.baidu.com/it/u=3758084966,3611119465&fm=253&fmt=auto&app=138&f=JPEG?w=755&h=500",
+      "match": null,
+      "coord": [
+        106.3147648,
+        38.5233915
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "宁夏稻渔空间生态观光园",
+      "score": 64.9,
+      "uid": "x5a06c9f3d1f7",
+      "url": "https://img0.baidu.com/it/u=3758603516,1995004717&fm=253&fmt=auto&app=138&f=JPEG?w=634&h=500",
+      "match": null,
+      "coord": [
+        106.3653681,
+        38.6259334
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "领新耘智·三维空间景区",
+      "score": 64.9,
+      "uid": "xa8d552604770",
+      "url": "https://img0.baidu.com/it/u=935752290,3623859556&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.3038142,
+        38.5636006
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "贺兰山·1958主题创意休闲区",
+      "score": 58.3,
+      "uid": "x86fb536915bf",
+      "url": "https://img0.baidu.com/it/u=883646372,3239085368&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.0008911,
+        38.7023974
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "宁夏园艺产业园",
+      "score": 55.9,
+      "uid": "x93bebc7f3c4e",
+      "url": "https://img0.baidu.com/it/u=1242583328,1078043635&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.3209559,
+        38.5789355
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "宁夏万杞园枸杞食品文化馆",
+      "score": 54.9,
+      "uid": "x2d4119d6d662",
+      "url": "https://img0.baidu.com/it/u=103957713,3508504341&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=250",
+      "match": null,
+      "coord": [
+        106.314767,
+        38.5490469
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "沃尔丰酒庄",
+      "score": 54.9,
+      "uid": "xaf1b26f62849",
+      "url": "https://img0.baidu.com/it/u=2980607326,3692194343&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.0594902,
+        38.6927691
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    }
+  ],
+  "640181": [
+    {
+      "name": "银川市水洞沟旅游区",
+      "score": 97.6,
+      "uid": "osmw1242824043",
+      "url": "https://img2.baidu.com/it/u=3477487119,1756879997&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.518753,
+        38.284979
+      ],
+      "level": "5A",
+      "precision": "exact"
+    },
+    {
+      "name": "宁夏灵武恐龙地质公园景区",
+      "score": 77.3,
+      "uid": "xab85ac98647b",
+      "url": "https://img1.baidu.com/it/u=2832635961,739282388&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.6576385,
+        38.0384993
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "宁夏灵武长流水生态旅游区",
+      "score": 74.9,
+      "uid": "xc4ba408c7330",
+      "url": "https://img2.baidu.com/it/u=2759654267,1975915345&fm=253&fmt=auto&app=138&f=JPEG?w=749&h=500",
+      "match": null,
+      "coord": [
+        106.3803486,
+        37.8443725
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "灵武市西湖公园",
+      "score": 54.9,
+      "uid": "osmw627587683",
+      "url": "https://img2.baidu.com/it/u=288331772,2793698996&fm=253&fmt=auto&app=138&f=JPEG?w=759&h=427",
+      "match": null,
+      "coord": [
+        106.3274503,
+        38.0900914
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "台子清真大寺",
+      "score": 48.5,
+      "uid": "wd19840895",
+      "url": "https://img0.baidu.com/it/u=1120718878,296995733&fm=253&fmt=auto&app=138&f=JPEG?w=723&h=500",
+      "match": null,
+      "coord": [
+        106.3103254,
+        38.0469526
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "灵武西关水木灵州大寺",
+      "score": 45.9,
+      "uid": "osmw473830164",
+      "url": "https://img1.baidu.com/it/u=858077821,3657491423&fm=253&fmt=auto&app=120&f=JPEG?w=800&h=1044",
+      "match": null,
+      "coord": [
+        106.3224515,
+        38.0999542
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "灵武高庙",
+      "score": 45.9,
+      "uid": "osmw627587815",
+      "url": "https://img2.baidu.com/it/u=1727508079,1543219818&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1190",
+      "match": null,
+      "coord": [
+        106.3358452,
+        38.0965257
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "世界枣树博览园",
+      "score": 44.9,
+      "uid": "osmw1063783427",
+      "url": "https://img0.baidu.com/it/u=250406933,557484829&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.3423394,
+        38.0988053
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "二道沟清真寺",
+      "score": 44.9,
+      "uid": "osmw1242727296",
+      "url": "https://img2.baidu.com/it/u=3732212526,267000904&fm=253&fmt=auto&app=120&f=JPEG?w=608&h=456",
+      "match": null,
+      "coord": [
+        106.3681401,
+        38.3186761
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "二道沟龙王庙",
+      "score": 44.9,
+      "uid": "osmw1242727297",
+      "url": "https://img2.baidu.com/it/u=1711715191,1253380484&fm=253&fmt=auto&app=120&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.3675548,
+        38.3171798
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640202": [
+    {
+      "name": "大武口工业遗址公园",
+      "score": 77.3,
+      "uid": "xf73334a5a75c",
+      "url": "https://img1.baidu.com/it/u=2023206227,1784643570&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.3923629,
+        39.0277971
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "北武当生态旅游区",
+      "score": 73.9,
+      "uid": "xb50c7adb0de0",
+      "url": "https://img0.baidu.com/it/u=3587087286,1637680577&fm=253&fmt=auto&app=138&f=JPEG?w=888&h=500",
+      "match": null,
+      "coord": [
+        106.3521579,
+        39.0546296
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "华夏奇石山文化旅游区",
+      "score": 67.3,
+      "uid": "x9a03e7232c5d",
+      "url": "https://img2.baidu.com/it/u=1002238718,3456071529&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.3954111,
+        38.9916706
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "星海湖旅游景区",
+      "score": 67.3,
+      "uid": "x447a9a2d0121",
+      "url": "https://img2.baidu.com/it/u=2386699617,2521922050&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        106.3950143,
+        39.0027382
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "贺翔通航旅游小镇",
+      "score": 64.9,
+      "uid": "x066f882e783a",
+      "url": "https://img1.baidu.com/it/u=4169880753,1380891192&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=375",
+      "match": null,
+      "coord": [
+        106.419137,
+        38.9979033
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "大武口清真寺",
+      "score": 54.9,
+      "uid": "osmw1491210656",
+      "url": "https://img2.baidu.com/it/u=3166447071,3889091955&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=281",
+      "match": null,
+      "coord": [
+        106.391921,
+        39.0114859
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "青山公园",
+      "score": 35.9,
+      "uid": "osmw283604190",
+      "url": "https://img0.baidu.com/it/u=868361044,342257191&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.3770121,
+        39.0180664
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "绿园",
+      "score": 34.9,
+      "uid": "osmw270787827",
+      "url": "https://img0.baidu.com/it/u=3275742057,2090841807&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        106.3609982,
+        39.0180657
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "白石尖",
+      "score": 24.9,
+      "uid": "osmn6312206046",
+      "url": "https://img1.baidu.com/it/u=604795411,2137031061&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=375",
+      "match": null,
+      "coord": [
+        106.3457862,
+        39.0999735
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640205": [
+    {
+      "name": "惠农区大地天香旅游景区",
+      "score": 74.9,
+      "uid": "xa395a88a6191",
+      "url": "https://img2.baidu.com/it/u=1364794478,3139413120&fm=253&fmt=auto&app=138&f=JPEG?w=751&h=500",
+      "match": null,
+      "coord": [
+        106.717769,
+        39.1174402
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "银河湾生态休闲旅游度假区",
+      "score": 67.3,
+      "uid": "xa606d9d63daf",
+      "url": "https://img2.baidu.com/it/u=1300939004,1283905866&fm=253&fmt=auto&app=138&f=JPEG?w=711&h=401",
+      "match": null,
+      "coord": [
+        106.8466061,
+        39.0715561
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "宁夏煤炭地质博物馆",
+      "score": 67.3,
+      "uid": "x3c045fb73e00",
+      "url": "https://img2.baidu.com/it/u=1306100544,1484680263&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.7843549,
+        39.2467811
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "长城",
+      "score": 34.9,
+      "uid": "osmw628598037",
+      "url": "https://img1.baidu.com/it/u=857346967,1643142044&fm=253&fmt=auto?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.6507576,
+        39.2031507
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "长城",
+      "score": 34.9,
+      "uid": "osmw628598038",
+      "url": "https://img1.baidu.com/it/u=857346967,1643142044&fm=253&fmt=auto?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.6604067,
+        39.1984989
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "长城",
+      "score": 34.9,
+      "uid": "osmw628598039",
+      "url": "https://img1.baidu.com/it/u=857346967,1643142044&fm=253&fmt=auto?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.6810274,
+        39.1867635
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "长城",
+      "score": 34.9,
+      "uid": "osmw628598040",
+      "url": "https://img1.baidu.com/it/u=857346967,1643142044&fm=253&fmt=auto?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.6739173,
+        39.1907398
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640221": [
+    {
+      "name": "石嘴山市沙湖旅游景区",
+      "score": 106.6,
+      "uid": "osmn3191168823",
+      "url": "https://img2.baidu.com/it/u=1042462476,3007189208&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.3723772,
+        38.8256846
+      ],
+      "level": "5A",
+      "precision": "exact"
+    },
+    {
+      "name": "平罗县庙庙湖生态旅游区",
+      "score": 77.3,
+      "uid": "x5f7bd8c3766e",
+      "url": "https://img1.baidu.com/it/u=1232159599,133188203&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1063",
+      "match": null,
+      "coord": [
+        106.8214046,
+        38.8429735
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "平罗清真寺",
+      "score": 45.9,
+      "uid": "osmw473963694",
+      "url": "https://img2.baidu.com/it/u=2787841629,2762592940&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.5436005,
+        38.906376
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "长城",
+      "score": 34.9,
+      "uid": "osmw877600393",
+      "url": "https://img2.baidu.com/it/u=1908340121,976213142&fm=253&fmt=auto&app=138&f=JPEG?w=688&h=500",
+      "match": null,
+      "coord": [
+        106.1739371,
+        38.885708
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640302": [
+    {
+      "name": "吴忠博物馆",
+      "score": 72.6,
+      "uid": "x38a51b31baea",
+      "url": "https://img2.baidu.com/it/u=484570913,3829027387&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.2498807,
+        37.9760163
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "红山河工业旅游观光园",
+      "score": 67.3,
+      "uid": "xee2575b8eceb",
+      "url": "https://img1.baidu.com/it/u=1180536599,2493204940&fm=253&fmt=auto&app=120&f=JPEG?w=707&h=500",
+      "match": null,
+      "coord": [
+        106.1411748,
+        37.9566232
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "牛家坊民俗文化旅游区",
+      "score": 64.9,
+      "uid": "x7b86ccaed783",
+      "url": "https://img0.baidu.com/it/u=2560687882,2743743582&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.2168533,
+        37.9605062
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "强家老醋文化养生园",
+      "score": 64.9,
+      "uid": "x972462ce8c2d",
+      "url": "https://img0.baidu.com/it/u=1423653660,1851522531&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        106.2333456,
+        37.9696973
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "红星清真大寺",
+      "score": 44.9,
+      "uid": "osmw473933908",
+      "url": "https://img2.baidu.com/it/u=1179296073,1062126312&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.1883588,
+        37.9921145
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "吴忠市利通区上桥镇牛家坊村",
+      "score": 40.3,
+      "uid": "x1233e0fa1ca6",
+      "url": "https://img0.baidu.com/it/u=2848556041,4187826983&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        106.2130854,
+        37.956768
+      ],
+      "level": null,
+      "precision": "geocoded"
+    },
+    {
+      "name": "城南生态文化公园",
+      "score": 35.9,
+      "uid": "osmw903690919",
+      "url": "https://img1.baidu.com/it/u=3000635052,2420698139&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.2146464,
+        37.9643538
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "乃光湖公园",
+      "score": 35.9,
+      "uid": "osmw903690921",
+      "url": "https://img2.baidu.com/it/u=941021805,654221148&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.1829784,
+        37.9674969
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "明珠公园",
+      "score": 35.9,
+      "uid": "osmw1289594683",
+      "url": "https://img1.baidu.com/it/u=1696560384,3030412601&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.2140176,
+        37.9965999
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "兴隆公园",
+      "score": 35.9,
+      "uid": "osmr17678367",
+      "url": "https://img1.baidu.com/it/u=819478723,4166550480&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.2144056,
+        37.9912484
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640303": [
+    {
+      "name": "吉木岭山",
+      "score": 35.9,
+      "uid": "osmn9023226732",
+      "url": "https://img1.baidu.com/it/u=3267455331,2143478989&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.1648991,
+        37.5656229
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640323": [
+    {
+      "name": "兴武营城址",
+      "score": 141.6,
+      "uid": "wd30947366",
+      "url": "https://img0.baidu.com/it/u=4248757920,336544925&fm=253&fmt=auto&app=138&f=JPEG?w=751&h=500",
+      "match": "兴武营城址",
+      "coord": [
+        107.0350575,
+        38.1105547
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "哈巴湖生态旅游区",
+      "score": 87.6,
+      "uid": "x51d3cfe85586",
+      "url": "https://img2.baidu.com/it/u=726187544,919748948&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        107.0628121,
+        37.71571
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "盐池革命历史纪念园",
+      "score": 83.9,
+      "uid": "x7346c7a09c3c",
+      "url": "https://img2.baidu.com/it/u=622658081,2288287774&fm=253&fmt=auto&app=138&f=JPEG?w=780&h=500",
+      "match": null,
+      "coord": [
+        107.3802281,
+        37.7689132
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "盐州古城历史文化旅游区",
+      "score": 76.3,
+      "uid": "xd969a821fad9",
+      "url": "https://img2.baidu.com/it/u=2171444254,104228367&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        107.3929455,
+        37.7967229
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "盐池春雪文化园",
+      "score": 74.9,
+      "uid": "xe3f66e170903",
+      "url": "https://img0.baidu.com/it/u=2533789422,983370551&fm=253&fmt=auto&app=138&f=JPEG?w=760&h=500",
+      "match": null,
+      "coord": [
+        107.4307494,
+        37.7737006
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "老盐池古城址",
+      "score": 59.2,
+      "uid": "wd17034135",
+      "url": "https://img2.baidu.com/it/u=3170203427,1957039665&fm=253&fmt=auto&app=138&f=JPEG?w=681&h=500",
+      "match": null,
+      "coord": [
+        106.6575367,
+        37.5214666
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "明长城盐池段",
+      "score": 54.9,
+      "uid": "osmw188255269",
+      "url": "https://img2.baidu.com/it/u=1540766352,1766806207&fm=253&fmt=auto&app=138&f=JPEG?w=1160&h=500",
+      "match": null,
+      "coord": [
+        107.1564089,
+        37.9953383
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "盐池古长城遗址公园",
+      "score": 45.9,
+      "uid": "osmn13833585216",
+      "url": "https://img0.baidu.com/it/u=3279854014,1214885408&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        107.0808303,
+        38.0530409
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "吴忠市盐池县高沙窝镇兴武营村",
+      "score": 40.3,
+      "uid": "xc4be583cf239",
+      "url": "https://img2.baidu.com/it/u=1781932612,4248423127&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=500",
+      "match": null,
+      "coord": [
+        107.043426,
+        38.0035983
+      ],
+      "level": null,
+      "precision": "geocoded"
+    },
+    {
+      "name": "铁柱泉古城址",
+      "score": 40.2,
+      "uid": "wd17028506",
+      "url": "https://img2.baidu.com/it/u=299902895,1681813446&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.9669979,
+        37.6912137
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640324": [
+    {
+      "name": "同心红军西征纪念园",
+      "score": 86.3,
+      "uid": "x1df974508123",
+      "url": "https://img1.baidu.com/it/u=2314842837,3402505947&fm=253&fmt=auto&app=138&f=JPEG?w=818&h=500",
+      "match": null,
+      "coord": [
+        105.9156239,
+        36.962639
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "清真大寺",
+      "score": 51.6,
+      "uid": "wd1948964",
+      "url": "https://img2.baidu.com/it/u=1179296073,1062126312&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        105.915111,
+        36.9650485
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "红城水古城址",
+      "score": 49.2,
+      "uid": "wd17032882",
+      "url": "https://img2.baidu.com/it/u=1168207699,1809756741&fm=253&fmt=auto&app=138&f=JPG?w=748&h=500",
+      "match": null,
+      "coord": [
+        106.4214631,
+        37.2245553
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "韦州清真大寺",
+      "score": 44.9,
+      "uid": "osmw638788545",
+      "url": "https://img0.baidu.com/it/u=1274466635,1673115770&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        106.4847029,
+        37.2817381
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "市民休闲森林公园",
+      "score": 44.9,
+      "uid": "osmw706624581",
+      "url": "https://img1.baidu.com/it/u=741837176,1970594000&fm=253&fmt=auto&app=120&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        105.9167065,
+        36.951144
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "罗山国家级自然保护区",
+      "score": 44.9,
+      "uid": "osmw975208281",
+      "url": "https://img0.baidu.com/it/u=919346803,1361222091&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        106.3117379,
+        37.2390183
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "王团北大寺",
+      "score": 35.9,
+      "uid": "osmn13155283491",
+      "url": "https://img1.baidu.com/it/u=360896352,1535667418&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=649",
+      "match": null,
+      "coord": [
+        105.99358,
+        36.8721163
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "罗山",
+      "score": 34.9,
+      "uid": "osmn3471676132",
+      "url": "https://img1.baidu.com/it/u=287656568,979204560&fm=253&fmt=auto&app=138&f=JPEG?w=1025&h=543",
+      "match": null,
+      "coord": [
+        106.2843229,
+        37.3042337
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "下马关城址",
+      "score": 30.2,
+      "uid": "wd10868774",
+      "url": "https://img0.baidu.com/it/u=1042187834,1211625292&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1195",
+      "match": null,
+      "coord": [
+        106.4503308,
+        37.1140671
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "韦州小塔",
+      "score": 25.9,
+      "uid": "osmn6019991508",
+      "url": "https://img2.baidu.com/it/u=838933866,3271045613&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1421",
+      "match": null,
+      "coord": [
+        106.4827754,
+        37.2909028
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640381": [
+    {
+      "name": "董府景区",
+      "score": 165.3,
+      "uid": "osmn11343342569",
+      "url": "https://img0.baidu.com/it/u=1603787865,2182249496&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": "董府",
+      "coord": [
+        106.0843704,
+        37.9233008
+      ],
+      "level": "3A",
+      "precision": "exact"
+    },
+    {
+      "name": "一百零八塔",
+      "score": 141.6,
+      "uid": "wd1637483",
+      "url": "https://img1.baidu.com/it/u=612689792,1194572268&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": "一百零八塔",
+      "coord": [
+        105.9827213,
+        37.8744743
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "吴忠市青铜峡黄河大峡谷旅游区",
+      "score": 95.3,
+      "uid": "x088c701c209c",
+      "url": "https://img2.baidu.com/it/u=391160321,2769918641&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        105.9995182,
+        37.8889213
+      ],
+      "level": "5A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "青秀园市民休闲森林公园",
+      "score": 67.3,
+      "uid": "xb00d168c2f8e",
+      "url": "https://img2.baidu.com/it/u=2758540078,4130481871&fm=253&fmt=auto&app=138&f=PNG?w=505&h=380",
+      "match": null,
+      "coord": [
+        106.085552,
+        38.0268868
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "马长滩欢乐天地旅游区",
+      "score": 55.9,
+      "uid": "x73ca4513e34a",
+      "url": "https://img2.baidu.com/it/u=3848270973,1001264926&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        105.841824,
+        37.9252968
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "西鸽酒庄",
+      "score": 45.9,
+      "uid": "xb85cc97ca36a",
+      "url": "https://img1.baidu.com/it/u=3492916576,210304488&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=645",
+      "match": null,
+      "coord": [
+        105.8871977,
+        38.0665156
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "黄河坛",
+      "score": 44.9,
+      "uid": "x58ca0606ed87",
+      "url": "https://img1.baidu.com/it/u=1591164770,2069944713&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        105.9485877,
+        37.8420779
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "商家滩清真大寺",
+      "score": 35.9,
+      "uid": "osmw1252232606",
+      "url": "https://img0.baidu.com/it/u=2404171402,3851503897&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.0259184,
+        37.9003898
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "长城",
+      "score": 34.9,
+      "uid": "osmw256782329",
+      "url": "https://img1.baidu.com/it/u=2199470191,3585558692&fm=253&fmt=auto&app=138&f=JPEG?w=918&h=500",
+      "match": null,
+      "coord": [
+        105.7743658,
+        37.8051928
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "长城",
+      "score": 34.9,
+      "uid": "osmw256782311",
+      "url": "https://img1.baidu.com/it/u=2199470191,3585558692&fm=253&fmt=auto&app=138&f=JPEG?w=918&h=500",
+      "match": null,
+      "coord": [
+        105.7742847,
+        37.811553
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640402": [
+    {
+      "name": "开城遗址",
+      "score": 134.9,
+      "uid": "osmw630158072",
+      "url": "https://img0.baidu.com/it/u=426440962,2939439609&fm=253&fmt=auto&app=138&f=JPEG?w=654&h=437",
+      "match": "开城遗址",
+      "coord": [
+        106.2541581,
+        35.8521755
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原博物馆",
+      "score": 89.9,
+      "uid": "xd229c9f1bfcc",
+      "url": "https://img2.baidu.com/it/u=3512018734,4065674864&fm=253&fmt=auto&app=138&f=JPEG?w=751&h=500",
+      "match": null,
+      "coord": [
+        106.2304456,
+        36.0123798
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "宁夏固原市博物馆",
+      "score": 77.3,
+      "uid": "x950433ac732a",
+      "url": "https://img1.baidu.com/it/u=4281827751,31837333&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.2760092,
+        36.005408
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "固原长城",
+      "score": 54.9,
+      "uid": "osmw630656776",
+      "url": "https://img2.baidu.com/it/u=3801701211,1675844088&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        106.20714,
+        36.0114599
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原长城",
+      "score": 54.9,
+      "uid": "osmw630656777",
+      "url": "https://img2.baidu.com/it/u=3801701211,1675844088&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        106.223678,
+        36.0238078
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原长城",
+      "score": 54.9,
+      "uid": "osmw630656780",
+      "url": "https://img2.baidu.com/it/u=3801701211,1675844088&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        106.2909105,
+        36.066301
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原长城",
+      "score": 54.9,
+      "uid": "osmw630656783",
+      "url": "https://img2.baidu.com/it/u=3801701211,1675844088&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        106.263299,
+        36.0547165
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原长城",
+      "score": 54.9,
+      "uid": "osmw630656784",
+      "url": "https://img2.baidu.com/it/u=3801701211,1675844088&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        106.2414747,
+        36.0379939
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原长城",
+      "score": 54.9,
+      "uid": "osmw630656787",
+      "url": "https://img2.baidu.com/it/u=3801701211,1675844088&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        106.1876363,
+        35.9887906
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原长城",
+      "score": 54.9,
+      "uid": "osmw630666475",
+      "url": "https://img2.baidu.com/it/u=3801701211,1675844088&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        106.1787971,
+        35.9677043
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640422": [
+    {
+      "name": "将台堡革命旧址",
+      "score": 177.6,
+      "uid": "wd48935308",
+      "url": "https://img2.baidu.com/it/u=3551546110,3796379900&fm=253&fmt=auto&app=138&f=JPEG?w=820&h=500",
+      "match": "将台堡革命旧址",
+      "coord": [
+        105.8396648,
+        35.8182099
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "将台堡红军长征会师纪念园",
+      "score": 176.3,
+      "uid": "x42a956228540",
+      "url": "https://img1.baidu.com/it/u=1887337157,3436460418&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": "将台堡红军长征会师纪念园",
+      "coord": [
+        105.8394496,
+        35.8182369
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "火石寨国家地质公园",
+      "score": 71.6,
+      "uid": "x473f1a5649fc",
+      "url": "https://img2.baidu.com/it/u=1713297297,3149151422&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=736",
+      "match": null,
+      "coord": [
+        105.785414,
+        36.1295679
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "西吉县龙王坝村景区",
+      "score": 65.9,
+      "uid": "x905dd2e95461",
+      "url": "https://img2.baidu.com/it/u=2911702530,3538220070&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=653",
+      "match": null,
+      "coord": [
+        105.6188618,
+        35.9588205
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "北山森林公园",
+      "score": 44.9,
+      "uid": "osmw1236059072",
+      "url": "https://img2.baidu.com/it/u=416181941,521701751&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        105.7319797,
+        35.9750245
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原市西吉县吉强镇龙王坝村",
+      "score": 40.3,
+      "uid": "xf7cc811c7b26",
+      "url": "https://img1.baidu.com/it/u=1609190277,378837702&fm=253&fmt=auto&app=120&f=JPEG?w=890&h=500",
+      "match": null,
+      "coord": [
+        105.6340635,
+        35.9607851
+      ],
+      "level": null,
+      "precision": "geocoded"
+    },
+    {
+      "name": "月亮山",
+      "score": 25.9,
+      "uid": "osmn6630850009",
+      "url": "https://img0.baidu.com/it/u=274032098,3999307076&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        105.6247606,
+        36.1949488
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "隆德堡",
+      "score": 15.9,
+      "uid": "osmw629266753",
+      "url": "https://img2.baidu.com/it/u=475465563,954214140&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        105.8667509,
+        35.8637589
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640423": [
+    {
+      "name": "固原市六盘山红军长征旅游区",
+      "score": 95.3,
+      "uid": "x68eec0b60a79",
+      "url": "https://img2.baidu.com/it/u=1729916165,341386297&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.1760651,
+        35.6586015
+      ],
+      "level": "5A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "隆德县老巷子民俗文化村",
+      "score": 73.9,
+      "uid": "x2f61e1fbc813",
+      "url": "https://img0.baidu.com/it/u=683282536,3502874454&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.1384118,
+        35.6050171
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "六盘山长征纪念馆",
+      "score": 46.1,
+      "uid": "osmn10298171166",
+      "url": "https://img1.baidu.com/it/u=486908107,90482593&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        106.2064056,
+        35.6682715
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "前河水库",
+      "score": 44.9,
+      "uid": "osmw430180580",
+      "url": "https://img0.baidu.com/it/u=2582202338,4271775559&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.0637917,
+        35.5347287
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "六盘山次峰",
+      "score": 44.9,
+      "uid": "osmn5950501295",
+      "url": "https://img1.baidu.com/it/u=4294518141,4209912745&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        106.1972374,
+        35.6913705
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "六盘山珍稀植物园",
+      "score": 44.9,
+      "uid": "osmw1273000807",
+      "url": "https://img1.baidu.com/it/u=2418317418,1406270862&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.145684,
+        35.6271023
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "固原市隆德县陈靳乡新和村",
+      "score": 40.3,
+      "uid": "xd5c2b36e80f8",
+      "url": "https://img2.baidu.com/it/u=1052794249,4172252381&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.1630779,
+        35.5726787
+      ],
+      "level": null,
+      "precision": "geocoded"
+    },
+    {
+      "name": "三山公园",
+      "score": 35.9,
+      "uid": "osmw694008663",
+      "url": "https://img2.baidu.com/it/u=1678014595,2842174740&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.1078107,
+        35.6190297
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "陡山屲",
+      "score": 15.9,
+      "uid": "osmn13898793445",
+      "url": "https://img0.baidu.com/it/u=1826209025,85941349&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.1021499,
+        35.744081
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640424": [
+    {
+      "name": "六盘山国家森林公园",
+      "score": 180.6,
+      "uid": "xd59dc93dd126",
+      "url": "https://img0.baidu.com/it/u=3412197681,30792582&fm=253&fmt=auto&app=138&f=JPEG?w=772&h=500",
+      "match": "六盘山国家森林公园",
+      "coord": [
+        106.2996819,
+        35.4488877
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "老龙潭景区",
+      "score": 58.3,
+      "uid": "x40b4f9e80059",
+      "url": "https://img1.baidu.com/it/u=700384661,2201957375&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=699",
+      "match": null,
+      "coord": [
+        106.351437,
+        35.3958359
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "六盘山国家级自然保护区",
+      "score": 44.9,
+      "uid": "osmw952784253",
+      "url": "https://img2.baidu.com/it/u=3487170681,3224621391&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        106.2996819,
+        35.4488877
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "瓦亭堡",
+      "score": 24.9,
+      "uid": "osmw630121263",
+      "url": "https://img1.baidu.com/it/u=4189341364,4054744430&fm=253&fmt=auto&app=138&f=JPEG?w=474&h=316",
+      "match": null,
+      "coord": [
+        106.3015345,
+        35.6938558
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640425": [
+    {
+      "name": "姚河塬遗址",
+      "score": 134.9,
+      "uid": "osmw777913707",
+      "url": "https://img0.baidu.com/it/u=2915036596,2066904448&fm=253&fmt=auto&app=120&f=JPEG?w=1423&h=800",
+      "match": "姚河塬遗址",
+      "coord": [
+        106.5189641,
+        35.8036181
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "彭阳县博物馆",
+      "score": 84.3,
+      "uid": "osmw975386325",
+      "url": "https://img1.baidu.com/it/u=3570251475,90043456&fm=253&fmt=auto&app=138&f=JPEG?w=888&h=500",
+      "match": null,
+      "coord": [
+        106.6305175,
+        35.8567156
+      ],
+      "level": "3A",
+      "precision": "exact"
+    },
+    {
+      "name": "彭阳县金鸡坪梯田公园",
+      "score": 77.3,
+      "uid": "x85e28ed732bc",
+      "url": "https://img0.baidu.com/it/u=2221429922,212665871&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        106.676116,
+        35.9369426
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "彭阳县茹河瀑布景区",
+      "score": 68.3,
+      "uid": "x3d4b5fe07bd3",
+      "url": "https://img1.baidu.com/it/u=1154463680,3706473126&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.8773255,
+        35.7914385
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "茹河生态园",
+      "score": 35.9,
+      "uid": "osmw471108211",
+      "url": "https://img0.baidu.com/it/u=2534426611,2482440778&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.6240731,
+        35.8543641
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "沟口清真大寺",
+      "score": 35.9,
+      "uid": "osmw777915122",
+      "url": "https://img2.baidu.com/it/u=2204828422,3477300570&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        106.557098,
+        35.7884817
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "小河湾遗址",
+      "score": 25.9,
+      "uid": "osmw777913717",
+      "url": "https://img1.baidu.com/it/u=1400317227,2834197356&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        106.5415701,
+        35.7979613
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "城阳堡",
+      "score": 24.9,
+      "uid": "osmw630706604",
+      "url": "https://img1.baidu.com/it/u=3067598838,1419908286&fm=253&fmt=auto&app=138&f=JPEG?w=949&h=500",
+      "match": null,
+      "coord": [
+        106.7878531,
+        35.8124889
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640502": [
+    {
+      "name": "腾格里沙漠湿地·金沙岛旅游区",
+      "score": 183.3,
+      "uid": "osmn4895319627",
+      "url": "https://img1.baidu.com/it/u=1400066545,3089957199&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": "腾格里沙漠湿地·金沙岛",
+      "coord": [
+        105.1117946,
+        37.526404
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "中卫高庙旅游区",
+      "score": 170.2,
+      "uid": "x8bd63b7055cc",
+      "url": "https://img1.baidu.com/it/u=640478466,2881275677&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1076",
+      "match": "中卫高庙",
+      "coord": [
+        105.1889402,
+        37.518598
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "中卫市沙坡头旅游景区",
+      "score": 106.6,
+      "uid": "osmn4895300634",
+      "url": "https://img2.baidu.com/it/u=2923548504,149211238&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        104.9950529,
+        37.4627411
+      ],
+      "level": "5A",
+      "precision": "exact"
+    },
+    {
+      "name": "寺口子风景旅游区",
+      "score": 76.3,
+      "uid": "x0aa7ba55e40b",
+      "url": "https://img0.baidu.com/it/u=1824619590,2847054836&fm=253&fmt=auto&app=138&f=JPEG?w=607&h=405",
+      "match": null,
+      "coord": [
+        105.4650486,
+        37.296668
+      ],
+      "level": "4A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "沙坡头水镇商业文化旅游区",
+      "score": 74.9,
+      "uid": "x572c466215f3",
+      "url": "https://img0.baidu.com/it/u=330852838,2029019073&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        105.1831145,
+        37.4929535
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "腾格里金沙海旅游度假区",
+      "score": 67.3,
+      "uid": "xbdd9d8f83360",
+      "url": "https://img0.baidu.com/it/u=3687959967,750703286&fm=253&fmt=auto&app=138&f=JPEG?w=1326&h=800",
+      "match": null,
+      "coord": [
+        105.1310334,
+        37.5371956
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "香山湖国家湿地公园",
+      "score": 67.3,
+      "uid": "xe0e0fb087650",
+      "url": "https://img0.baidu.com/it/u=2182826359,3869541987&fm=253&fmt=auto&app=138&f=JPEG?w=751&h=500",
+      "match": null,
+      "coord": [
+        105.1968414,
+        37.4908654
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "沙坡头沙漠传奇",
+      "score": 54.9,
+      "uid": "osmn13503160232",
+      "url": "https://img2.baidu.com/it/u=3564786770,1434252955&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        104.9829626,
+        37.5201996
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "中卫铁路广场",
+      "score": 54.9,
+      "uid": "osmw607042574",
+      "url": "https://img0.baidu.com/it/u=4207212157,1588252153&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        105.1900528,
+        37.520883
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "沙坡头旅游区沙漠区",
+      "score": 45.9,
+      "uid": "osmn13503150529",
+      "url": "https://img0.baidu.com/it/u=2661669406,3403998875&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        104.9848476,
+        37.5097567
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640521": [
+    {
+      "name": "中宁县玺赞生态枸杞庄园",
+      "score": 74.9,
+      "uid": "xfa442a8f1d51",
+      "url": "https://img2.baidu.com/it/u=2678657958,1322170862&fm=253&fmt=auto&app=120&f=JPEG?w=667&h=500",
+      "match": null,
+      "coord": [
+        105.9276783,
+        37.4584245
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "中宁县天湖国家湿地公园",
+      "score": 68.3,
+      "uid": "xfe1eeb763b11",
+      "url": "https://img1.baidu.com/it/u=1386750734,3214949737&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=666",
+      "match": null,
+      "coord": [
+        105.7469547,
+        37.2553385
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "中宁枸杞中医康养文化中心",
+      "score": 64.9,
+      "uid": "xb19df810041f",
+      "url": "https://img2.baidu.com/it/u=2174937171,642879984&fm=253&fmt=auto&app=138&f=JPEG?w=753&h=500",
+      "match": null,
+      "coord": [
+        105.6662037,
+        37.509431
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "华宝枸杞健康体验馆",
+      "score": 54.9,
+      "uid": "x3165eba21c73",
+      "url": "https://img1.baidu.com/it/u=3530290023,1959162998&fm=253&fmt=auto&app=120&f=JPEG?w=660&h=440",
+      "match": null,
+      "coord": [
+        105.6615827,
+        37.5115668
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "黄羊古落",
+      "score": 45.9,
+      "uid": "x114ee432da7a",
+      "url": "https://img2.baidu.com/it/u=90370387,3633700230&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1044",
+      "match": null,
+      "coord": [
+        105.547448,
+        37.5145805
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "南河子公园",
+      "score": 44.9,
+      "uid": "osmw627095899",
+      "url": "https://img0.baidu.com/it/u=3930621025,723085890&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+      "match": null,
+      "coord": [
+        105.6875548,
+        37.4856218
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "人民广场",
+      "score": 44.9,
+      "uid": "osmw627095901",
+      "url": "https://img2.baidu.com/it/u=1853600600,845879856&fm=253&fmt=auto&app=120&f=JPEG?w=750&h=500",
+      "match": null,
+      "coord": [
+        105.6856613,
+        37.4905295
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "富康广场",
+      "score": 44.9,
+      "uid": "osmw1063979978",
+      "url": "https://img1.baidu.com/it/u=13321603,2878909848&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=375",
+      "match": null,
+      "coord": [
+        105.6762812,
+        37.489314
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "石空大佛寺",
+      "score": 35.9,
+      "uid": "osmw627144896",
+      "url": "https://img1.baidu.com/it/u=4079241462,321380943&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1721",
+      "match": null,
+      "coord": [
+        105.5711924,
+        37.5301264
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "琉璃寺庙",
+      "score": 35.9,
+      "uid": "osmw1063979982",
+      "url": "https://img0.baidu.com/it/u=3285656996,2409192747&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=655",
+      "match": null,
+      "coord": [
+        105.6817111,
+        37.4977717
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ],
+  "640522": [
+    {
+      "name": "柳州城址",
+      "score": 141.6,
+      "uid": "wd22099114",
+      "url": "https://img0.baidu.com/it/u=3904388613,2161711151&fm=253&fmt=auto&app=138&f=JPEG?w=627&h=366",
+      "match": "柳州城址",
+      "coord": [
+        105.616125,
+        36.5391142
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "寺口子水库",
+      "score": 87.6,
+      "uid": "x8837cb639e13",
+      "url": "https://img1.baidu.com/it/u=2598534039,2206541016&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=400",
+      "match": null,
+      "coord": [
+        105.9740452,
+        36.2667806
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "须弥山旅游区",
+      "score": 78.6,
+      "uid": "wd1716800",
+      "url": "https://img2.baidu.com/it/u=2685197786,1630987335&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        105.9703559,
+        36.284438
+      ],
+      "level": "4A",
+      "precision": "exact"
+    },
+    {
+      "name": "海原县天都山景区",
+      "score": 72.6,
+      "uid": "xb1dcfa36286f",
+      "url": "https://img2.baidu.com/it/u=2406178708,988309654&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        105.3885268,
+        36.5927489
+      ],
+      "level": "3A",
+      "precision": "geocoded"
+    },
+    {
+      "name": "海原西大寺",
+      "score": 45.9,
+      "uid": "osmw729223520",
+      "url": "https://img0.baidu.com/it/u=3628612501,3798668154&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+      "match": null,
+      "coord": [
+        105.640972,
+        36.5630452
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "西华山北峰",
+      "score": 44.9,
+      "uid": "osmn5917541561",
+      "url": "https://img1.baidu.com/it/u=4166521317,500502926&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=375",
+      "match": null,
+      "coord": [
+        105.3540923,
+        36.6021946
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "马万山东峰",
+      "score": 44.9,
+      "uid": "osmn5939419884",
+      "url": "https://img2.baidu.com/it/u=2551641694,363749162&fm=253&fmt=auto&app=138&f=JPEG?w=752&h=500",
+      "match": null,
+      "coord": [
+        105.675456,
+        36.4459238
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "西安州古城",
+      "score": 44.9,
+      "uid": "osmw629032154",
+      "url": "https://img0.baidu.com/it/u=3631943499,117469022&fm=253&fmt=auto&app=138&f=JPEG?w=666&h=500",
+      "match": null,
+      "coord": [
+        105.4804802,
+        36.5948536
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "九彩坪拱北",
+      "score": 39.2,
+      "uid": "wd10878851",
+      "url": "https://img2.baidu.com/it/u=3165115376,83572959&fm=253&fmt=auto&app=120&f=JPEG?w=1067&h=800",
+      "match": null,
+      "coord": [
+        105.9030228,
+        36.2843805
+      ],
+      "level": null,
+      "precision": "exact"
+    },
+    {
+      "name": "马万山北峰",
+      "score": 35.9,
+      "uid": "osmn5939423085",
+      "url": "https://img0.baidu.com/it/u=4208569489,3376735441&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067",
+      "match": null,
+      "coord": [
+        105.6493291,
+        36.4491565
+      ],
+      "level": null,
+      "precision": "exact"
+    }
+  ]
+}

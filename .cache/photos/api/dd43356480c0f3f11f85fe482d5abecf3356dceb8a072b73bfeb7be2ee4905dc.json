@@ -1,0 +1,1039 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 19583905,
+        "ns": 6,
+        "title": "File:Qishan Lake2.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1176515,
+            "width": 2560,
+            "height": 1920,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qishan_Lake2.JPG/500px-Qishan_Lake2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qishan_Lake2.JPG/1280px-Qishan_Lake2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qishan_Lake2.JPG/500px-Qishan_Lake2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qishan_Lake2.JPG/1280px-Qishan_Lake2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Qishan_Lake2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Qishan_Lake2.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/19583905",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Qishan Lake in <a href=\"https://zh.wikipedia.org/wiki/%E4%B8%B4%E5%9F%8E%E5%8E%BF\" class=\"extiw\" title=\"zh:临城县\">Lincheng</a> County, <a href=\"//commons.wikimedia.org/wiki/Hebei\" class=\"mw-redirect\" title=\"Hebei\">Hebei</a>, <a href=\"//commons.wikimedia.org/wiki/China\" class=\"mw-redirect\" title=\"China\">China</a>.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Fanghong\" title=\"User:Fanghong\">Fanghong</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 32994560,
+        "ns": 6,
+        "title": "File:ChinaHandanCi.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 83183,
+            "width": 675,
+            "height": 405,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ChinaHandanCi.png/500px-ChinaHandanCi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 300,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/01/ChinaHandanCi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ChinaHandanCi.png/500px-ChinaHandanCi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 300,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/01/ChinaHandanCi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/ChinaHandanCi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanCi.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994560",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Ci county in Handan City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 32994563,
+        "ns": 6,
+        "title": "File:ChinaHandanChengan.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45793,
+            "width": 690,
+            "height": 463,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/ChinaHandanChengan.png/500px-ChinaHandanChengan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/53/ChinaHandanChengan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/ChinaHandanChengan.png/500px-ChinaHandanChengan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/53/ChinaHandanChengan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/ChinaHandanChengan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanChengan.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994563",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Cheng'an (成安) county in Handan City, Henan, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 32994568,
+        "ns": 6,
+        "title": "File:ChinaHandanFeixiang.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45850,
+            "width": 690,
+            "height": 463,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ChinaHandanFeixiang.png/500px-ChinaHandanFeixiang.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/f/fa/ChinaHandanFeixiang.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ChinaHandanFeixiang.png/500px-ChinaHandanFeixiang.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/fa/ChinaHandanFeixiang.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/ChinaHandanFeixiang.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanFeixiang.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994568",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Feixiang county in Handan City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 32994571,
+        "ns": 6,
+        "title": "File:ChinaHandanGuangping.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45795,
+            "width": 690,
+            "height": 463,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/ChinaHandanGuangping.png/500px-ChinaHandanGuangping.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/7/7d/ChinaHandanGuangping.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/ChinaHandanGuangping.png/500px-ChinaHandanGuangping.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/7/7d/ChinaHandanGuangping.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/ChinaHandanGuangping.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanGuangping.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994571",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Guangping county in Handan City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 32994579,
+        "ns": 6,
+        "title": "File:ChinaHandanJize.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45823,
+            "width": 690,
+            "height": 463,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ChinaHandanJize.png/500px-ChinaHandanJize.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/bf/ChinaHandanJize.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ChinaHandanJize.png/500px-ChinaHandanJize.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/bf/ChinaHandanJize.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/ChinaHandanJize.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanJize.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994579",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Jize county in Handan City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 32994581,
+        "ns": 6,
+        "title": "File:ChinaHandanQiu.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45834,
+            "width": 690,
+            "height": 463,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/ChinaHandanQiu.png/500px-ChinaHandanQiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/8/89/ChinaHandanQiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/ChinaHandanQiu.png/500px-ChinaHandanQiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/8/89/ChinaHandanQiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/ChinaHandanQiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanQiu.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994581",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Qiu county in Handan City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 32994586,
+        "ns": 6,
+        "title": "File:ChinaHandanQuzhou.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45603,
+            "width": 690,
+            "height": 463,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/ChinaHandanQuzhou.png/500px-ChinaHandanQuzhou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/f/f7/ChinaHandanQuzhou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/ChinaHandanQuzhou.png/500px-ChinaHandanQuzhou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/ChinaHandanQuzhou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/ChinaHandanQuzhou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanQuzhou.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994586",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Quzhou county in Handan City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 32994588,
+        "ns": 6,
+        "title": "File:ChinaHandanWei.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45850,
+            "width": 690,
+            "height": 463,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ChinaHandanWei.png/500px-ChinaHandanWei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/9/9d/ChinaHandanWei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ChinaHandanWei.png/500px-ChinaHandanWei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/9/9d/ChinaHandanWei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/ChinaHandanWei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHandanWei.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32994588",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Wei county in Handan City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 33173745,
+        "ns": 6,
+        "title": "File:ChinaXingtaiNeiqiu.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64653,
+            "width": 641,
+            "height": 424,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ChinaXingtaiNeiqiu.png/500px-ChinaXingtaiNeiqiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 331,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/c1/ChinaXingtaiNeiqiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ChinaXingtaiNeiqiu.png/500px-ChinaXingtaiNeiqiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 331,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c1/ChinaXingtaiNeiqiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/ChinaXingtaiNeiqiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaXingtaiNeiqiu.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33173745",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Neiqiu county in Xingtai City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 33173747,
+        "ns": 6,
+        "title": "File:ChinaXingtaiNanhe.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64421,
+            "width": 641,
+            "height": 424,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/ChinaXingtaiNanhe.png/500px-ChinaXingtaiNanhe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 331,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/05/ChinaXingtaiNanhe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/ChinaXingtaiNanhe.png/500px-ChinaXingtaiNanhe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 331,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/05/ChinaXingtaiNanhe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/ChinaXingtaiNanhe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaXingtaiNanhe.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33173747",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Nanhe county in Xingtai City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 33173754,
+        "ns": 6,
+        "title": "File:ChinaXingtaiShahe.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64513,
+            "width": 641,
+            "height": 424,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/ChinaXingtaiShahe.png/500px-ChinaXingtaiShahe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 331,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/5b/ChinaXingtaiShahe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/ChinaXingtaiShahe.png/500px-ChinaXingtaiShahe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 331,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/5b/ChinaXingtaiShahe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/ChinaXingtaiShahe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaXingtaiShahe.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33173754",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Shahe county-level city in Xingtai City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 54644506,
+        "ns": 6,
+        "title": "File:沽源闪电湖度假休闲 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 892179,
+            "width": 1200,
+            "height": 803,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg/500px-%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 335,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg/500px-%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 335,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%B2%BD%E6%BA%90%E9%97%AA%E7%94%B5%E6%B9%96%E5%BA%A6%E5%81%87%E4%BC%91%E9%97%B2_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/54644506",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "41.640231",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "115.831473",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "沽源闪电湖度假休闲",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161020104703/http://www.panoramio.com/user/6789081?with_photo_id=69032592\">黑夜有灯</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 57776868,
+        "ns": 6,
+        "title": "File:河北任县老街 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2162113,
+            "width": 3520,
+            "height": 2640,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg/500px-%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg/1280px-%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg/500px-%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg/1280px-%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8C%97%E4%BB%BB%E5%8E%BF%E8%80%81%E8%A1%97_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57776868",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "37.123388",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "114.676181",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "河北任县老街",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029183333/http://www.panoramio.com/user/7985831?with_photo_id=107183304\">SwirlyLand</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 82485433,
+        "ns": 6,
+        "title": "File:Zhongxing West Street.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3132452,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Zhongxing_West_Street.jpg/500px-Zhongxing_West_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Zhongxing_West_Street.jpg/1280px-Zhongxing_West_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Zhongxing_West_Street.jpg/500px-Zhongxing_West_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Zhongxing_West_Street.jpg/1280px-Zhongxing_West_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Zhongxing_West_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Zhongxing_West_Street.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/82485433",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "37.060858",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "114.471808",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​位于河北省邢台市中兴西大街过街天桥拍摄中兴西大街街景。",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wcr1993\" title=\"User:Wcr1993\">Wcr1993</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 113831609,
+        "ns": 6,
+        "title": "File:馆陶粮画小镇.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 810440,
+            "width": 1656,
+            "height": 1242,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg/500px-%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg/1280px-%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg/500px-%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg/1280px-%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E9%A6%86%E9%99%B6%E7%B2%AE%E7%94%BB%E5%B0%8F%E9%95%87.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113831609",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "36.547158",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "115.219489",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​馆陶粮画小镇",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "妖妖灵",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.5",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 168020709,
+        "ns": 6,
+        "title": "File:武安舍利塔 2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3458263,
+            "width": 3573,
+            "height": 2697,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg/500px-%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 377,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg/1280px-%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg/500px-%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 377,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg/1280px-%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%AE%89%E8%88%8D%E5%88%A9%E5%A1%94_2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/168020709",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "​武安舍利塔",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:H2v5o68z\" class=\"mw-redirect\" title=\"User:H2v5o68z\">H2v5o68z</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 168021892,
+        "ns": 6,
+        "title": "File:武安市中兴路.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2409836,
+            "width": 4000,
+            "height": 2688,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg/500px-%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 336,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg/1280px-%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg/500px-%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 336,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg/1280px-%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%AE%89%E5%B8%82%E4%B8%AD%E5%85%B4%E8%B7%AF.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/168021892",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "​武安市中兴路",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:H2v5o68z\" class=\"mw-redirect\" title=\"User:H2v5o68z\">H2v5o68z</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 168021897,
+        "ns": 6,
+        "title": "File:武安体育中心 2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7731662,
+            "width": 4000,
+            "height": 3000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg/500px-%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg/1280px-%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg/500px-%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg/1280px-%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%AE%89%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83_2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/168021897",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "​武安体育中心",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:H2v5o68z\" class=\"mw-redirect\" title=\"User:H2v5o68z\">H2v5o68z</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 175038387,
+        "ns": 6,
+        "title": "File:20250913 Yecheng Museum.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2011346,
+            "width": 1800,
+            "height": 1200,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20250913_Yecheng_Museum.jpg/500px-20250913_Yecheng_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 333,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20250913_Yecheng_Museum.jpg/1280px-20250913_Yecheng_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20250913_Yecheng_Museum.jpg/500px-20250913_Yecheng_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 333,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20250913_Yecheng_Museum.jpg/1280px-20250913_Yecheng_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/20250913_Yecheng_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:20250913_Yecheng_Museum.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/175038387",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Yecheng Museum",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Windmemories\" title=\"User:Windmemories\">Windmemories</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    ]
+  }
+}

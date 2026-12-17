@@ -1,0 +1,18 @@
+{
+  "file": "place-532623.jpg",
+  "caption": "西畴县金钟山景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/xc5ac70b46424",
+  "source_image": "https://img2.baidu.com/it/u=214015764,2881173362&fm=253&fmt=auto&app=138&f=JPEG?w=783&h=500",
+  "sha256": "bca2d68eebc1a5233800c6f156a2fd70c7168d7a04e526ec9fa52b8b220eb824",
+  "width": 783,
+  "height": 500,
+  "title": "金钟山",
+  "gcj02": [
+    104.6774642,
+    23.4345085
+  ],
+  "precision": "geocoded"
+}

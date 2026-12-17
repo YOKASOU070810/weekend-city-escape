@@ -1,0 +1,18 @@
+{
+  "file": "place-150125.jpg",
+  "caption": "草原之门文化旅游景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.sohu.com",
+  "source": "https://mapi.aabb.live/a/osmw1356657934",
+  "source_image": "https://img2.baidu.com/it/u=759532084,1546623429&fm=253&fmt=auto&app=120&f=JPEG?w=888&h=500",
+  "sha256": "9799d0faea7184e4379439cf16d70e29d3501aac27ac3a64931cd1eefc2c571e",
+  "width": 888,
+  "height": 500,
+  "title": "内蒙古呼和浩特草原之门文化旅游景区由燕谷坊集团投资建设,景区四通",
+  "gcj02": [
+    111.4415681,
+    41.1141678
+  ],
+  "precision": "exact"
+}

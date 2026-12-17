@@ -1,0 +1,18 @@
+{
+  "file": "place-510113.jpg",
+  "caption": "凤凰湖旅游景区",
+  "attraction": "凤凰湖",
+  "license": "网络来源（未核实授权）",
+  "publisher": "qbjfhh.com",
+  "source": "https://mapi.aabb.live/a/x8765ed283c4a",
+  "source_image": "https://img0.baidu.com/it/u=3267130862,1286724292&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "2abc4bafc24fcdf45ac423638a6ecebe4f0b0e84cea855a6d60bd572070cc107",
+  "width": 667,
+  "height": 500,
+  "title": "青白江凤凰湖旅游景区(国家4a级)",
+  "gcj02": [
+    104.2877182,
+    30.8854746
+  ],
+  "precision": "geocoded"
+}

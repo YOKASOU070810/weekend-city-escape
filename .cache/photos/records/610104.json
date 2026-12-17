@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-610104.webp",
+    "image_caption": "广仁寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Guangren_Temple_07_2011-07.JPG",
+    "evidence": "https://www.atlasofchina.com/places/xian-guangren-temple/",
+    "attraction": "广仁寺"
+  },
+  "credit": {
+    "file": "county-610104.webp",
+    "original": "Guangren Temple (广仁寺)",
+    "author": "猫猫的日记本",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Guangren_Temple_07_2011-07.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/xian-guangren-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/xian-guangren-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

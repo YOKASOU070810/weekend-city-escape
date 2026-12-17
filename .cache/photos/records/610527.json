@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-610527.webp",
+    "image_caption": "仓颉庙",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%93%E9%A2%89%E5%A2%93%E9%97%A8%E5%8F%A3_-_Doorway_of_Cangjie_Tomb.jpg",
+    "evidence": "https://www.atlasofchina.com/places/baishui-cangjie-temple/",
+    "attraction": "仓颉庙"
+  },
+  "credit": {
+    "file": "county-610527.webp",
+    "original": "Temple and Tomb of Cangjie (仓颉庙)",
+    "author": "WaitinZ",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%93%E9%A2%89%E5%A2%93%E9%97%A8%E5%8F%A3_-_Doorway_of_Cangjie_Tomb.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/baishui-cangjie-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/baishui-cangjie-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-530581.webp",
+    "image_caption": "国殇墓园",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E6%AE%87%E5%A2%93%E5%9B%AD.jpg",
+    "evidence": "https://www.atlasofchina.com/places/tengchong-guoshang-cemetery/",
+    "attraction": "国殇墓园"
+  },
+  "credit": {
+    "file": "county-530581.webp",
+    "original": "Guoshang Cemetery (国殇墓园)",
+    "author": "曹喵",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E6%AE%87%E5%A2%93%E5%9B%AD.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/tengchong-guoshang-cemetery/",
+    "source_image": "https://www.atlasofchina.com/media/sites/tengchong-guoshang-cemetery.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

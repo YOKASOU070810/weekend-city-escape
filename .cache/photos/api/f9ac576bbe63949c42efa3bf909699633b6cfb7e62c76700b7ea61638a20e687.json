@@ -1,0 +1,368 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 46072,
+        "ns": 0,
+        "title": "新荣区",
+        "pageimage": "Administrative_Division_Datong.png",
+        "pageprops": {
+          "page_image_free": "Administrative_Division_Datong.png",
+          "wikibase_item": "Q1197143"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Datong.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 152442,
+        "ns": 0,
+        "title": "古交市",
+        "pageimage": "ChinaTaiyuanGujiao.png",
+        "coordinates": [
+          {
+            "lat": 37.90688,
+            "lon": 112.16997,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "pageprops": {
+          "defaultsort": "gu jiao",
+          "page_image_free": "ChinaTaiyuanGujiao.png",
+          "wikibase_item": "Q943710"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Taiyuan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaTaiyuanGujiao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 241(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 339(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shanxi Expwy S56 sign no name.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shoudou 104(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shoudou 219(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shoudou 316(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikivoyage-Logo-v3-icon.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 250937,
+        "ns": 0,
+        "title": "阳曲县",
+        "pageimage": "Fanzhuang_Village,_Donghuangshui,_Yangqu_(20241104145541).jpg",
+        "pageprops": {
+          "page_image_free": "Fanzhuang_Village,_Donghuangshui,_Yangqu_(20241104145541).jpg",
+          "wikibase_item": "Q1272863"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Taiyuan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaTaiyuanYangqu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fanzhuang Village, Donghuangshui, Yangqu (20241104145541).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 208(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 250943,
+        "ns": 0,
+        "title": "娄烦县",
+        "pageimage": "ChinaTaiyuanLoufan.png",
+        "pageprops": {
+          "page_image_free": "ChinaTaiyuanLoufan.png",
+          "wikibase_item": "Q1331408"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Taiyuan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaTaiyuanLoufan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Confusion grey.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 339(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 251707,
+        "ns": 0,
+        "title": "云州区",
+        "pageimage": "雁门关附近的长城_great_wall,_Yan_Men_Guan_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "雁门关附近的长城_great_wall,_Yan_Men_Guan_-_panoramio.jpg",
+          "wikibase_item": "Q1172649"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Datong.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:雁门关附近的长城 great wall, Yan Men Guan - panoramio.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 251736,
+        "ns": 0,
+        "title": "阳高县",
+        "pageimage": "ChinaDatongYanggao.png",
+        "pageprops": {
+          "page_image_free": "ChinaDatongYanggao.png",
+          "wikibase_item": "Q1169571"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Datong.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaDatongYanggao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 251766,
+        "ns": 0,
+        "title": "左云县",
+        "pageimage": "Zuoyun_Batai_Lady_Chapel.jpg",
+        "pageprops": {
+          "page_image_free": "Zuoyun_Batai_Lady_Chapel.jpg",
+          "wikibase_item": "Q230215"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Datong.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 109(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zuoyun Batai Lady Chapel.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 255065,
+        "ns": 0,
+        "title": "城区 (阳泉市)",
+        "pageimage": "阳泉市实验中学.jpg",
+        "pageprops": {
+          "page_image_free": "阳泉市实验中学.jpg",
+          "wikibase_item": "Q1070025"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Yangquan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaYangquanChengqu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:阳泉市实验中学.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 255075,
+        "ns": 0,
+        "title": "盂县",
+        "pageimage": "Yu_County_view_at_Yangquanbei.jpg",
+        "coordinates": [
+          {
+            "lat": 38.088056,
+            "lon": 113.413333,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "pageprops": {
+          "page_image_free": "Yu_County_view_at_Yangquanbei.jpg",
+          "wikibase_item": "Q1197328"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Yangquan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaYangquanYu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Confusion grey.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 239(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yu County view at Yangquanbei.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 655459,
+        "ns": 0,
+        "title": "矿区",
+        "pageprops": {
+          "disambiguation": "",
+          "expectshortpage": "",
+          "wikibase_item": "Q16241908"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 7769978,
+        "ns": 0,
+        "title": "上党区",
+        "pageprops": {
+          "disambiguation": "",
+          "expectshortpage": "",
+          "wikibase_item": "Q61057994"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

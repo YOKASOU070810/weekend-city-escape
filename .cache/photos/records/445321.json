@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-445321.webp",
+    "image_caption": "国恩寺",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg",
+    "evidence": "https://www.atlasofchina.com/places/xinxing-guoen-temple/",
+    "attraction": "国恩寺"
+  },
+  "credit": {
+    "file": "county-445321.webp",
+    "original": "Guo'en Temple, the Sixth Patriarch's Hometown (国恩寺)",
+    "author": "Pkkj",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/xinxing-guoen-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/xinxing-guoen-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "file": "place-500230.jpg",
+  "caption": "重庆丰都南天湖景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "cq.cri.cn",
+  "source": "https://mapi.aabb.live/a/osmw1339469826",
+  "source_image": "https://img1.baidu.com/it/u=2140235115,1290687218&fm=253&fmt=auto&app=120&f=JPEG?w=713&h=475",
+  "sha256": "ce004028a2e0629566a82496322214d92817071736e37c10ea645a85e4f49802",
+  "width": 713,
+  "height": 475,
+  "title": "重庆丰都:仙境南天湖 度假新天地",
+  "gcj02": [
+    107.8090067,
+    29.5784995
+  ],
+  "precision": "exact"
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-540202.webp",
+    "image_caption": "夏鲁寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Shalu-08-Kloster-Vorhof-2014-gje.jpg",
+    "evidence": "https://www.atlasofchina.com/places/shigatse-shalu-monastery/",
+    "attraction": "夏鲁寺"
+  },
+  "credit": {
+    "file": "county-540202.webp",
+    "original": "Shalu Monastery (夏鲁寺)",
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shalu-08-Kloster-Vorhof-2014-gje.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/shigatse-shalu-monastery/",
+    "source_image": "https://www.atlasofchina.com/media/sites/shigatse-shalu-monastery.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

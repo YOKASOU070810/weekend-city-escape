@@ -1,0 +1,18 @@
+{
+  "file": "place-410725.jpg",
+  "caption": "新乡市凤湖景区",
+  "attraction": "凤湖",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/xfb0a297ec1cd",
+  "source_image": "https://img0.baidu.com/it/u=2540319077,2126707123&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "48fa0209cccdd6a31e428a1b8353ec5e5a007f6850642a20c5f32ecfda51be6a",
+  "width": 667,
+  "height": 500,
+  "title": "新乡市凤湖景区",
+  "gcj02": [
+    113.7497836,
+    35.0059182
+  ],
+  "precision": "geocoded"
+}

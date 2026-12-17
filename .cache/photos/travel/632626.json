@@ -1,0 +1,18 @@
+{
+  "file": "place-632626.jpg",
+  "caption": "野马滩大桥",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "h5.weishi.qq.com",
+  "source": "https://mapi.aabb.live/a/osmw946943942",
+  "source_image": "https://img2.baidu.com/it/u=3170627826,2528026335&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+  "sha256": "1b84c59f9dbbf09b8c01f8a5d4717bfcf84744f839afe08b90e180561d0c64a1",
+  "width": 889,
+  "height": 500,
+  "title": "玛多野马滩大桥",
+  "gcj02": [
+    98.051559,
+    34.6761075
+  ],
+  "precision": "exact"
+}

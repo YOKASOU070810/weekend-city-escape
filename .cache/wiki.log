@@ -1,0 +1,27 @@
+county 0 35 options 30 metadata 33
+upload.wikimedia.org rate limit. Retry after 1 seconds.
+upload.wikimedia.org rate limit. Retry after 1 seconds.
+saved 1
+county 1 35 options 35 metadata 35
+upload.wikimedia.org rate limit. Retry after 1 seconds.
+saved 10
+county 2 35 options 35 metadata 39
+upload.wikimedia.org rate limit. Retry after 600 seconds.
+saved 11
+county 3 35 options 30 metadata 33
+upload.wikimedia.org rate limit. Retry after 1 seconds.
+upload.wikimedia.org rate limit. Retry after 1 seconds.
+saved 431
+county 4 35 options 31 metadata 45
+saved 510
+county 5 35 options 33 metadata 34
+upload.wikimedia.org rate limit. Retry after 600 seconds.
+saved 536
+county 6 35 options 33 metadata 35
+saved 746
+county 7 35 options 33 metadata 35
+upload.wikimedia.org rate limit. Retry after 1 seconds.
+saved 751
+county 8 35 options 35 metadata 43
+upload.wikimedia.org rate limit. Retry after 600 seconds.
+saved 765

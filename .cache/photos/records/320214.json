@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320214.webp",
+    "image_caption": "泰伯庙",
+    "source": "https://commons.wikimedia.org/wiki/File:Taibo_Temple_entrance.jpg",
+    "evidence": "https://www.atlasofchina.com/places/wuxi-taibo-temple/",
+    "attraction": "泰伯庙"
+  },
+  "credit": {
+    "file": "county-320214.webp",
+    "original": "Taibo Temple, Meicun (泰伯庙)",
+    "author": "Huanokinhejo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Taibo_Temple_entrance.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/wuxi-taibo-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/wuxi-taibo-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

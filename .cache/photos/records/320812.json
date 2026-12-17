@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320812.webp",
+    "image_caption": "清晏园",
+    "source": "https://commons.wikimedia.org/wiki/File:Qingyan_Garden_after_Frozen_Rain.jpg",
+    "evidence": "https://www.atlasofchina.com/places/huaian-qingyan-garden/",
+    "attraction": "清晏园"
+  },
+  "credit": {
+    "file": "county-320812.webp",
+    "original": "Qing Yan Garden (清晏园)",
+    "author": "Heihaheihaha",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Qingyan_Garden_after_Frozen_Rain.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/huaian-qingyan-garden/",
+    "source_image": "https://www.atlasofchina.com/media/sites/huaian-qingyan-garden.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

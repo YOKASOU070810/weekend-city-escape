@@ -1,0 +1,18 @@
+{
+  "file": "place-211223.jpg",
+  "caption": "西丰县城子山风景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "whly.ln.gov.cn",
+  "source": "https://mapi.aabb.live/a/x472c5d1b3c37",
+  "source_image": "https://img0.baidu.com/it/u=1139150952,4045231413&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "dae6d9ea317e876410c1758c14afda160ed3a32c53c97b1e18b77a84983debae",
+  "width": 667,
+  "height": 500,
+  "title": "铁岭市·西丰县城子山风景区",
+  "gcj02": [
+    124.7096814,
+    42.5219553
+  ],
+  "precision": "geocoded"
+}

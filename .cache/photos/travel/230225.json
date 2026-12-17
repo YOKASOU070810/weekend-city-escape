@@ -1,0 +1,18 @@
+{
+  "file": "place-230225.jpg",
+  "caption": "甘南县文明公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.meipian.cn",
+  "source": "https://mapi.aabb.live/a/osmw1501402957",
+  "source_image": "https://img1.baidu.com/it/u=4293939017,555846159&fm=253&fmt=auto&app=138&f=JPEG?w=676&h=500",
+  "sha256": "035325239ff9615530c9ceb695ea93253a4540d76ef6f2e5eb74c46ae085fcec",
+  "width": 676,
+  "height": 500,
+  "title": "甘南县文明公园",
+  "gcj02": [
+    123.5017724,
+    47.9341549
+  ],
+  "precision": "exact"
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-650105.webp",
+    "image_caption": "红山公园",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Shan.jpg",
+    "evidence": "https://www.atlasofchina.com/places/urumqi-hongshan-park/",
+    "attraction": "红山公园"
+  },
+  "credit": {
+    "file": "county-650105.webp",
+    "original": "Hongshan Park (红山公园)",
+    "author": "Ccyber5 (talk)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Shan.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/urumqi-hongshan-park/",
+    "source_image": "https://www.atlasofchina.com/media/sites/urumqi-hongshan-park.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

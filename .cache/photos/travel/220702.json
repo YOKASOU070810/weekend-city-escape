@@ -1,0 +1,18 @@
+{
+  "file": "place-220702.jpg",
+  "caption": "镜湖公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "bbs.zol.com.cn",
+  "source": "https://mapi.aabb.live/a/osmw518698100",
+  "source_image": "https://img2.baidu.com/it/u=2617037804,1458144138&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "ec71e00db2770346a11a34d5198e8236a2eac21cdeadb50dde99baa7a0b43e59",
+  "width": 750,
+  "height": 500,
+  "title": "镜湖公园美色宜人",
+  "gcj02": [
+    124.8102203,
+    45.1292865
+  ],
+  "precision": "exact"
+}

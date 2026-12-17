@@ -1,0 +1,18 @@
+{
+  "file": "place-220721.jpg",
+  "caption": "塔虎城",
+  "attraction": "塔虎城",
+  "license": "网络来源（未核实授权）",
+  "publisher": "k.sina.com.cn",
+  "source": "https://mapi.aabb.live/a/osmw688573098",
+  "source_image": "https://img2.baidu.com/it/u=1348825247,395194190&fm=253&fmt=auto&app=138&f=JPEG?w=742&h=500",
+  "sha256": "bc3ae1e14703c60f859309fd5601083c5ba7ac6e37092a8b1823d41275406d20",
+  "width": 742,
+  "height": 500,
+  "title": "这可能是吉林省保存最好的长城,塔虎城遗址",
+  "gcj02": [
+    124.3570512,
+    45.4180434
+  ],
+  "precision": "exact"
+}

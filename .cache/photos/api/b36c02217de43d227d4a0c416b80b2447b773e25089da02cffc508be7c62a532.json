@@ -1,0 +1,549 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "龙山区",
+        "to": "龍山區"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 44820,
+        "ns": 0,
+        "title": "龍山區",
+        "pageprops": {
+          "disambiguation": "",
+          "expectshortpage": "",
+          "wikibase_item": "Q1208605"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 51603,
+        "ns": 0,
+        "title": "桦甸市",
+        "pageimage": "Huadian,_Jilin,_China_-_panoramio_(9).jpg",
+        "pageprops": {
+          "page_image_free": "Huadian,_Jilin,_China_-_panoramio_(9).jpg",
+          "wikibase_item": "Q1020350"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Jilin City.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaJilinHuadian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Expwy G1221 sign no name.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Huadian, Jilin, China - panoramio (9).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 222(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 334(China).svg"
+          }
+        ]
+      },
+      {
+        "pageid": 148822,
+        "ns": 0,
+        "title": "双辽市",
+        "pageimage": "ChinaSipingShuangliao.png",
+        "pageprops": {
+          "page_image_free": "ChinaSipingShuangliao.png",
+          "wikibase_item": "Q1361171"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Siping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaSipingShuangliao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 303(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Republic of China edcp location map (disputed territories) Liaopeh.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Township-level administrative divisions of Shuangliao.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikisource-logo.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 152377,
+        "ns": 0,
+        "title": "蛟河市",
+        "pageimage": "新站主要街道_main_street_-_panoramio_(1).jpg",
+        "coordinates": [
+          {
+            "lat": 43.71666667,
+            "lon": 127.33333333,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "pageprops": {
+          "page_image_free": "新站主要街道_main_street_-_panoramio_(1).jpg",
+          "wikibase_item": "Q1014635"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Jilin City.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ambox important.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaJilinJiaohe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Expwy G12 sign no name.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jiaohe Railway Station, Building and Front Square.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 222(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 302(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Question book-new.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Text document with red question mark.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:新站主要街道 main street - panoramio (1).jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 152378,
+        "ns": 0,
+        "title": "舒兰市",
+        "pageimage": "Shulan_buildings.jpg",
+        "pageprops": {
+          "page_image_free": "Shulan_buildings.jpg",
+          "wikibase_item": "Q1205127"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Jilin City.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaJilinShulan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Commons-logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shulan Railway Station.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shulan buildings.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Taolaizhao-Shulan Railway.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikisource-logo.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 203429,
+        "ns": 0,
+        "title": "伊通满族自治县",
+        "pageimage": "伊通县政府.jpg",
+        "coordinates": [
+          {
+            "lat": 43.34027778,
+            "lon": 125.31444444,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "pageprops": {
+          "page_image_free": "伊通县政府.jpg",
+          "wikibase_item": "Q1361279"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Siping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boxed East arrow.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chinese People's Political Consultative Conference logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Commons-logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Compass rose pale.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Danghui.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:East.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 229(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 504(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Location Of Yitong.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:North.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:South.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Symbol list class.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Township-level administrative divisions of Yitong.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:West.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xijian Hill and Yitong River in Yitong, Jilin, China.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yitong Bridge and Yitong River.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yitong Landform.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yitong Man Nationality Museum.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yitong train station, 2017.07.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:中華人民共和國國徽.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通一中.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通一毛街.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通人民大桥 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通县伊通大街.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通县政府.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通市场入口.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通河伊通县段.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:伊通革命烈士陵园.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 203441,
+        "ns": 0,
+        "title": "梨树县",
+        "pageimage": "ChinaSipingLishu.png",
+        "pageprops": {
+          "page_image_free": "ChinaSipingLishu.png",
+          "wikibase_item": "Q1361235"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Siping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaSipingLishu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Township-level administrative divisions of Lishu.png"
+          }
+        ]
+      },
+      {
+        "pageid": 203447,
+        "ns": 0,
+        "title": "铁西区 (四平市)",
+        "pageimage": "四平战役纪念馆.jpg",
+        "pageprops": {
+          "page_image_free": "四平战役纪念馆.jpg",
+          "wikibase_item": "Q674765"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Siping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaSipingTiexi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Township-level administrative divisions of Siping Tiexi.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:四平战役纪念馆.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 203458,
+        "ns": 0,
+        "title": "铁东区 (四平市)",
+        "pageimage": "Siping_East_Railway_Station_2017.jpg",
+        "pageprops": {
+          "page_image_free": "Siping_East_Railway_Station_2017.jpg",
+          "wikibase_item": "Q1332587"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Siping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaSipingTiedong.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Republic of China edcp location map (disputed territories) Liaopeh.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Siping East Railway Station 2017.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Township-level administrative divisions of Siping Tiedong.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 203601,
+        "ns": 0,
+        "title": "东丰县",
+        "pageimage": "ChinaLiaoyuanDongfeng.png",
+        "pageprops": {
+          "page_image_free": "ChinaLiaoyuanDongfeng.png",
+          "wikibase_item": "Q579692"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Liaoyuan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaLiaoyuanDongfeng.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 303(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 203604,
+        "ns": 0,
+        "title": "西安区 (辽源市)",
+        "pageimage": "East_Liao_River_1.jpg",
+        "pageprops": {
+          "page_image_free": "East_Liao_River_1.jpg",
+          "wikibase_item": "Q1197351"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Liaoyuan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaLiaoyuanXian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:East Liao River 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

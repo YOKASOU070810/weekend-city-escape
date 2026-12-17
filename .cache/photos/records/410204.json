@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-410204.webp",
+    "image_caption": "延庆观",
+    "source": "https://commons.wikimedia.org/wiki/File:20230306_Yanqing_Taoist_Temple_02.jpg",
+    "evidence": "https://www.atlasofchina.com/places/kaifeng-yanqing-temple/",
+    "attraction": "延庆观"
+  },
+  "credit": {
+    "file": "county-410204.webp",
+    "original": "Yanqing Temple (Jade Emperor Pavilion) (延庆观)",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20230306_Yanqing_Taoist_Temple_02.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/kaifeng-yanqing-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/kaifeng-yanqing-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "file": "place-231283.jpg",
+  "caption": "海伦市森林花海观光园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/xa097db760bd0",
+  "source_image": "https://img2.baidu.com/it/u=629335170,2145554697&fm=253&fmt=auto&app=138&f=JPEG?w=748&h=500",
+  "sha256": "9bb45e43abf4103706ceabf74069509b472356a9d533cf6e788a624c0da6c446",
+  "width": 748,
+  "height": 500,
+  "title": "海伦市森林花海观光园",
+  "gcj02": [
+    127.3152044,
+    47.6657008
+  ],
+  "precision": "geocoded"
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-512002.webp",
+    "image_caption": "半月山大佛",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%8A%E6%9C%88%E5%B1%B1%E6%91%A9%E5%B4%96%E9%80%A0%E5%83%8F%E7%85%A7%E7%89%87.JPG",
+    "evidence": "https://www.atlasofchina.com/places/banyueshan-giant-buddha/",
+    "attraction": "半月山大佛"
+  },
+  "credit": {
+    "file": "county-512002.webp",
+    "original": "Banyueshan Giant Buddha (半月山大佛)",
+    "author": "Nekitarc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%8A%E6%9C%88%E5%B1%B1%E6%91%A9%E5%B4%96%E9%80%A0%E5%83%8F%E7%85%A7%E7%89%87.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/banyueshan-giant-buddha/",
+    "source_image": "https://www.atlasofchina.com/media/sites/banyueshan-giant-buddha.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "file": "place-350405.png",
+  "caption": "沙县体育公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw1538435076",
+  "source_image": "https://img0.baidu.com/it/u=113291685,1500620328&fm=253&fmt=auto&app=138&f=PNG?w=468&h=312",
+  "sha256": "95a28c125a87b57170f39290befcefe5b55177ba20eef2093fc195ebd69956df",
+  "width": 468,
+  "height": 312,
+  "title": "沙县体育公园",
+  "gcj02": [
+    117.7902993,
+    26.4082037
+  ],
+  "precision": "exact"
+}

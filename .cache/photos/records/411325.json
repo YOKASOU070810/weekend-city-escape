@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-411325.webp",
+    "image_caption": "内乡县衙",
+    "source": "https://commons.wikimedia.org/wiki/File:Xianya_waimen.png",
+    "evidence": "https://www.atlasofchina.com/places/neixiang-county-yamen/",
+    "attraction": "内乡县衙"
+  },
+  "credit": {
+    "file": "county-411325.webp",
+    "original": "Neixiang County Yamen (内乡县衙)",
+    "author": "Mianqiani",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Xianya_waimen.png",
+    "photo_evidence": "https://www.atlasofchina.com/places/neixiang-county-yamen/",
+    "source_image": "https://www.atlasofchina.com/media/sites/neixiang-county-yamen.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

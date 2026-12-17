@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150423.jpg",
+    "image_caption": "巴林右旗实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Qingling_tombs_4.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%9E%97%E5%8F%B3%E6%97%97"
+  },
+  "credit": {
+    "original": "View of Qingling tombs 4.jpg",
+    "author": "BabelStone",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Qingling_tombs_4.jpg",
+    "file": "county-150423.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%9E%97%E5%8F%B3%E6%97%97",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

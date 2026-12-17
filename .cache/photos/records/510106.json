@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510106.webp",
+    "image_caption": "金沙遗址博物馆",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80_Jinsha_Site_2018.jpg",
+    "evidence": "https://www.atlasofchina.com/places/jinsha-site-museum/",
+    "attraction": "金沙遗址博物馆"
+  },
+  "credit": {
+    "file": "county-510106.webp",
+    "original": "Jinsha Site Museum (金沙遗址博物馆)",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80_Jinsha_Site_2018.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/jinsha-site-museum/",
+    "source_image": "https://www.atlasofchina.com/media/sites/jinsha-site-museum.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

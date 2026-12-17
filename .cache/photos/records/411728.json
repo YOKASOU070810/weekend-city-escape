@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-411728.webp",
+    "image_caption": "嵖岈山",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaya_Shan_01.jpg",
+    "evidence": "https://www.atlasofchina.com/places/suiping-mount-chaya/",
+    "attraction": "嵖岈山"
+  },
+  "credit": {
+    "file": "county-411728.webp",
+    "original": "Mount Chaya (嵖岈山)",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaya_Shan_01.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/suiping-mount-chaya/",
+    "source_image": "https://www.atlasofchina.com/media/sites/suiping-mount-chaya.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

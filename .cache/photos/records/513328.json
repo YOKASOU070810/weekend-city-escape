@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-513328.webp",
+    "image_caption": "白利寺",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E5%AD%9C%E7%99%BD%E5%88%A9%E5%AF%BA.jpg",
+    "evidence": "https://www.atlasofchina.com/places/ganzi-beri-monastery/",
+    "attraction": "白利寺"
+  },
+  "credit": {
+    "file": "county-513328.webp",
+    "original": "Beri Monastery (白利寺)",
+    "author": "Nekitarc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E5%AD%9C%E7%99%BD%E5%88%A9%E5%AF%BA.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/ganzi-beri-monastery/",
+    "source_image": "https://www.atlasofchina.com/media/sites/ganzi-beri-monastery.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

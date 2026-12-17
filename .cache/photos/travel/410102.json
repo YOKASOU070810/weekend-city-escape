@@ -1,0 +1,18 @@
+{
+  "file": "place-410102.jpg",
+  "caption": "郑州植物园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "travel.sohu.com",
+  "source": "https://mapi.aabb.live/a/osmw737494431",
+  "source_image": "https://img0.baidu.com/it/u=627546323,727350571&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "373ccafe05b2cc277a7cd1d8c828ae62d9e9936e321ec622dc64b37b6e02cea9",
+  "width": 667,
+  "height": 500,
+  "title": "郑州植物园700株美人梅开了",
+  "gcj02": [
+    113.5367875,
+    34.734615
+  ],
+  "precision": "exact"
+}

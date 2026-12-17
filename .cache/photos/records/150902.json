@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150902.jpg",
+    "image_caption": "集宁区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Jiningnan_Railway_Station_(20171007174552).jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E9%9B%86%E5%AE%81%E5%8C%BA"
+  },
+  "credit": {
+    "original": "Jiningnan Railway Station (20171007174552).jpg",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jiningnan_Railway_Station_(20171007174552).jpg",
+    "file": "county-150902.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E9%9B%86%E5%AE%81%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

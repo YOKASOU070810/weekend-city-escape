@@ -1,0 +1,15 @@
+cities 341
+[('ok', 1)]
+[('ok', 31)]
+[('ok', 60), ('no category', 1)]
+[('ok', 89), ('no category', 2)]
+[('ok', 113), ('no category', 8)]
+[('ok', 141), ('no category', 10)]
+[('ok', 170), ('no category', 11)]
+[('ok', 192), ('no category', 19)]
+[('ok', 216), ('no category', 25)]
+[('ok', 245), ('no category', 26)]
+[('ok', 268), ('no category', 33)]
+[('ok', 292), ('no category', 38), ('list index out of range', 1)]
+[('ok', 302), ('no category', 38), ('list index out of range', 1)]
+Counter({'ok': 302})

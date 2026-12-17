@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-511102.webp",
+    "image_caption": "麻浩崖墓",
+    "source": "https://commons.wikimedia.org/wiki/File:Leshan_Mahao_Yamu_2014.04.25_10-31-03.jpg",
+    "evidence": "https://www.atlasofchina.com/places/leshan-mahao-cliff-tombs/",
+    "attraction": "麻浩崖墓"
+  },
+  "credit": {
+    "file": "county-511102.webp",
+    "original": "Mahao Cliff Tombs (麻浩崖墓)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Leshan_Mahao_Yamu_2014.04.25_10-31-03.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/leshan-mahao-cliff-tombs/",
+    "source_image": "https://www.atlasofchina.com/media/sites/leshan-mahao-cliff-tombs.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

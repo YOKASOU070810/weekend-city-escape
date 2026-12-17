@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-211221.jpg",
+    "image_caption": "铁岭县实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:On_the_side_of_Tieling_County_01.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B2%AD%E5%8E%BF"
+  },
+  "credit": {
+    "original": "On the side of Tieling County 01.jpg",
+    "author": "Kychn",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:On_the_side_of_Tieling_County_01.jpg",
+    "file": "county-211221.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B2%AD%E5%8E%BF",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

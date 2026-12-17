@@ -1,0 +1,18 @@
+{
+  "file": "place-140303.jpg",
+  "caption": "桃河公园西区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.bilibili.com",
+  "source": "https://mapi.aabb.live/a/osmw154346065",
+  "source_image": "https://img0.baidu.com/it/u=1640089938,261076240&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+  "sha256": "e0b26c28fa45f095f78d0a0c3a5d31a0b325b8b3355880f40f7ae848df3b0d55",
+  "width": 889,
+  "height": 500,
+  "title": "山西阳泉桃河公园美丽景色",
+  "gcj02": [
+    113.55648,
+    37.8668233
+  ],
+  "precision": "exact"
+}

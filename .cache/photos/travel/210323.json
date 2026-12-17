@@ -1,0 +1,18 @@
+{
+  "file": "place-210323.jpg",
+  "caption": "清凉山风景区",
+  "attraction": "清凉山",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/xcaee33cc92d2",
+  "source_image": "https://img2.baidu.com/it/u=3054486137,3254132767&fm=253&fmt=auto&app=138&f=JPEG?w=765&h=500",
+  "sha256": "db00255d2ca9e34aa21a64efbc633d9a092b3547783120330181bb89696958d5",
+  "width": 765,
+  "height": 500,
+  "title": "岫岩清凉山风景区,坐落于岫岩满族自治县东北部的汤沟镇,因其幽深的",
+  "gcj02": [
+    123.6164207,
+    40.6019403
+  ],
+  "precision": "geocoded"
+}

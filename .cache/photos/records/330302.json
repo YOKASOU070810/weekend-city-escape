@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-330302.webp",
+    "image_caption": "江心屿",
+    "source": "https://commons.wikimedia.org/wiki/File:Jiangxin_Lighthouse_and_English_Empire_consulat.jpg",
+    "evidence": "https://www.atlasofchina.com/places/wenzhou-jiangxin-islet/",
+    "attraction": "江心屿"
+  },
+  "credit": {
+    "file": "county-330302.webp",
+    "original": "Jiangxin Islet (江心屿)",
+    "author": "Popolon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jiangxin_Lighthouse_and_English_Empire_consulat.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/wenzhou-jiangxin-islet/",
+    "source_image": "https://www.atlasofchina.com/media/sites/wenzhou-jiangxin-islet.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

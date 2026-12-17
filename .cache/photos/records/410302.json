@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-410302.webp",
+    "image_caption": "河南府文庙",
+    "source": "https://commons.wikimedia.org/wiki/File:20241215_Henan_Fu_Confucian_Temple_02.jpg",
+    "evidence": "https://www.atlasofchina.com/places/luoyang-henan-fu-confucian-temple/",
+    "attraction": "河南府文庙"
+  },
+  "credit": {
+    "file": "county-410302.webp",
+    "original": "Henan Prefecture Confucian Temple (河南府文庙)",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20241215_Henan_Fu_Confucian_Temple_02.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/luoyang-henan-fu-confucian-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/luoyang-henan-fu-confucian-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

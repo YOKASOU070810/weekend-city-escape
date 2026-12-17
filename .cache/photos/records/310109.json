@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-310109.webp",
+    "image_caption": "北外滩国客中心",
+    "source": "https://commons.wikimedia.org/wiki/File:The_North_Bund_7.jpg",
+    "evidence": "https://www.atlasofchina.com/places/north-bund-cruise-terminal/",
+    "attraction": "北外滩国客中心"
+  },
+  "credit": {
+    "file": "county-310109.webp",
+    "original": "North Bund International Cruise Terminal (北外滩国客中心)",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_North_Bund_7.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/north-bund-cruise-terminal/",
+    "source_image": "https://www.atlasofchina.com/media/sites/north-bund-cruise-terminal.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

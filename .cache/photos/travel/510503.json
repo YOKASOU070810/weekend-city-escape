@@ -1,0 +1,18 @@
+{
+  "file": "place-510503.jpg",
+  "caption": "泸州市凤凰湖旅游景区",
+  "attraction": "凤凰湖",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x94f712f34a07",
+  "source_image": "https://img0.baidu.com/it/u=4230511928,1205405510&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "e6bfa70b763990223be128e99bf017a1dd0c7bae45030ac2b77780c3a20c337f",
+  "width": 750,
+  "height": 500,
+  "title": "泸州市凤凰湖旅游景区(马庙水库,东风水库),又名纳溪凤凰湖国家湿地",
+  "gcj02": [
+    105.2883147,
+    28.706537
+  ],
+  "precision": "geocoded"
+}

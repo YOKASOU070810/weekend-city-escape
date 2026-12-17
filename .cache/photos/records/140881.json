@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140881.webp",
+    "image_caption": "普救寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Pujiu_Temple,_6_October_2017.jpg",
+    "evidence": "https://www.atlasofchina.com/places/yongji-pujiu-temple/",
+    "attraction": "普救寺"
+  },
+  "credit": {
+    "file": "county-140881.webp",
+    "original": "Pujiu Temple (普救寺)",
+    "author": "hwcmsb@126",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pujiu_Temple,_6_October_2017.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yongji-pujiu-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yongji-pujiu-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

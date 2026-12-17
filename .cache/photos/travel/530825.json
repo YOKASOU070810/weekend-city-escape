@@ -1,0 +1,18 @@
+{
+  "file": "place-530825.jpg",
+  "caption": "大雪锅山",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.isenlin.cn",
+  "source": "https://mapi.aabb.live/a/osmn9271481695",
+  "source_image": "https://img0.baidu.com/it/u=2541204704,2118210892&fm=253&fmt=auto&app=138&f=JPEG?w=751&h=500",
+  "sha256": "f9f1cfac6b92fe88a9df7fc508fd09eeedf0bb0e3c60de934cece458e6406d4e",
+  "width": 751,
+  "height": 500,
+  "title": "大雪锅山.王强摄",
+  "gcj02": [
+    101.3465764,
+    24.1689641
+  ],
+  "precision": "exact"
+}

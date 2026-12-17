@@ -1,0 +1,18 @@
+{
+  "file": "place-341124.jpg",
+  "caption": "吴敬梓纪念馆",
+  "attraction": "吴敬梓纪念馆",
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.bilibili.com",
+  "source": "https://mapi.aabb.live/a/osmn8500571683",
+  "source_image": "https://img1.baidu.com/it/u=3020491021,2406639376&fm=253&fmt=auto&app=120&f=JPEG?w=750&h=500",
+  "sha256": "b34999132e8af54e4ce77b849ed9a7986ccfb7207cdec2b70b79329547b42870",
+  "width": 750,
+  "height": 500,
+  "title": "全椒吴敬梓纪念馆",
+  "gcj02": [
+    118.2630711,
+    32.1022603
+  ],
+  "precision": "exact"
+}

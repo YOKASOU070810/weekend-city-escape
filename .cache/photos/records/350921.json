@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-350921.webp",
+    "image_caption": "观音亭寨",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%8A%E5%B2%AD%E7%95%B2%E6%97%8F%E8%A7%82%E9%9F%B3%E4%BA%AD%E5%AF%A8_01.jpg",
+    "evidence": "https://www.atlasofchina.com/places/xiapu-guanyinting-fort/",
+    "attraction": "观音亭寨"
+  },
+  "credit": {
+    "file": "county-350921.webp",
+    "original": "Guanyinting Fort (观音亭寨)",
+    "author": "FradonStar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%8A%E5%B2%AD%E7%95%B2%E6%97%8F%E8%A7%82%E9%9F%B3%E4%BA%AD%E5%AF%A8_01.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/xiapu-guanyinting-fort/",
+    "source_image": "https://www.atlasofchina.com/media/sites/xiapu-guanyinting-fort.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

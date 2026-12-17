@@ -1,0 +1,18 @@
+{
+  "file": "place-210911.jpg",
+  "caption": "小小动物园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "m.dianping.com",
+  "source": "https://mapi.aabb.live/a/osmn7213979598",
+  "source_image": "https://img2.baidu.com/it/u=418797783,1381653800&fm=253&fmt=auto&app=138&f=JPEG?w=1094&h=500",
+  "sha256": "85bf8e35c9a8c57fa62c38f5d05f8d0d921b3dc1fbfb9877bfff70b3a7b088b9",
+  "width": 1094,
+  "height": 500,
+  "title": "小小动物园喂喂小动物",
+  "gcj02": [
+    121.659508,
+    42.0239359
+  ],
+  "precision": "exact"
+}

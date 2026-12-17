@@ -1,0 +1,18 @@
+{
+  "file": "place-500119.jpg",
+  "caption": "神龙峡",
+  "attraction": "神龙峡",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn5016006924",
+  "source_image": "https://img2.baidu.com/it/u=3547989562,2890322476&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+  "sha256": "1a7d63a0a18f25c8e98fb971d46c8356f15d798899e1f2ef53b0d3e98ad85d72",
+  "width": 500,
+  "height": 667,
+  "title": "神龙峡位于重庆市南川区南平镇,距离南川约27公里,距离重庆主城窃约",
+  "gcj02": [
+    107.054795,
+    29.0026727
+  ],
+  "precision": "exact"
+}

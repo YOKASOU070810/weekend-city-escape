@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-513322.webp",
+    "image_caption": "泸定桥",
+    "source": "https://commons.wikimedia.org/wiki/File:Luding_Bridge_June_07_350D_127.jpg",
+    "evidence": "https://www.atlasofchina.com/places/luding-bridge/",
+    "attraction": "泸定桥"
+  },
+  "credit": {
+    "file": "county-513322.webp",
+    "original": "Luding Bridge (泸定桥)",
+    "author": "gill_penney",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Luding_Bridge_June_07_350D_127.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/luding-bridge/",
+    "source_image": "https://www.atlasofchina.com/media/sites/luding-bridge.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

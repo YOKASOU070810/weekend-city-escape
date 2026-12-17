@@ -1,0 +1,18 @@
+{
+  "file": "place-371728.jpg",
+  "caption": "石化公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.dongming.ccoo.cn",
+  "source": "https://mapi.aabb.live/a/osmw1037782488",
+  "source_image": "https://img1.baidu.com/it/u=2925353264,674465226&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "7f4bed92c7f4429b34a9efe25f22f237f7c85bf8788a973d569cdde7416268a7",
+  "width": 667,
+  "height": 500,
+  "title": "东明县石化公园",
+  "gcj02": [
+    115.127733,
+    35.2980835
+  ],
+  "precision": "exact"
+}

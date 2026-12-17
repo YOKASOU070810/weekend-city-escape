@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-533401.webp",
+    "image_caption": "普达措国家公园",
+    "source": "https://commons.wikimedia.org/wiki/File:Meadow_in_Pudacuo.JPG",
+    "evidence": "https://www.atlasofchina.com/places/shangri-la-potatso-national-park/",
+    "attraction": "普达措国家公园"
+  },
+  "credit": {
+    "file": "county-533401.webp",
+    "original": "Potatso National Park (普达措国家公园)",
+    "author": "Asaikana",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Meadow_in_Pudacuo.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/shangri-la-potatso-national-park/",
+    "source_image": "https://www.atlasofchina.com/media/sites/shangri-la-potatso-national-park.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

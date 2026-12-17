@@ -1,0 +1,18 @@
+{
+  "file": "place-653129.jpg",
+  "caption": "铜城公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "m.thepaper.cn",
+  "source": "https://mapi.aabb.live/a/osmw569543192",
+  "source_image": "https://img0.baidu.com/it/u=3353285165,1539417466&fm=253&fmt=auto&app=138&f=JPEG?w=749&h=500",
+  "sha256": "fcf1e538fd661eb7bf5e48256ce65326871d13dcf6f7d531ab983256f14325dc",
+  "width": 749,
+  "height": 500,
+  "title": "靓丽的铜城风景线金鱼公园",
+  "gcj02": [
+    76.7277368,
+    39.485017
+  ],
+  "precision": "exact"
+}

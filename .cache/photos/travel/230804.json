@@ -1,0 +1,18 @@
+{
+  "file": "place-230804.jpg",
+  "caption": "佳木斯市水源山公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x16f8481b218d",
+  "source_image": "https://img2.baidu.com/it/u=463043821,2886271269&fm=253&fmt=auto&app=138&f=JPEG?w=608&h=456",
+  "sha256": "b16df129f2375b4418dc99d0360ae2b8966cee22a9a6e4062c32fa7f235373ce",
+  "width": 608,
+  "height": 456,
+  "title": "佳木斯市水源山公园",
+  "gcj02": [
+    130.3900302,
+    46.7952437
+  ],
+  "precision": "geocoded"
+}

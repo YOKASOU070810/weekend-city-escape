@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-350181.webp",
+    "image_caption": "瑞岩山",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuqing_Ruiyan_Mile_Zaoxiang_20120303-01.jpg",
+    "evidence": "https://www.atlasofchina.com/places/fuqing-ruiyan-mountain/",
+    "attraction": "瑞岩山"
+  },
+  "credit": {
+    "file": "county-350181.webp",
+    "original": "Ruiyan Mountain and Maitreya Statue (瑞岩山)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuqing_Ruiyan_Mile_Zaoxiang_20120303-01.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/fuqing-ruiyan-mountain/",
+    "source_image": "https://www.atlasofchina.com/media/sites/fuqing-ruiyan-mountain.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

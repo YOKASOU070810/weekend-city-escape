@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-152502.png",
+    "image_caption": "锡林浩特市实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Xilin_Hot_winter.png",
+    "evidence": "https://zh.wikipedia.org/wiki/%E9%94%A1%E6%9E%97%E6%B5%A9%E7%89%B9%E5%B8%82"
+  },
+  "credit": {
+    "original": "Xilin Hot winter.png",
+    "author": "Crispx84",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Xilin_Hot_winter.png",
+    "file": "county-152502.png",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E9%94%A1%E6%9E%97%E6%B5%A9%E7%89%B9%E5%B8%82",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

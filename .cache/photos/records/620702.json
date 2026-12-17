@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-620702.webp",
+    "image_caption": "西来寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhangye_Xilai_Si_2014.01.02_10-37-38.jpg",
+    "evidence": "https://www.atlasofchina.com/places/zhangye-xilai-temple/",
+    "attraction": "西来寺"
+  },
+  "credit": {
+    "file": "county-620702.webp",
+    "original": "Xilai Temple (西来寺)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhangye_Xilai_Si_2014.01.02_10-37-38.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/zhangye-xilai-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/zhangye-xilai-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

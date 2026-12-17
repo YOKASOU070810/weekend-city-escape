@@ -1,0 +1,18 @@
+{
+  "file": "place-632622.jpg",
+  "caption": "江日堂寺",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn2356045257",
+  "source_image": "https://img1.baidu.com/it/u=1438119739,3137291767&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "7f9ada0a452bc5ded3b79de97343436d68e7890b19737da49790a39fac255d75",
+  "width": 750,
+  "height": 500,
+  "title": "亦称\"江日堂寺\"追公寺\"(\"追公\"为地名),位于班玛县城东南部的江日堂乡",
+  "gcj02": [
+    100.7748081,
+    32.916965
+  ],
+  "precision": "exact"
+}

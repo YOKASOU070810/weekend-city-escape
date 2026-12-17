@@ -1,0 +1,18 @@
+{
+  "file": "place-231005.jpg",
+  "caption": "南湖公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw576987772",
+  "source_image": "https://img1.baidu.com/it/u=657650606,649053936&fm=253&fmt=auto&app=138&f=JPEG?w=748&h=500",
+  "sha256": "057601a7406bec731e0832ea108617c613ef519765745a71905014043cfd93fe",
+  "width": 748,
+  "height": 500,
+  "title": "牡丹江南湖公园",
+  "gcj02": [
+    129.6114328,
+    44.5633399
+  ],
+  "precision": "exact"
+}

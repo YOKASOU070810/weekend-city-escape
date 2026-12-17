@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-653224.webp",
+    "image_caption": "热瓦克佛寺遗址",
+    "source": "https://commons.wikimedia.org/wiki/File:Rawak_BLP470_PHOTO1125_16_387.jpg",
+    "evidence": "https://www.atlasofchina.com/places/lop-rawak-stupa/",
+    "attraction": "热瓦克佛寺遗址"
+  },
+  "credit": {
+    "file": "county-653224.webp",
+    "original": "Rawak Stupa (热瓦克佛寺遗址)",
+    "author": "John Falconer",
+    "license": "CC BY-SA 1.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rawak_BLP470_PHOTO1125_16_387.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/lop-rawak-stupa/",
+    "source_image": "https://www.atlasofchina.com/media/sites/lop-rawak-stupa.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

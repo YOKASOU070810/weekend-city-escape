@@ -1,0 +1,18 @@
+{
+  "file": "place-140302.jpg",
+  "caption": "南山公园",
+  "attraction": "南山公园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn13716500456",
+  "source_image": "https://img1.baidu.com/it/u=1064232027,3529887365&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+  "sha256": "53d63772debc684b952e002d61fe63d88434d56b19b6ec2e041a7ae0ca87a163",
+  "width": 500,
+  "height": 667,
+  "title": "南山公园地址在阳泉市城区南大街58号,免费开放,全年能进,省钱又省",
+  "gcj02": [
+    113.582196,
+    37.8544205
+  ],
+  "precision": "exact"
+}

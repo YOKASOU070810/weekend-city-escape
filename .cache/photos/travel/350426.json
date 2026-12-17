@@ -1,0 +1,18 @@
+{
+  "file": "place-350426.jpg",
+  "caption": "公山公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "k.sina.com.cn",
+  "source": "https://mapi.aabb.live/a/osmw922135967",
+  "source_image": "https://img1.baidu.com/it/u=3884756806,2032000354&fm=253&fmt=auto&app=120&f=JPEG?w=664&h=500",
+  "sha256": "479c8f796ebc8ebc8a4a078a687e389c1d173f957dd54f86bd2a77c522b09dc2",
+  "width": 664,
+  "height": 500,
+  "title": "因前期设计调整及征地遗留问题,公山公园项目约150米路段长期处于未",
+  "gcj02": [
+    118.1837741,
+    26.1620413
+  ],
+  "precision": "exact"
+}

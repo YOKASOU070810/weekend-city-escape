@@ -1,0 +1,18 @@
+{
+  "file": "place-450923.jpg",
+  "caption": "宴石山风景名胜区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "ddy.gxdkj.org.cn",
+  "source": "https://mapi.aabb.live/a/osmw1469337259",
+  "source_image": "https://img0.baidu.com/it/u=1570369874,1697452950&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "bdcf915359a377da4aa0c31ea977abb2e42389ab27df2d7e1a3fb399c311242b",
+  "width": 667,
+  "height": 500,
+  "title": "玉林市博白县宴石山丹霞地貌",
+  "gcj02": [
+    109.8045139,
+    22.1085648
+  ],
+  "precision": "exact"
+}

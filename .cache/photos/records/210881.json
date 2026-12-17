@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-210881.jpg",
+    "image_caption": "盖州市实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaizhou,_Yingkou,_Liaoning,_China_-_panoramio_(9).jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E7%9B%96%E5%B7%9E%E5%B8%82"
+  },
+  "credit": {
+    "original": "Gaizhou, Yingkou, Liaoning, China - panoramio (9).jpg",
+    "author": "Matthew Summerton",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaizhou,_Yingkou,_Liaoning,_China_-_panoramio_(9).jpg",
+    "file": "county-210881.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E7%9B%96%E5%B7%9E%E5%B8%82",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

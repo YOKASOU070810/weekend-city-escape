@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-511181.webp",
+    "image_caption": "大庙飞来殿",
+    "source": "https://commons.wikimedia.org/wiki/File:Emei_Damiao_Feilaidian_2014.04.25_14-36-52.jpg",
+    "evidence": "https://www.atlasofchina.com/places/emeishan-feilai-hall/",
+    "attraction": "大庙飞来殿"
+  },
+  "credit": {
+    "file": "county-511181.webp",
+    "original": "Feilai Hall, Emeishan (大庙飞来殿)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Emei_Damiao_Feilaidian_2014.04.25_14-36-52.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/emeishan-feilai-hall/",
+    "source_image": "https://www.atlasofchina.com/media/sites/emeishan-feilai-hall.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

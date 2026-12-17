@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510302.webp",
+    "image_caption": "桓侯宫",
+    "source": "https://commons.wikimedia.org/wiki/File:Zigong_Huanhou_Gong_2014.04.24_10-49-24.jpg",
+    "evidence": "https://www.atlasofchina.com/places/zigong-huanhou-palace/",
+    "attraction": "桓侯宫"
+  },
+  "credit": {
+    "file": "county-510302.webp",
+    "original": "Huanhou Palace, Zigong (桓侯宫)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zigong_Huanhou_Gong_2014.04.24_10-49-24.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/zigong-huanhou-palace/",
+    "source_image": "https://www.atlasofchina.com/media/sites/zigong-huanhou-palace.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

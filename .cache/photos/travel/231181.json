@@ -1,0 +1,18 @@
+{
+  "file": "place-231181.jpg",
+  "caption": "建设农场休闲广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.douban.com",
+  "source": "https://mapi.aabb.live/a/osmw1513893548",
+  "source_image": "https://img1.baidu.com/it/u=211080307,3096868146&fm=253&fmt=auto&app=138&f=JPEG?w=753&h=500",
+  "sha256": "5c387217f704a6ef4dab0f8cb7969c05d5759bb0b4257e5b6a68151934267728",
+  "width": 753,
+  "height": 500,
+  "title": "黑龙江省黑河市北安市红星农场",
+  "gcj02": [
+    127.0995685,
+    47.820441
+  ],
+  "precision": "exact"
+}

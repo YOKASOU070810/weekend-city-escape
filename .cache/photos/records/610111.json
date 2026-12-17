@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-610111.webp",
+    "image_caption": "半坡博物馆",
+    "source": "https://commons.wikimedia.org/wiki/File:Yangshao_Village_Diorama.jpg",
+    "evidence": "https://www.atlasofchina.com/places/xian-banpo-museum/",
+    "attraction": "半坡博物馆"
+  },
+  "credit": {
+    "file": "county-610111.webp",
+    "original": "Banpo Museum (半坡博物馆)",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Yangshao_Village_Diorama.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/xian-banpo-museum/",
+    "source_image": "https://www.atlasofchina.com/media/sites/xian-banpo-museum.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

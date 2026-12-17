@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150105.webp",
+    "image_caption": "万部华严经塔",
+    "source": "https://commons.wikimedia.org/wiki/File:Hohhot_White_Pagoda_4.jpg",
+    "evidence": "https://www.atlasofchina.com/places/hohhot-wanbu-huayanjing-pagoda/",
+    "attraction": "万部华严经塔"
+  },
+  "credit": {
+    "file": "county-150105.webp",
+    "original": "Wanbu Huayanjing Pagoda (White Pagoda) (万部华严经塔)",
+    "author": "BabelStone",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hohhot_White_Pagoda_4.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/hohhot-wanbu-huayanjing-pagoda/",
+    "source_image": "https://www.atlasofchina.com/media/sites/hohhot-wanbu-huayanjing-pagoda.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

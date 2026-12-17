@@ -1,0 +1,18 @@
+{
+  "file": "place-141129.jpg",
+  "caption": "中阳县闹泥山庄景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.jianshu.com",
+  "source": "https://mapi.aabb.live/a/x4d4a753e5e94",
+  "source_image": "https://img0.baidu.com/it/u=3367967914,849015625&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=353",
+  "sha256": "3a77e4d6e21c545910c24a8e556f06ccdc6cd2a0092f0263473ee5dba2d1fc09",
+  "width": 500,
+  "height": 353,
+  "title": "闹泥山庄一日游",
+  "gcj02": [
+    111.3007345,
+    37.1937622
+  ],
+  "precision": "geocoded"
+}

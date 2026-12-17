@@ -1,0 +1,18 @@
+{
+  "file": "place-450702.jpg",
+  "caption": "钦州园博园景区",
+  "attraction": "钦州园博园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw807662994",
+  "source_image": "https://img2.baidu.com/it/u=1431838692,1267017214&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "d5421ee37ed1ab469d84f979b75838858848f1d8fe25ad5fea31576c8ab41056",
+  "width": 750,
+  "height": 500,
+  "title": "钦州园博园",
+  "gcj02": [
+    108.6835928,
+    21.9324728
+  ],
+  "precision": "exact"
+}

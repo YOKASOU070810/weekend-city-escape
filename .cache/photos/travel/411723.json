@@ -1,0 +1,18 @@
+{
+  "file": "place-411723.jpg",
+  "caption": "奚仲公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.pingyu.gov.cn",
+  "source": "https://mapi.aabb.live/a/osmw322248048",
+  "source_image": "https://img1.baidu.com/it/u=3822560435,2288080650&fm=253&fmt=auto&app=138&f=JPEG?w=883&h=500",
+  "sha256": "ecb9e6fcd7175a2eb372181b6facc773f286dfc34fa25b2b57b925bc052a710b",
+  "width": 883,
+  "height": 500,
+  "title": "奚仲公园_平舆县人民政府",
+  "gcj02": [
+    114.6057764,
+    32.9743276
+  ],
+  "precision": "exact"
+}

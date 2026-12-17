@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-620102.webp",
+    "image_caption": "五泉山",
+    "source": "https://commons.wikimedia.org/wiki/File:Lanzhou_Wuquan_Shan_2013.12.29_17-05-38.jpg",
+    "evidence": "https://www.atlasofchina.com/places/lanzhou-wuquan-mountain/",
+    "attraction": "五泉山"
+  },
+  "credit": {
+    "file": "county-620102.webp",
+    "original": "Five Springs Park (Wuquan Mountain) (五泉山)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lanzhou_Wuquan_Shan_2013.12.29_17-05-38.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/lanzhou-wuquan-mountain/",
+    "source_image": "https://www.atlasofchina.com/media/sites/lanzhou-wuquan-mountain.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "file": "place-340210.png",
+  "caption": "安徽芜湖青弋江省级自然保护区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw570402005",
+  "source_image": "https://img1.baidu.com/it/u=3741546706,3719549568&fm=253&fmt=auto&app=138&f=PNG?w=750&h=500",
+  "sha256": "f2786cc5ad44660bb4b64a9ffb412402a8ec86f41c56721ca8562015b649a907",
+  "width": 750,
+  "height": 500,
+  "title": "安徽芜湖青弋江省级自然保护区",
+  "gcj02": [
+    118.5283841,
+    31.1759683
+  ],
+  "precision": "exact"
+}

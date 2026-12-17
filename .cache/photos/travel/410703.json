@@ -1,0 +1,18 @@
+{
+  "file": "place-410703.jpg",
+  "caption": "平原公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw706069301",
+  "source_image": "https://img2.baidu.com/it/u=3901025557,139777094&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "5727d395d061850037d085ea3daa2be14de2067d7fc2813b8ecce7d7ceb3eaa0",
+  "width": 667,
+  "height": 500,
+  "title": "data-id=\"gnvg0iujbr\">新乡平原公园始建于1981年,地处新乡繁华闹市",
+  "gcj02": [
+    113.8635384,
+    35.304279
+  ],
+  "precision": "exact"
+}

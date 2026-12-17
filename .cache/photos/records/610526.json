@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-610526.webp",
+    "image_caption": "桥陵",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E7%9D%BF%E5%AE%97%E6%9D%8E%E6%97%A6%E6%A1%A5%E9%99%B5.JPG",
+    "evidence": "https://www.atlasofchina.com/places/pucheng-qiaoling-mausoleum/",
+    "attraction": "桥陵"
+  },
+  "credit": {
+    "file": "county-610526.webp",
+    "original": "Qiaoling Mausoleum (桥陵)",
+    "author": "申威隆",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E7%9D%BF%E5%AE%97%E6%9D%8E%E6%97%A6%E6%A1%A5%E9%99%B5.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/pucheng-qiaoling-mausoleum/",
+    "source_image": "https://www.atlasofchina.com/media/sites/pucheng-qiaoling-mausoleum.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

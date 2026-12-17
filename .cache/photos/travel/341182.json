@@ -1,0 +1,18 @@
+{
+  "file": "place-341182.jpg",
+  "caption": "嘉山公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "ah.people.com.cn",
+  "source": "https://mapi.aabb.live/a/osmw536468380",
+  "source_image": "https://img1.baidu.com/it/u=1201138250,254469725&fm=253&fmt=auto&app=138&f=JPEG?w=796&h=500",
+  "sha256": "02c8675bff0ccf1cb25dc66a7a95c1e1befb51a86efc65513893af66f7dbb6f4",
+  "width": 796,
+  "height": 500,
+  "title": "滁州嘉山公园.滁州市林业局供图",
+  "gcj02": [
+    118.0181228,
+    32.77813
+  ],
+  "precision": "exact"
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150104.webp",
+    "image_caption": "五塔寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_Pagoda_Temple,_Huhhot,_Inner_Mongolia.JPG",
+    "evidence": "https://www.atlasofchina.com/places/hohhot-five-pagoda-temple/",
+    "attraction": "五塔寺"
+  },
+  "credit": {
+    "file": "county-150104.webp",
+    "original": "Five Pagoda Temple, Hohhot (五塔寺)",
+    "author": "me (w:User:pfctdayelise)",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_Pagoda_Temple,_Huhhot,_Inner_Mongolia.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/hohhot-five-pagoda-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/hohhot-five-pagoda-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

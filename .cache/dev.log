@@ -1,0 +1,23 @@
+
+  VITE v7.3.8  ready in 517 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+20:02:26 [vite] (client) hmr update /src/AtlasMap.vue
+20:02:26 [vite] (client) hmr update /src/style.css
+20:02:26 [vite] (client) hmr update /src/AtlasMap.vue
+20:03:16 [vite] (client) hmr update /src/style.css
+20:04:03 [vite] (client) hmr update /src/responsive.css
+20:05:44 [vite] (client) page reload .cache/food_list.html
+20:08:48 [vite] (client) hmr update /src/App.vue, /src/CityPicker.vue, /src/Weather.vue, /src/Guide.vue, /src/AtlasMap.vue
+20:09:05 [vite] (client) hmr update /src/App.vue, /src/CityPicker.vue, /src/Weather.vue, /src/Guide.vue, /src/AtlasMap.vue
+20:09:05 [vite] (client) hmr update /src/App.vue
+20:09:05 [vite] (client) hmr update /src/Guide.vue
+20:09:06 [vite] (client) hmr update /src/style.css
+20:10:25 [vite] (client) hmr update /src/App.vue, /src/CityPicker.vue, /src/Guide.vue, /src/AtlasMap.vue, /src/Weather.vue
+20:10:25 [vite] (client) hmr update /src/style.css
+20:10:25 [vite] (client) hmr update /src/responsive.css
+20:10:26 [vite] (client) hmr update /src/AtlasMap.vue
+20:10:26 [vite] (client) hmr update /src/Guide.vue
+20:10:26 [vite] (client) hmr update /src/style.css
+20:13:09 [vite] (client) hmr update /src/App.vue, /src/CityPicker.vue, /src/Weather.vue, /src/Guide.vue, /src/AtlasMap.vue

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-511822.webp",
+    "image_caption": "开善寺",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%96%84%E5%AF%BA%E6%AD%A3%E6%AE%BF%E7%85%A7%E7%89%87.jpg",
+    "evidence": "https://www.atlasofchina.com/places/yingjing-kaishan-temple/",
+    "attraction": "开善寺"
+  },
+  "credit": {
+    "file": "county-511822.webp",
+    "original": "Kaishan Temple, Yingjing (开善寺)",
+    "author": "Nekitarc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%96%84%E5%AF%BA%E6%AD%A3%E6%AE%BF%E7%85%A7%E7%89%87.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yingjing-kaishan-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yingjing-kaishan-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

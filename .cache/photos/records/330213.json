@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-330213.webp",
+    "image_caption": "南渡广济桥",
+    "source": "https://commons.wikimedia.org/wiki/File:Nandu_Guangji_Bridge,_2021-05-15_09.jpg",
+    "evidence": "https://www.atlasofchina.com/places/fenghua-nandu-guangji-bridge/",
+    "attraction": "南渡广济桥"
+  },
+  "credit": {
+    "file": "county-330213.webp",
+    "original": "Guangji Bridge, Nandu (南渡广济桥)",
+    "author": "Siyuwj",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nandu_Guangji_Bridge,_2021-05-15_09.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/fenghua-nandu-guangji-bridge/",
+    "source_image": "https://www.atlasofchina.com/media/sites/fenghua-nandu-guangji-bridge.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

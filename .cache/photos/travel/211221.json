@@ -1,0 +1,18 @@
+{
+  "file": "place-211221.jpg",
+  "caption": "铁岭市铁岭莲花湿地景区",
+  "attraction": "铁岭莲花湿地",
+  "license": "网络来源（未核实授权）",
+  "publisher": "whly.ln.gov.cn",
+  "source": "https://mapi.aabb.live/a/xd357046f5756",
+  "source_image": "https://img0.baidu.com/it/u=340862686,4006365770&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "87cb53ac2575437e9a43c7d205f59e08d9ef279aad804120a70a402216d62984",
+  "width": 750,
+  "height": 500,
+  "title": "铁岭市·铁岭莲花湿地景区",
+  "gcj02": [
+    123.7272201,
+    42.2551451
+  ],
+  "precision": "geocoded"
+}

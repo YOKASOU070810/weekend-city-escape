@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-321111.webp",
+    "image_caption": "镇江博物馆",
+    "source": "https://commons.wikimedia.org/wiki/File:Former_Consulate_of_UK_in_Zhenjiang_2011-10.JPG",
+    "evidence": "https://www.atlasofchina.com/places/zhenjiang-museum/",
+    "attraction": "镇江博物馆"
+  },
+  "credit": {
+    "file": "county-321111.webp",
+    "original": "Zhenjiang Museum (Former British Consulate) (镇江博物馆)",
+    "author": "猫猫的日记本",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Former_Consulate_of_UK_in_Zhenjiang_2011-10.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/zhenjiang-museum/",
+    "source_image": "https://www.atlasofchina.com/media/sites/zhenjiang-museum.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

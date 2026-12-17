@@ -1,0 +1,18 @@
+{
+  "file": "place-220723.png",
+  "caption": "乾安县博物馆",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x6c95a4710534",
+  "source_image": "https://img2.baidu.com/it/u=136262601,2254722847&fm=253&fmt=auto&app=138&f=PNG?w=537&h=402",
+  "sha256": "8ffac3863f28a5013d692e075f6646d33cc63ea6dd26adaa94d7c01161835973",
+  "width": 537,
+  "height": 402,
+  "title": "乾安县博物馆",
+  "gcj02": [
+    124.0255263,
+    45.0037221
+  ],
+  "precision": "geocoded"
+}

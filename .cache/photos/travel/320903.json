@@ -1,0 +1,18 @@
+{
+  "file": "place-320903.jpg",
+  "caption": "盐城市大纵湖旅游景区",
+  "attraction": "大纵湖",
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.yandu.gov.cn",
+  "source": "https://mapi.aabb.live/a/osmw757401068",
+  "source_image": "https://img1.baidu.com/it/u=1118259948,3131642466&fm=253&fmt=auto&app=120&f=JPEG?w=750&h=500",
+  "sha256": "9816ac9b87a46a532fbe1c66f59ee67350894cb1c2e63812d467a67348383a82",
+  "width": 750,
+  "height": 500,
+  "title": "盐城市盐都区人民政府 旅游景点 大纵湖旅游景区",
+  "gcj02": [
+    119.8240507,
+    33.1743965
+  ],
+  "precision": "exact"
+}

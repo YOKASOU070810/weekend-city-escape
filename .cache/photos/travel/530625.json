@@ -1,0 +1,18 @@
+{
+  "file": "place-530625.jpg",
+  "caption": "工农广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw515736416",
+  "source_image": "https://img2.baidu.com/it/u=592874484,2381815640&fm=253&fmt=auto?w=1000&h=750",
+  "sha256": "625bf2b7ff59ac534abf278f3bf6bf535d81ddd4c6042d7772fdf6bd349cac51",
+  "width": 1000,
+  "height": 750,
+  "title": "biu~永善县城工农广场路段,换装完成",
+  "gcj02": [
+    103.636546,
+    28.2306755
+  ],
+  "precision": "exact"
+}

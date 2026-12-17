@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-350823.webp",
+    "image_caption": "古田会议会址",
+    "source": "https://commons.wikimedia.org/wiki/File:Gutian_classroom.jpg",
+    "evidence": "https://www.atlasofchina.com/places/shanghang-gutian-congress-site/",
+    "attraction": "古田会议会址"
+  },
+  "credit": {
+    "file": "county-350823.webp",
+    "original": "Gutian Congress Site (古田会议会址)",
+    "author": "Rolfmueller",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gutian_classroom.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/shanghang-gutian-congress-site/",
+    "source_image": "https://www.atlasofchina.com/media/sites/shanghang-gutian-congress-site.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

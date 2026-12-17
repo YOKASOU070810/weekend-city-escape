@@ -1,0 +1,18 @@
+{
+  "file": "place-210505.jpg",
+  "caption": "本溪大峡谷景区",
+  "attraction": "本溪大峡谷",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/x9fb96f564f41",
+  "source_image": "https://img0.baidu.com/it/u=3980142259,2926354323&fm=253&fmt=auto&app=138&f=JPEG?w=688&h=500",
+  "sha256": "1a9c8ff252b55d7a1ff6d9abc84af9d45e28323c9fa255bf8cc6859184c9ea3b",
+  "width": 688,
+  "height": 500,
+  "title": "辽宁本溪南芬大峡谷一日游全攻略",
+  "gcj02": [
+    123.7079204,
+    41.1395848
+  ],
+  "precision": "geocoded"
+}

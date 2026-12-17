@@ -1,0 +1,18 @@
+{
+  "file": "place-430223.jpg",
+  "caption": "株洲市酒仙湖景区",
+  "attraction": "酒仙湖",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x4358319d8ccb",
+  "source_image": "https://img1.baidu.com/it/u=3107678443,364105542&fm=253&fmt=auto&app=138&f=JPEG?w=751&h=500",
+  "sha256": "262a2833bec1afdd75855bbce94807a106bdf98f4d4f756fe085a041b43becd5",
+  "width": 751,
+  "height": 500,
+  "title": "株洲市酒仙湖景区",
+  "gcj02": [
+    113.5859297,
+    27.2086213
+  ],
+  "precision": "geocoded"
+}

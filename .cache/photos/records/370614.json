@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-370614.webp",
+    "image_caption": "大黑山岛",
+    "source": "https://commons.wikimedia.org/wiki/File:Fishingboat_6955_in_Daheishan_harbor,_2005.jpg",
+    "evidence": "https://www.atlasofchina.com/places/changdao-daheishan-island/",
+    "attraction": "大黑山岛"
+  },
+  "credit": {
+    "file": "county-370614.webp",
+    "original": "Daheishan Island (大黑山岛)",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fishingboat_6955_in_Daheishan_harbor,_2005.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/changdao-daheishan-island/",
+    "source_image": "https://www.atlasofchina.com/media/sites/changdao-daheishan-island.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

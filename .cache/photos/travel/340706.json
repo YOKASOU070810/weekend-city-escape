@@ -1,0 +1,18 @@
+{
+  "file": "place-340706.jpg",
+  "caption": "义安广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "m.moji.com",
+  "source": "https://mapi.aabb.live/a/osmw902981802",
+  "source_image": "https://img2.baidu.com/it/u=172666703,195704988&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=375",
+  "sha256": "a94a737f49b9411d1f19d034e4998f33f8d4d70bdfdb1e2d8636ebba0e235e24",
+  "width": 500,
+  "height": 375,
+  "title": "安徽省铜陵市义安区义安广场",
+  "gcj02": [
+    117.939506,
+    30.9502267
+  ],
+  "precision": "exact"
+}

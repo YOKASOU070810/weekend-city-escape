@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510822.webp",
+    "image_caption": "唐家河",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_Tibetan_Macaque.jpg",
+    "evidence": "https://www.atlasofchina.com/places/qingchuan-tangjiahe/",
+    "attraction": "唐家河"
+  },
+  "credit": {
+    "file": "county-510822.webp",
+    "original": "Tangjiahe National Nature Reserve (唐家河)",
+    "author": "Jmhullot",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_Tibetan_Macaque.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/qingchuan-tangjiahe/",
+    "source_image": "https://www.atlasofchina.com/media/sites/qingchuan-tangjiahe.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

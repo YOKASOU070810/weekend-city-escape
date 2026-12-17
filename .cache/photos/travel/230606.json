@@ -1,0 +1,18 @@
+{
+  "file": "place-230606.jpg",
+  "caption": "南湖公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw1296990453",
+  "source_image": "https://img2.baidu.com/it/u=1841989133,1389590891&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "f0a240886d4e11403f2d6685fdaf91415d4d7f38f34e05cd3208e33889f2a606",
+  "width": 750,
+  "height": 500,
+  "title": "今日头条能发实况照片了落寞——大庆大同林源镇南湖公园.",
+  "gcj02": [
+    124.719649,
+    46.2999007
+  ],
+  "precision": "exact"
+}

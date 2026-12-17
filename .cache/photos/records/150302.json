@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150302.jpg",
+    "image_caption": "海勃湾区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Haibowan,_Wuhai,_Inner_Mongolia,_China_-_panoramio_(3).jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8B%83%E6%B9%BE%E5%8C%BA"
+  },
+  "credit": {
+    "original": "Haibowan, Wuhai, Inner Mongolia, China - panoramio (3).jpg",
+    "author": "摩游乐",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haibowan,_Wuhai,_Inner_Mongolia,_China_-_panoramio_(3).jpg",
+    "file": "county-150302.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8B%83%E6%B9%BE%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

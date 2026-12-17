@@ -1,0 +1,18 @@
+{
+  "file": "place-350725.png",
+  "caption": "云根书院",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "np.fjdsfzw.org.cn",
+  "source": "https://mapi.aabb.live/a/osmw383252874",
+  "source_image": "https://img2.baidu.com/it/u=4232663152,3335434781&fm=253&fmt=auto&app=138&f=PNG?w=693&h=443",
+  "sha256": "01674e91780005d73690ffd8757347e2d79b8c2bde351221b7ab56dcce47072a",
+  "width": 693,
+  "height": 443,
+  "title": "图云根书院是一代大儒朱熹的父亲朱松在政和任县尉时创办的第一所书院",
+  "gcj02": [
+    118.8662805,
+    27.3549886
+  ],
+  "precision": "exact"
+}

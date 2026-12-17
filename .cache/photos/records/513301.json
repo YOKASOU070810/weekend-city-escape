@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-513301.webp",
+    "image_caption": "木格措",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D_%E5%BA%B7%E5%AE%9A%E5%8E%BF_%E6%9C%A8%E6%A0%BC%E6%8E%AA_-_panoramio.jpg",
+    "evidence": "https://www.atlasofchina.com/places/kangding-mugecuo/",
+    "attraction": "木格措"
+  },
+  "credit": {
+    "file": "county-513301.webp",
+    "original": "Mugecuo Lake (木格措)",
+    "author": "Nyx Ning",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D_%E5%BA%B7%E5%AE%9A%E5%8E%BF_%E6%9C%A8%E6%A0%BC%E6%8E%AA_-_panoramio.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/kangding-mugecuo/",
+    "source_image": "https://www.atlasofchina.com/media/sites/kangding-mugecuo.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

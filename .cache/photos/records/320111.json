@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320111.webp",
+    "image_caption": "浦口火车站",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanjing_North_Railway_Station.jpg",
+    "evidence": "https://www.atlasofchina.com/places/nanjing-pukou-railway-station/",
+    "attraction": "浦口火车站"
+  },
+  "credit": {
+    "file": "county-320111.webp",
+    "original": "Pukou Railway Station (浦口火车站)",
+    "author": "zh:user:sinopitt",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanjing_North_Railway_Station.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/nanjing-pukou-railway-station/",
+    "source_image": "https://www.atlasofchina.com/media/sites/nanjing-pukou-railway-station.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

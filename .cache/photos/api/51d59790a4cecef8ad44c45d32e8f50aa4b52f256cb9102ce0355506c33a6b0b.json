@@ -1,0 +1,165 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5407836,
+        "ns": 6,
+        "title": "File:方正地区日本人公墓A096233.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 543516,
+            "width": 1280,
+            "height": 960,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg/500px-%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/03/%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg/500px-%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/03/%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E6%AD%A3%E5%9C%B0%E5%8C%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%AC%E5%A2%93A096233.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/5407836",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Японское кладбище района Фанчжэн",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://ja.wikipedia.org/wiki/user:%E9%96%A2%E5%8F%A3%E6%99%BA%E5%AE%8F\" class=\"extiw\" title=\"ja:user:関口智宏\">関口智宏</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 20166130,
+        "ns": 6,
+        "title": "File:ChinaHarbinBinxian.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 61211,
+            "width": 1024,
+            "height": 840,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/ChinaHarbinBinxian.png/500px-ChinaHarbinBinxian.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 410,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/b3/ChinaHarbinBinxian.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/ChinaHarbinBinxian.png/500px-ChinaHarbinBinxian.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 410,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/b3/ChinaHarbinBinxian.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/ChinaHarbinBinxian.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaHarbinBinxian.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/20166130",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Binxian county in Harbin City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 142707900,
+        "ns": 6,
+        "title": "File:巴彦县 (29523552006).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7059517,
+            "width": 6000,
+            "height": 4000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg/500px-%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 333,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg/1280px-%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg/500px-%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 333,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg/1280px-%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%E5%B7%B4%E5%BD%A6%E5%8E%BF_%2829523552006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E5%B7%B4%E5%BD%A6%E5%8E%BF_(29523552006).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/142707900",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "46.009124",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "127.409133",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Bayan County, Harbin, Heilongjiang",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Ting Chen",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    ]
+  }
+}

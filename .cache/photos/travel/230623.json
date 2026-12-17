@@ -1,0 +1,18 @@
+{
+  "file": "place-230623.jpg",
+  "caption": "大庆市林甸飞泷四季温泉景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "m.dianping.com",
+  "source": "https://mapi.aabb.live/a/x2bdf7ffc6814",
+  "source_image": "https://img0.baidu.com/it/u=2975446701,1548234880&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "e6584b0c02118581b1e99b9ce7d507c7ee951bcd66dc374720fb023f0bba2660",
+  "width": 667,
+  "height": 500,
+  "title": "林甸飞泷四季温泉",
+  "gcj02": [
+    124.8782584,
+    47.1501031
+  ],
+  "precision": "geocoded"
+}

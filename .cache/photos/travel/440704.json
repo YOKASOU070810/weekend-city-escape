@@ -1,0 +1,18 @@
+{
+  "file": "place-440704.jpg",
+  "caption": "江门市儿童公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "anli.justeasy.cn",
+  "source": "https://mapi.aabb.live/a/osmn9269888292",
+  "source_image": "https://img1.baidu.com/it/u=695826827,2383674640&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "f3c23264de9b0a0eeda4de23c0c8907f8e2dc9044006c3ffba9bcfc95570932b",
+  "width": 750,
+  "height": 500,
+  "title": "广东江门市儿童公园",
+  "gcj02": [
+    113.1062471,
+    22.5860241
+  ],
+  "precision": "exact"
+}

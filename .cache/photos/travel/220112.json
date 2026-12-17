@@ -1,0 +1,18 @@
+{
+  "file": "place-220112.jpg",
+  "caption": "神鹿峰旅游度假区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "travel.sohu.com",
+  "source": "https://mapi.aabb.live/a/x169d0d6eb493",
+  "source_image": "https://img1.baidu.com/it/u=3324896691,1532846558&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "9ad7431c8c4c8051c4360ad1c90f14a78037acb5ca4817cc3242633b8b3417af",
+  "width": 750,
+  "height": 500,
+  "title": "神鹿峰旅游度假区坐落在\"中国梅花鹿之乡\"——双阳区,距离长春市区",
+  "gcj02": [
+    125.8871287,
+    43.3912663
+  ],
+  "precision": "geocoded"
+}

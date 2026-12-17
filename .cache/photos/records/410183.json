@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-410183.webp",
+    "image_caption": "古城寨城址",
+    "source": "https://commons.wikimedia.org/wiki/File:20241011_Guchengzhai_City_Site_06.jpg",
+    "evidence": "https://www.atlasofchina.com/places/xinmi-guchengzhai-walled-site/",
+    "attraction": "古城寨城址"
+  },
+  "credit": {
+    "file": "county-410183.webp",
+    "original": "Guchengzhai Walled Site (古城寨城址)",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20241011_Guchengzhai_City_Site_06.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/xinmi-guchengzhai-walled-site/",
+    "source_image": "https://www.atlasofchina.com/media/sites/xinmi-guchengzhai-walled-site.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-420529.webp",
+    "image_caption": "柴埠溪大峡谷",
+    "source": "https://commons.wikimedia.org/wiki/File:Chai_Buxi_Grand_Canyon_Scenic_Spot_15.jpg",
+    "evidence": "https://www.atlasofchina.com/places/wufeng-chaibuxi-grand-canyon/",
+    "attraction": "柴埠溪大峡谷"
+  },
+  "credit": {
+    "file": "county-420529.webp",
+    "original": "Chaibuxi Grand Canyon (柴埠溪大峡谷)",
+    "author": "Fxqf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chai_Buxi_Grand_Canyon_Scenic_Spot_15.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/wufeng-chaibuxi-grand-canyon/",
+    "source_image": "https://www.atlasofchina.com/media/sites/wufeng-chaibuxi-grand-canyon.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

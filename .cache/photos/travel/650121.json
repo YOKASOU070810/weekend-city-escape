@@ -1,0 +1,18 @@
+{
+  "file": "place-650121.jpg",
+  "caption": "乌鲁木齐市天山大峡谷",
+  "attraction": "天山大峡谷",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/xb5b490b6062c",
+  "source_image": "https://img1.baidu.com/it/u=2205203724,550356854&fm=253&fmt=auto&app=138&f=JPEG?w=753&h=500",
+  "sha256": "b779bd69cae3661fb32a15d916c21a960c977d69675f7393ae750ae1f9a187e4",
+  "width": 753,
+  "height": 500,
+  "title": "乌鲁木齐市天山大峡谷景区",
+  "gcj02": [
+    87.4419585,
+    43.493547
+  ],
+  "precision": "geocoded"
+}

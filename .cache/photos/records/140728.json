@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140728.webp",
+    "image_caption": "梁家滩白云寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Pingyao_Liangjiatan_Baiyun_Si_2013.08.25_15-00-19.jpg",
+    "evidence": "https://www.atlasofchina.com/places/pingyao-liangjiatan-baiyun-temple/",
+    "attraction": "梁家滩白云寺"
+  },
+  "credit": {
+    "file": "county-140728.webp",
+    "original": "Baiyun Temple, Liangjiatan (梁家滩白云寺)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pingyao_Liangjiatan_Baiyun_Si_2013.08.25_15-00-19.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/pingyao-liangjiatan-baiyun-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/pingyao-liangjiatan-baiyun-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

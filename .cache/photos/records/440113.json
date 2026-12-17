@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-440113.webp",
+    "image_caption": "宝墨园",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Bridge_in_BouMakJyun_2.jpg",
+    "evidence": "https://www.atlasofchina.com/places/panyu-baomo-garden/",
+    "attraction": "宝墨园"
+  },
+  "credit": {
+    "file": "county-440113.webp",
+    "original": "Baomo Garden (宝墨园)",
+    "author": "WKDx417",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Bridge_in_BouMakJyun_2.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/panyu-baomo-garden/",
+    "source_image": "https://www.atlasofchina.com/media/sites/panyu-baomo-garden.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

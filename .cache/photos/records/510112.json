@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510112.webp",
+    "image_caption": "明蜀王陵",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E8%9C%80%E7%8E%8B%E9%99%B5%E5%8D%9A%E7%89%A9%E9%A6%86.JPG",
+    "evidence": "https://www.atlasofchina.com/places/chengdu-ming-shu-princes-tombs/",
+    "attraction": "明蜀王陵"
+  },
+  "credit": {
+    "file": "county-510112.webp",
+    "original": "Ming Tombs of the Princes of Shu (明蜀王陵)",
+    "author": "Nekitarc",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E8%9C%80%E7%8E%8B%E9%99%B5%E5%8D%9A%E7%89%A9%E9%A6%86.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/chengdu-ming-shu-princes-tombs/",
+    "source_image": "https://www.atlasofchina.com/media/sites/chengdu-ming-shu-princes-tombs.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

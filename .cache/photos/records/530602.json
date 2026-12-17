@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-530602.webp",
+    "image_caption": "大山包",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E9%A2%88%E9%B9%A4_-_panoramio_-_hilloo.jpg",
+    "evidence": "https://www.atlasofchina.com/places/zhaotong-dashanbao-crane-reserve/",
+    "attraction": "大山包"
+  },
+  "credit": {
+    "file": "county-530602.webp",
+    "original": "Dashanbao Black-necked Crane National Nature Reserve (大山包)",
+    "author": "hilloo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E9%A2%88%E9%B9%A4_-_panoramio_-_hilloo.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/zhaotong-dashanbao-crane-reserve/",
+    "source_image": "https://www.atlasofchina.com/media/sites/zhaotong-dashanbao-crane-reserve.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

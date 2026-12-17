@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-410203.webp",
+    "image_caption": "开封东大寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaifeng_east_mosque.jpg",
+    "evidence": "https://www.atlasofchina.com/places/kaifeng-dongda-mosque/",
+    "attraction": "开封东大寺"
+  },
+  "credit": {
+    "file": "county-410203.webp",
+    "original": "Dongda Mosque, Kaifeng (开封东大寺)",
+    "author": "Greg kf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaifeng_east_mosque.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/kaifeng-dongda-mosque/",
+    "source_image": "https://www.atlasofchina.com/media/sites/kaifeng-dongda-mosque.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

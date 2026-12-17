@@ -1,0 +1,18 @@
+{
+  "file": "place-130725.jpg",
+  "caption": "护国崇德寺",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "weibo.com",
+  "source": "https://mapi.aabb.live/a/osmw1052587407",
+  "source_image": "https://img1.baidu.com/it/u=4091937120,2271681851&fm=253&fmt=auto&app=120&f=JPEG?w=690&h=518",
+  "sha256": "3120b0246dad947e08b58cd653731daf3a116c5f0cfd6825305954b5e999ac92",
+  "width": 690,
+  "height": 518,
+  "title": "河北坝上尚义县,重建之护国崇德寺",
+  "gcj02": [
+    114.1096033,
+    41.1262078
+  ],
+  "precision": "exact"
+}

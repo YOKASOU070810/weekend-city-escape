@@ -1,0 +1,18 @@
+{
+  "file": "place-150524.jpg",
+  "caption": "通辽市库伦三大寺",
+  "attraction": "库伦三大寺",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw557735920",
+  "source_image": "https://img1.baidu.com/it/u=3464350404,1557977952&fm=253&fmt=auto&app=138&f=JPEG?w=665&h=500",
+  "sha256": "b62d730079d81abb4ef43c0f5de4d3850078a997d2ed32d5a49d8650b3857e94",
+  "width": 665,
+  "height": 500,
+  "title": "内蒙古通辽库伦三大寺",
+  "gcj02": [
+    121.7769345,
+    42.7313597
+  ],
+  "precision": "exact"
+}

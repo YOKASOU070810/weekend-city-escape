@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-210404.webp",
+    "image_caption": "抚顺雷锋纪念馆",
+    "source": "https://commons.wikimedia.org/wiki/File:Lei_Feng_Tomb.jpg",
+    "evidence": "https://www.atlasofchina.com/places/fushun-lei-feng-memorial-hall/",
+    "attraction": "抚顺雷锋纪念馆"
+  },
+  "credit": {
+    "file": "county-210404.webp",
+    "original": "Fushun Lei Feng Memorial Hall (抚顺雷锋纪念馆)",
+    "author": "Prince Roy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lei_Feng_Tomb.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/fushun-lei-feng-memorial-hall/",
+    "source_image": "https://www.atlasofchina.com/media/sites/fushun-lei-feng-memorial-hall.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

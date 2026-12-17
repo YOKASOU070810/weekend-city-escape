@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-530115.webp",
+    "image_caption": "石寨山考古遗址公园",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%AF%A8%E5%B1%B1%E9%81%97%E5%9D%80_-_%E8%88%AA%E6%8B%8D_-_2021-03-13_01.jpg",
+    "evidence": "https://www.atlasofchina.com/places/jinning-shizhaishan-archaeological-park/",
+    "attraction": "石寨山考古遗址公园"
+  },
+  "credit": {
+    "file": "county-530115.webp",
+    "original": "Shizhaishan Archaeological Site Park (石寨山考古遗址公园)",
+    "author": "鸿慈永祜",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%AF%A8%E5%B1%B1%E9%81%97%E5%9D%80_-_%E8%88%AA%E6%8B%8D_-_2021-03-13_01.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/jinning-shizhaishan-archaeological-park/",
+    "source_image": "https://www.atlasofchina.com/media/sites/jinning-shizhaishan-archaeological-park.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-441521.webp",
+    "image_caption": "海丰红宫红场",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E5%AE%AB%E5%86%85%E6%99%AF.jpg",
+    "evidence": "https://www.atlasofchina.com/places/haifeng-red-palace-red-square/",
+    "attraction": "海丰红宫红场"
+  },
+  "credit": {
+    "file": "county-441521.webp",
+    "original": "Red Palace and Red Square, Haifeng (海丰红宫红场)",
+    "author": "THEODORE-STU at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E5%AE%AB%E5%86%85%E6%99%AF.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/haifeng-red-palace-red-square/",
+    "source_image": "https://www.atlasofchina.com/media/sites/haifeng-red-palace-red-square.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

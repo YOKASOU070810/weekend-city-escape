@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-370902.webp",
+    "image_caption": "岱庙",
+    "source": "https://commons.wikimedia.org/wiki/File:Tai%27an_Dai_Miao_2015.08.13_10-17-53.jpg",
+    "evidence": "https://www.atlasofchina.com/places/taian-dai-temple/",
+    "attraction": "岱庙"
+  },
+  "credit": {
+    "file": "county-370902.webp",
+    "original": "Dai Temple (岱庙)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tai%27an_Dai_Miao_2015.08.13_10-17-53.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/taian-dai-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/taian-dai-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-440115.webp",
+    "image_caption": "大湾区中央湿地公园",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B2%99%E6%B9%BF%E5%9C%B0%E6%9C%A8%E6%A0%88%E9%81%93_-_Wooden_Boardwalk_in_Nansha_Wetland_-_2012.03_-_panoramio.jpg",
+    "evidence": "https://www.atlasofchina.com/places/nansha-wetland-park/",
+    "attraction": "大湾区中央湿地公园"
+  },
+  "credit": {
+    "file": "county-440115.webp",
+    "original": "Greater Bay Area Central Wetland Park (Nansha Wetland) (大湾区中央湿地公园)",
+    "author": "rheins",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B2%99%E6%B9%BF%E5%9C%B0%E6%9C%A8%E6%A0%88%E9%81%93_-_Wooden_Boardwalk_in_Nansha_Wetland_-_2012.03_-_panoramio.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/nansha-wetland-park/",
+    "source_image": "https://www.atlasofchina.com/media/sites/nansha-wetland-park.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

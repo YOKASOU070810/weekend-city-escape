@@ -1,0 +1,18 @@
+{
+  "file": "place-430582.jpg",
+  "caption": "昭阳公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw1490571436",
+  "source_image": "https://img1.baidu.com/it/u=1807618898,493142011&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+  "sha256": "66d8c1e44ab58f5e7aeaaaba13c264cd4e1f91ba04067e6edae537e75eb2e823",
+  "width": 500,
+  "height": 667,
+  "title": "邵阳昭阳公园避坑指南",
+  "gcj02": [
+    111.7217479,
+    27.2637265
+  ],
+  "precision": "exact"
+}

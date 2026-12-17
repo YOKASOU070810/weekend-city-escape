@@ -1,0 +1,18 @@
+{
+  "file": "place-150802.jpg",
+  "caption": "巴彦淖尔植物园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.sohu.com",
+  "source": "https://mapi.aabb.live/a/osmw770813165",
+  "source_image": "https://img1.baidu.com/it/u=51770760,27851218&fm=253&fmt=auto&app=120&f=JPEG?w=725&h=500",
+  "sha256": "fad29f35acf44db46f83d333b13d0fe4ec2db42c8ae7bf26cc55e0156121c355",
+  "width": 725,
+  "height": 500,
+  "title": "不一样的阳春三月,巴彦淖尔植物园藏着春的秘密",
+  "gcj02": [
+    107.4318206,
+    40.6999607
+  ],
+  "precision": "exact"
+}

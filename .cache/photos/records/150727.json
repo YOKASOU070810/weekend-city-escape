@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150727.webp",
+    "image_caption": "呼伦湖",
+    "source": "https://commons.wikimedia.org/wiki/File:HulunLake.jpg",
+    "evidence": "https://www.atlasofchina.com/places/hulun-lake/",
+    "attraction": "呼伦湖"
+  },
+  "credit": {
+    "file": "county-150727.webp",
+    "original": "Hulun Lake (呼伦湖)",
+    "author": "Fanghong",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:HulunLake.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/hulun-lake/",
+    "source_image": "https://www.atlasofchina.com/media/sites/hulun-lake.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

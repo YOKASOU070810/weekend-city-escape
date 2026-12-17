@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-610602.webp",
+    "image_caption": "延安革命纪念地",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+    "evidence": "https://www.atlasofchina.com/places/yanan-revolutionary-sites/",
+    "attraction": "延安革命纪念地"
+  },
+  "credit": {
+    "file": "county-610602.webp",
+    "original": "Yan'an Revolutionary Sites (延安革命纪念地)",
+    "author": "Ghrkya",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yanan-revolutionary-sites/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yanan-revolutionary-sites.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "file": "place-611022.jpg",
+  "caption": "二郎庙",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.bilibili.com",
+  "source": "https://mapi.aabb.live/a/osmn5324190428",
+  "source_image": "https://img0.baidu.com/it/u=1198428760,1671592104&fm=253&fmt=auto&app=120&f=JPEG?w=1422&h=800",
+  "sha256": "7b12a8b4e3a04de696e435d1145bd81be2dc127088846ab9489c1a3dde57cd03",
+  "width": 1422,
+  "height": 800,
+  "title": "商洛市丹凤县棣花古镇宋金街二郎庙",
+  "gcj02": [
+    110.1944123,
+    33.7243092
+  ],
+  "precision": "exact"
+}

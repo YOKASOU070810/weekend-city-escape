@@ -1,0 +1,18 @@
+{
+  "file": "place-532322.jpg",
+  "caption": "森湖公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "m.ctrip.com",
+  "source": "https://mapi.aabb.live/a/osmw306471571",
+  "source_image": "https://img0.baidu.com/it/u=2980421215,2292512403&fm=253&fmt=auto&app=138&f=JPEG?w=608&h=455",
+  "sha256": "8b4440d5d23b8d402de4a92b5c2639f51422474c32b267e5cad269e0f0971801",
+  "width": 608,
+  "height": 455,
+  "title": "森湖公园",
+  "gcj02": [
+    101.6377414,
+    24.6806776
+  ],
+  "precision": "exact"
+}

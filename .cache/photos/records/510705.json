@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510705.webp",
+    "image_caption": "白水湖",
+    "source": "https://commons.wikimedia.org/wiki/File:A6_%E7%99%BD%E6%B0%B4%E6%B9%96_liuzusai_2011_-_panoramio_(1).jpg",
+    "evidence": "https://www.atlasofchina.com/places/anzhou-baishui-lake/",
+    "attraction": "白水湖"
+  },
+  "credit": {
+    "file": "county-510705.webp",
+    "original": "Baishui Lake, Anzhou (白水湖)",
+    "author": "liuzusai刘祖赛",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:A6_%E7%99%BD%E6%B0%B4%E6%B9%96_liuzusai_2011_-_panoramio_(1).jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/anzhou-baishui-lake/",
+    "source_image": "https://www.atlasofchina.com/media/sites/anzhou-baishui-lake.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

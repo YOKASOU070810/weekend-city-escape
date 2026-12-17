@@ -1,0 +1,18 @@
+{
+  "file": "place-320904.jpg",
+  "caption": "盐城市中华麋鹿园景区",
+  "attraction": "中华麋鹿园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/xf5c272311ce8",
+  "source_image": "https://img1.baidu.com/it/u=2352192780,195052527&fm=253&fmt=auto&app=138&f=JPEG?w=678&h=500",
+  "sha256": "ee6f9c2282095264edeb22d7482b08b9ed873967aafc5d145dd0ca1789fa1bed",
+  "width": 678,
+  "height": 500,
+  "title": "盐城市中华麋鹿园景区",
+  "gcj02": [
+    120.8156184,
+    32.9885568
+  ],
+  "precision": "geocoded"
+}

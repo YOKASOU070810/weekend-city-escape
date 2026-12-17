@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-440282.webp",
+    "image_caption": "三影塔",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanxiong_Sanying_Ta_2014.01.12_08-39-30.jpg",
+    "evidence": "https://www.atlasofchina.com/places/nanxiong-sanying-pagoda/",
+    "attraction": "三影塔"
+  },
+  "credit": {
+    "file": "county-440282.webp",
+    "original": "Sanying Pagoda (三影塔)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanxiong_Sanying_Ta_2014.01.12_08-39-30.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/nanxiong-sanying-pagoda/",
+    "source_image": "https://www.atlasofchina.com/media/sites/nanxiong-sanying-pagoda.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

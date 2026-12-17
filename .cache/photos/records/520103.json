@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-520103.webp",
+    "image_caption": "黔灵山公园",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%94%E7%81%B5%E5%B1%B1_%E5%8D%97%E9%97%A8.jpg",
+    "evidence": "https://www.atlasofchina.com/places/guiyang-qianling-mountain-park/",
+    "attraction": "黔灵山公园"
+  },
+  "credit": {
+    "file": "county-520103.webp",
+    "original": "Qianling Mountain Park (黔灵山公园)",
+    "author": "維基小霸王",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%94%E7%81%B5%E5%B1%B1_%E5%8D%97%E9%97%A8.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/guiyang-qianling-mountain-park/",
+    "source_image": "https://www.atlasofchina.com/media/sites/guiyang-qianling-mountain-park.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

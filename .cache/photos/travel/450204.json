@@ -1,0 +1,18 @@
+{
+  "file": "place-450204.jpg",
+  "caption": "柳州市动物园",
+  "attraction": "柳州市动物园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.bilibili.com",
+  "source": "https://mapi.aabb.live/a/osmw710593688",
+  "source_image": "https://img0.baidu.com/it/u=2005208205,1798697048&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+  "sha256": "f194c6f594613e7c5aa6e368e0100ad183c49dcc2864acfd09c791200f2e7145",
+  "width": 889,
+  "height": 500,
+  "title": "柳州市动物园",
+  "gcj02": [
+    109.4041802,
+    24.2625472
+  ],
+  "precision": "exact"
+}

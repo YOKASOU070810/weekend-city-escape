@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320585.webp",
+    "image_caption": "沙溪古镇",
+    "source": "https://commons.wikimedia.org/wiki/File:Hengli_River_Historical_Streest,_Shaxi.jpg",
+    "evidence": "https://www.atlasofchina.com/places/taicang-shaxi-ancient-town/",
+    "attraction": "沙溪古镇"
+  },
+  "credit": {
+    "file": "county-320585.webp",
+    "original": "Shaxi Ancient Town (沙溪古镇)",
+    "author": "白色瑰宝",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hengli_River_Historical_Streest,_Shaxi.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/taicang-shaxi-ancient-town/",
+    "source_image": "https://www.atlasofchina.com/media/sites/taicang-shaxi-ancient-town.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

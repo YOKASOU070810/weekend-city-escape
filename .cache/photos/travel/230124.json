@@ -1,0 +1,18 @@
+{
+  "file": "place-230124.jpg",
+  "caption": "文化广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw949574656",
+  "source_image": "https://img1.baidu.com/it/u=3196611729,1095800062&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "90ebb152fb6fb4971f6ee2f3645b3bced1c4885c4b4a8a275238c5b55da3bd2e",
+  "width": 667,
+  "height": 500,
+  "title": "文化广场",
+  "gcj02": [
+    129.2558174,
+    46.0088242
+  ],
+  "precision": "exact"
+}

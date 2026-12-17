@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-532527.webp",
+    "image_caption": "阿庐古洞",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%BB%AC%E5%8F%A4%E6%B4%9E_Alu_karst_cave_20191218102435_11.jpg",
+    "evidence": "https://www.atlasofchina.com/places/luxi-alu-ancient-cave/",
+    "attraction": "阿庐古洞"
+  },
+  "credit": {
+    "file": "county-532527.webp",
+    "original": "Alu Ancient Cave (阿庐古洞)",
+    "author": "Ping an Chang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%BB%AC%E5%8F%A4%E6%B4%9E_Alu_karst_cave_20191218102435_11.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/luxi-alu-ancient-cave/",
+    "source_image": "https://www.atlasofchina.com/media/sites/luxi-alu-ancient-cave.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

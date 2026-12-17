@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140222.webp",
+    "image_caption": "慈云寺",
+    "source": "https://commons.wikimedia.org/wiki/File:Ciyun_Temple_of_Tianzhen.jpg",
+    "evidence": "https://www.atlasofchina.com/places/tianzhen-ciyun-temple/",
+    "attraction": "慈云寺"
+  },
+  "credit": {
+    "file": "county-140222.webp",
+    "original": "Ciyun Temple, Tianzhen (慈云寺)",
+    "author": "Vikarna",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ciyun_Temple_of_Tianzhen.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/tianzhen-ciyun-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/tianzhen-ciyun-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

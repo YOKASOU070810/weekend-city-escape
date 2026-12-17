@@ -1,0 +1,18 @@
+{
+  "file": "place-230112.jpg",
+  "caption": "哈尔滨北方森林动物园",
+  "attraction": "哈尔滨北方森林动物园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/xf1ac79f5e87f",
+  "source_image": "https://img0.baidu.com/it/u=3176125927,2272837310&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=659",
+  "sha256": "4607130156575dc167fba559df27aa3dbec463b80d7e03373b21531d339422c5",
+  "width": 500,
+  "height": 659,
+  "title": "🌲哈尔滨北方森林动物园,位于中国黑龙江省哈尔滨市哈牡公路46公里",
+  "gcj02": [
+    127.106199,
+    45.3941548
+  ],
+  "precision": "geocoded"
+}

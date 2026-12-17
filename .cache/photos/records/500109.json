@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-500109.webp",
+    "image_caption": "重庆自然博物馆",
+    "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Natural_History_Museum.jpg",
+    "evidence": "https://www.atlasofchina.com/places/chongqing-natural-history-museum/",
+    "attraction": "重庆自然博物馆"
+  },
+  "credit": {
+    "file": "county-500109.webp",
+    "original": "Chongqing Natural History Museum (重庆自然博物馆)",
+    "author": "STW932",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Natural_History_Museum.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/chongqing-natural-history-museum/",
+    "source_image": "https://www.atlasofchina.com/media/sites/chongqing-natural-history-museum.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

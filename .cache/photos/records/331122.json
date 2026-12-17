@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-331122.webp",
+    "image_caption": "河阳古民居",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinyun_Heyang_2017.09.09_16-48-58.jpg",
+    "evidence": "https://www.atlasofchina.com/places/jinyun-heyang-ancient-village/",
+    "attraction": "河阳古民居"
+  },
+  "credit": {
+    "file": "county-331122.webp",
+    "original": "Heyang Ancient Village (河阳古民居)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinyun_Heyang_2017.09.09_16-48-58.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/jinyun-heyang-ancient-village/",
+    "source_image": "https://www.atlasofchina.com/media/sites/jinyun-heyang-ancient-village.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

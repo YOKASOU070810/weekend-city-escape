@@ -1,0 +1,18 @@
+{
+  "file": "place-512022.jpg",
+  "caption": "陈毅故居",
+  "attraction": "陈毅故居",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/wd16077921",
+  "source_image": "https://img2.baidu.com/it/u=3663220677,2019550403&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "8e861b7996579176ea73278ae449e56250b841171e65dedb847e9d3d12015876",
+  "width": 750,
+  "height": 500,
+  "title": "陈毅故居",
+  "gcj02": [
+    104.9546227,
+    30.3768858
+  ],
+  "precision": "exact"
+}

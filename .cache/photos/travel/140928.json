@@ -1,0 +1,18 @@
+{
+  "file": "place-140928.jpg",
+  "caption": "五寨县五寨沟风景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/xe46b653ec9cb",
+  "source_image": "https://img2.baidu.com/it/u=1568716370,4136610164&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+  "sha256": "48214b444d31b87fa0a9ffc4a067aa51f50d84516a833a58b573350942477d6a",
+  "width": 500,
+  "height": 667,
+  "title": "山西省忻州市五寨县五寨沟风景区",
+  "gcj02": [
+    111.8462206,
+    38.7253102
+  ],
+  "precision": "geocoded"
+}

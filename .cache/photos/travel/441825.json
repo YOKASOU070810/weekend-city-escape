@@ -1,0 +1,18 @@
+{
+  "file": "place-441825.jpg",
+  "caption": "金子山",
+  "attraction": "金子山",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn8270441006",
+  "source_image": "https://img0.baidu.com/it/u=1457776206,1164062743&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=653",
+  "sha256": "48b466fab00164f2cf9555d366ec311d4cc08db81f19fe8a5b2cb18c502a9bab",
+  "width": 500,
+  "height": 653,
+  "title": "爬山地点:广东省清远市连山壮族瑶族自治县连山林场巾子村委会金子山",
+  "gcj02": [
+    112.0627849,
+    24.7173355
+  ],
+  "precision": "exact"
+}

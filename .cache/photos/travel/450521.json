@@ -1,0 +1,18 @@
+{
+  "file": "place-450521.jpg",
+  "caption": "星岛湖景区",
+  "attraction": "星岛湖",
+  "license": "网络来源（未核实授权）",
+  "publisher": "ent.gxtv.cn",
+  "source": "https://mapi.aabb.live/a/x9e61a8bdb8e0",
+  "source_image": "https://img1.baidu.com/it/u=2059435708,864812695&fm=253&fmt=auto&app=120&f=JPEG?w=822&h=500",
+  "sha256": "86c13c00704665debe6570a4c3fce796b2e0a4f6b6c790d2e929146123818b93",
+  "width": 822,
+  "height": 500,
+  "title": "北海的\"马尔代夫\"式星岛湖",
+  "gcj02": [
+    109.1365,
+    21.7124014
+  ],
+  "precision": "geocoded"
+}

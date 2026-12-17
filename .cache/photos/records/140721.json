@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140721.jpg",
+    "image_caption": "榆社县实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E6%96%87%E5%B3%B0%E5%A1%94%E7%9C%8B%E6%96%87%E5%B3%B0%E8%A1%97_-_panoramio.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E6%A6%86%E7%A4%BE%E5%8E%BF"
+  },
+  "credit": {
+    "original": "从文峰塔看文峰街 - panoramio.jpg",
+    "author": "陈向阳",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E6%96%87%E5%B3%B0%E5%A1%94%E7%9C%8B%E6%96%87%E5%B3%B0%E8%A1%97_-_panoramio.jpg",
+    "file": "county-140721.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E6%A6%86%E7%A4%BE%E5%8E%BF",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

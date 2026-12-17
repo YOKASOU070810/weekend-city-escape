@@ -1,0 +1,18 @@
+{
+  "file": "place-450603.jpg",
+  "caption": "白浪滩",
+  "attraction": "白浪滩",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw694656857",
+  "source_image": "https://img2.baidu.com/it/u=4037080942,2106448224&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=889",
+  "sha256": "4dc5ce29d42bb98d9d322645c12f5e5a2cd68e36631bb61280da39cf4f00aff4",
+  "width": 500,
+  "height": 889,
+  "title": "白浪滩位于广西防城港市江山半岛东南部,是国家4a级旅游景区.",
+  "gcj02": [
+    108.2903918,
+    21.5428465
+  ],
+  "precision": "exact"
+}

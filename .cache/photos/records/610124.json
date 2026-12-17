@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-610124.webp",
+    "image_caption": "大秦寺塔",
+    "source": "https://commons.wikimedia.org/wiki/File:Da_Qin_Pagoda.jpg",
+    "evidence": "https://www.atlasofchina.com/places/zhouzhi-daqin-pagoda/",
+    "attraction": "大秦寺塔"
+  },
+  "credit": {
+    "file": "county-610124.webp",
+    "original": "Daqin Pagoda (大秦寺塔)",
+    "author": "J. Coster",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Da_Qin_Pagoda.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/zhouzhi-daqin-pagoda/",
+    "source_image": "https://www.atlasofchina.com/media/sites/zhouzhi-daqin-pagoda.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

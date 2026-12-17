@@ -1,0 +1,18 @@
+{
+  "file": "place-530113.jpg",
+  "caption": "月亮田观景台",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.hellorf.com",
+  "source": "https://mapi.aabb.live/a/osmn9238581619",
+  "source_image": "https://img2.baidu.com/it/u=49974549,3275273526&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "e60773e1edda27100c8c3ca4ef812d4d4101f519482e8aedd2d88e5ab5614e2e",
+  "width": 750,
+  "height": 500,
+  "title": "云南东川红土地月亮田的美丽风光",
+  "gcj02": [
+    103.1209471,
+    25.9862354
+  ],
+  "precision": "exact"
+}

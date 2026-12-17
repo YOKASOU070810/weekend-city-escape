@@ -1,0 +1,18 @@
+{
+  "file": "place-431103.jpg",
+  "caption": "永州森林植物园",
+  "attraction": "永州森林植物园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw1248087143",
+  "source_image": "https://img1.baidu.com/it/u=454546584,3040388760&fm=253&fmt=auto&app=138&f=JPEG?w=665&h=500",
+  "sha256": "169310b4ad4e2aa590455c68076aed8c2d6a8a36fe2408fe078cdee11a365a74",
+  "width": 665,
+  "height": 500,
+  "title": "植物园像被施了魔法的绿洲 永州森林植物园位于冷水滩区,交通便利",
+  "gcj02": [
+    111.7677483,
+    26.3828761
+  ],
+  "precision": "exact"
+}

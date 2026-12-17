@@ -1,0 +1,18 @@
+{
+  "file": "place-152526.jpg",
+  "caption": "蒙古汗城旅游区",
+  "attraction": "蒙古汗城",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw899389125",
+  "source_image": "https://img2.baidu.com/it/u=4140527523,1761890352&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "ba6f9e793677a00aee00efa2cec2b21c9265903285d6607b3e5cb2fc77861c19",
+  "width": 750,
+  "height": 500,
+  "title": "西乌珠穆沁旗蒙古汗城",
+  "gcj02": [
+    117.6613111,
+    44.4583786
+  ],
+  "precision": "exact"
+}

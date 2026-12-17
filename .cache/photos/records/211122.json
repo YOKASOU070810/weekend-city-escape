@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-211122.jpg",
+    "image_caption": "盘山县实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Panshan,_Panjin,_Liaoning,_China_-_panoramio_-_Matthew_Summerton_(6).jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E7%9B%98%E5%B1%B1%E5%8E%BF"
+  },
+  "credit": {
+    "original": "Panshan, Panjin, Liaoning, China - panoramio - Matthew Summerton (6).jpg",
+    "author": "Matthew Summerton",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panshan,_Panjin,_Liaoning,_China_-_panoramio_-_Matthew_Summerton_(6).jpg",
+    "file": "county-211122.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E7%9B%98%E5%B1%B1%E5%8E%BF",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

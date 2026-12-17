@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-450302.webp",
+    "image_caption": "广西省立艺术馆旧址",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E7%9C%81%E7%AB%8B%E8%89%BA%E6%9C%AF%E9%A6%86.jpg",
+    "evidence": "https://www.atlasofchina.com/places/guilin-guangxi-provincial-art-hall/",
+    "attraction": "广西省立艺术馆旧址"
+  },
+  "credit": {
+    "file": "county-450302.webp",
+    "original": "Former Guangxi Provincial Art Hall (广西省立艺术馆旧址)",
+    "author": "神樂坂秀吉",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E7%9C%81%E7%AB%8B%E8%89%BA%E6%9C%AF%E9%A6%86.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/guilin-guangxi-provincial-art-hall/",
+    "source_image": "https://www.atlasofchina.com/media/sites/guilin-guangxi-provincial-art-hall.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

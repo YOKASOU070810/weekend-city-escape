@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-430702.webp",
+    "image_caption": "常德铁幢",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%93%81%E7%BB%8F%E5%B9%A2%E5%8C%97_20240228.jpg",
+    "evidence": "https://www.atlasofchina.com/places/changde-iron-sutra-pillar/",
+    "attraction": "常德铁幢"
+  },
+  "credit": {
+    "file": "county-430702.webp",
+    "original": "Iron Sutra Pillar, Changde (常德铁幢)",
+    "author": "Uuongkinghe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%93%81%E7%BB%8F%E5%B9%A2%E5%8C%97_20240228.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/changde-iron-sutra-pillar/",
+    "source_image": "https://www.atlasofchina.com/media/sites/changde-iron-sutra-pillar.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

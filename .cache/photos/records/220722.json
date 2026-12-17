@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-220722.jpg",
+    "image_caption": "长岭县实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E5%B2%AD_%E5%A4%AA%E5%B9%B3%E5%B7%9D%E9%A3%8E%E7%94%B5_%E5%A4%A7%E6%BC%A0.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%B2%AD%E5%8E%BF"
+  },
+  "credit": {
+    "original": "长岭 太平川风电 大漠.jpg",
+    "author": "大漠1208",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E5%B2%AD_%E5%A4%AA%E5%B9%B3%E5%B7%9D%E9%A3%8E%E7%94%B5_%E5%A4%A7%E6%BC%A0.jpg",
+    "file": "county-220722.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%B2%AD%E5%8E%BF",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-220602.jpg",
+    "image_caption": "浑江区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Eldorado_Gold_Resettlement_Camp_%5E5_-_panoramio.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E6%B5%91%E6%B1%9F%E5%8C%BA"
+  },
+  "credit": {
+    "original": "Eldorado Gold Resettlement Camp ^5 - panoramio.jpg",
+    "author": "darrylkeith",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eldorado_Gold_Resettlement_Camp_%5E5_-_panoramio.jpg",
+    "file": "county-220602.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E6%B5%91%E6%B1%9F%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

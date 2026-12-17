@@ -1,0 +1,18 @@
+{
+  "file": "place-421381.jpg",
+  "caption": "高贵三潭景区",
+  "attraction": "高贵三潭",
+  "license": "网络来源（未核实授权）",
+  "publisher": "hb.sina.com.cn",
+  "source": "https://mapi.aabb.live/a/x6ae7442819f9",
+  "source_image": "https://img2.baidu.com/it/u=3276316874,1638198249&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=704",
+  "sha256": "b94668b258c949ca0f42ab88b78ebe0700f21613ce52319b1d04797f90b27d20",
+  "width": 500,
+  "height": 704,
+  "title": "广水高贵三潭景区",
+  "gcj02": [
+    113.9358502,
+    31.8579032
+  ],
+  "precision": "geocoded"
+}

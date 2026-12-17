@@ -1,0 +1,18 @@
+{
+  "file": "place-220421.jpg",
+  "caption": "江城森林植物园",
+  "attraction": "江城森林植物园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x1e1c4d61ced9",
+  "source_image": "https://img2.baidu.com/it/u=15264965,670469330&fm=253&fmt=auto&app=138&f=JPEG?w=1068&h=500",
+  "sha256": "786f209a2eafa0b231055250d0623ecc43319bb194f9b21d2f1798d5dae9dcbb",
+  "width": 1068,
+  "height": 500,
+  "title": "辽源江城森林植物园",
+  "gcj02": [
+    125.5757951,
+    42.6325285
+  ],
+  "precision": "geocoded"
+}

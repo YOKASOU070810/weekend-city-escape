@@ -1,0 +1,18 @@
+{
+  "file": "place-320925.jpg",
+  "caption": "盐城市九龙口景区",
+  "attraction": "九龙口",
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.sohu.com",
+  "source": "https://mapi.aabb.live/a/x600dc7dcd7bf",
+  "source_image": "https://img1.baidu.com/it/u=365487735,3596271764&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
+  "sha256": "2866fea94267733b8de2dc96d5c07f62967096a177378d26b22ffd9605b9900a",
+  "width": 889,
+  "height": 500,
+  "title": "江苏建湖九龙口的河沙庄的桥",
+  "gcj02": [
+    119.6496712,
+    33.4073375
+  ],
+  "precision": "geocoded"
+}

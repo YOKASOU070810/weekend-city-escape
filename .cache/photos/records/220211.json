@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-220211.webp",
+    "image_caption": "松花湖",
+    "source": "https://commons.wikimedia.org/wiki/File:SV100353.JPG",
+    "evidence": "https://www.atlasofchina.com/places/jilin-songhua-lake/",
+    "attraction": "松花湖"
+  },
+  "credit": {
+    "file": "county-220211.webp",
+    "original": "Songhua Lake (松花湖)",
+    "author": "Shizhao",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SV100353.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/jilin-songhua-lake/",
+    "source_image": "https://www.atlasofchina.com/media/sites/jilin-songhua-lake.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

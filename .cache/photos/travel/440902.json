@@ -1,0 +1,18 @@
+{
+  "file": "place-440902.jpg",
+  "caption": "茂名露天矿博物馆",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "finance.sina.com.cn",
+  "source": "https://mapi.aabb.live/a/osmw925042402",
+  "source_image": "https://img1.baidu.com/it/u=2929746087,1076783380&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "48e16aec8332ec644227bb71b90a2aaf50fa9bd955b0acf3bdffa240f9e39e0a",
+  "width": 667,
+  "height": 500,
+  "title": "茂名露天矿博物馆",
+  "gcj02": [
+    110.8776446,
+    21.7177717
+  ],
+  "precision": "exact"
+}

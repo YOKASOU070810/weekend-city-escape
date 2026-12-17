@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-330382.webp",
+    "image_caption": "乐清东塔",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%90%E6%B8%85%E4%B8%9C%E5%A1%943.jpg",
+    "evidence": "https://www.atlasofchina.com/places/yueqing-east-pagoda/",
+    "attraction": "乐清东塔"
+  },
+  "credit": {
+    "file": "county-330382.webp",
+    "original": "East Pagoda, Yueqing (乐清东塔)",
+    "author": "三猎",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%90%E6%B8%85%E4%B8%9C%E5%A1%943.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yueqing-east-pagoda/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yueqing-east-pagoda.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

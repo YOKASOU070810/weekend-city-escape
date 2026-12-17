@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-652902.webp",
+    "image_caption": "库木吐喇千佛洞",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuntula_Grottoes_1,_Kuqa.jpg",
+    "evidence": "https://www.atlasofchina.com/places/kuqa-kumtura-caves/",
+    "attraction": "库木吐喇千佛洞"
+  },
+  "credit": {
+    "file": "county-652902.webp",
+    "original": "Kumtura Caves (库木吐喇千佛洞)",
+    "author": "Yoshi Canopus",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuntula_Grottoes_1,_Kuqa.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/kuqa-kumtura-caves/",
+    "source_image": "https://www.atlasofchina.com/media/sites/kuqa-kumtura-caves.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

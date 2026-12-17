@@ -1,0 +1,18 @@
+{
+  "file": "place-210114.jpg",
+  "caption": "丁香湖公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.douyin.com",
+  "source": "https://mapi.aabb.live/a/osmw905532198",
+  "source_image": "https://img0.baidu.com/it/u=877095448,2920345139&fm=253&fmt=auto&app=138&f=JPEG?w=1067&h=800",
+  "sha256": "3e700b064a5a2d26707ff404a9c1388647061676dcded79c4ebe88e7c4260a96",
+  "width": 1067,
+  "height": 800,
+  "title": "丁香湖公园位于沈阳市于洪区的北陵街道,总面积4.",
+  "gcj02": [
+    123.3360592,
+    41.8552067
+  ],
+  "precision": "exact"
+}

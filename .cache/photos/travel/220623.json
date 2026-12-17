@@ -1,0 +1,18 @@
+{
+  "file": "place-220623.jpg",
+  "caption": "望天鹅风景区",
+  "attraction": "望天鹅",
+  "license": "网络来源（未核实授权）",
+  "publisher": "cj.sina.com.cn",
+  "source": "https://mapi.aabb.live/a/osmn10727620372",
+  "source_image": "https://img0.baidu.com/it/u=3240787845,2139410957&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=750",
+  "sha256": "fc5b07f9790acd518c5dba7d21f9667fab97ed71884a4039f903e98f4347791a",
+  "width": 500,
+  "height": 750,
+  "title": "长白山望天鹅风景区 图虫创意",
+  "gcj02": [
+    127.9050726,
+    41.7300029
+  ],
+  "precision": "exact"
+}

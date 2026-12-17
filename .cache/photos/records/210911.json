@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-210911.jpg",
+    "image_caption": "细河区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E4%B8%80%E8%B7%AF_BaYi_street_-_panoramio.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E7%BB%86%E6%B2%B3%E5%8C%BA"
+  },
+  "credit": {
+    "original": "八一路 BaYi street - panoramio.jpg",
+    "author": "Jacky Lee",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E4%B8%80%E8%B7%AF_BaYi_street_-_panoramio.jpg",
+    "file": "county-210911.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E7%BB%86%E6%B2%B3%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

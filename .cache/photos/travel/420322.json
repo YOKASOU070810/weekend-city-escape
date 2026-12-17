@@ -1,0 +1,18 @@
+{
+  "file": "place-420322.jpg",
+  "caption": "郧西龙潭河旅游区",
+  "attraction": "郧西龙潭河",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x5a09fc74b0e5",
+  "source_image": "https://img1.baidu.com/it/u=587794008,1212423799&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "c81059c9c2d76b75f70043308e0297bb9809af659aad8174779b0d445b0b688b",
+  "width": 750,
+  "height": 500,
+  "title": "郧西龙潭河旅游区",
+  "gcj02": [
+    110.1933345,
+    32.8495768
+  ],
+  "precision": "geocoded"
+}

@@ -1,0 +1,257 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3966211,
+        "ns": 6,
+        "title": "File:Salzsee in der Gobi.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 271291,
+            "width": 1200,
+            "height": 1600,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Salzsee_in_der_Gobi.jpg/500px-Salzsee_in_der_Gobi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 667,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/9/99/Salzsee_in_der_Gobi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Salzsee_in_der_Gobi.jpg/500px-Salzsee_in_der_Gobi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 667,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/9/99/Salzsee_in_der_Gobi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Salzsee_in_der_Gobi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Salzsee_in_der_Gobi.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3966211",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Salt lake in the Gobi Desert in Inner Mongolia, seen from the air.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/de:User:Aineias\" class=\"extiw\" title=\"w:de:User:Aineias\">Aineias</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 23230743,
+        "ns": 6,
+        "title": "File:Erenhot port.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2046010,
+            "width": 4000,
+            "height": 2539,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Erenhot_port.jpg/500px-Erenhot_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 317,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Erenhot_port.jpg/1280px-Erenhot_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Erenhot_port.jpg/500px-Erenhot_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 317,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Erenhot_port.jpg/1280px-Erenhot_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Erenhot_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Erenhot_port.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/23230743",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "43.684222",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "111.945093",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Erenhot port, 二连浩特口岸",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50178625@N00\">Ken Marshall</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 73767847,
+        "ns": 6,
+        "title": "File:1964-10 1964年 阿巴嘎旗蒙古包.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 197322,
+            "width": 980,
+            "height": 694,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg/500px-1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 354,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/59/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg/500px-1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 354,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/59/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E8%92%99%E5%8F%A4%E5%8C%85.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73767847",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "​1964-10 1964年 阿巴嘎旗蒙古包",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "《人民画报》",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 73767849,
+        "ns": 6,
+        "title": "File:1964-10 1964年 阿巴嘎旗羊群.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 540083,
+            "width": 1844,
+            "height": 1058,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg/500px-1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 287,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg/1280px-1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg/500px-1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 287,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg/1280px-1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:1964-10_1964%E5%B9%B4_%E9%98%BF%E5%B7%B4%E5%98%8E%E6%97%97%E7%BE%8A%E7%BE%A4.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73767849",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "​1964-10 1964年 阿巴嘎旗羊群",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "《人民画报》",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 144964434,
+        "ns": 6,
+        "title": "File:Xilin Hot winter.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9227213,
+            "width": 2651,
+            "height": 2967,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Xilin_Hot_winter.png/500px-Xilin_Hot_winter.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 560,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Xilin_Hot_winter.png/1280px-Xilin_Hot_winter.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Xilin_Hot_winter.png/500px-Xilin_Hot_winter.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 560,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Xilin_Hot_winter.png/1280px-Xilin_Hot_winter.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Xilin_Hot_winter.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Xilin_Hot_winter.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/144964434",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "City of Xilin Hot in Inner Mongolia, China. On the left you can see surface mining. The city is on the right side",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Crispx84&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Crispx84 (page does not exist)\">Crispx84</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      }
+    ]
+  }
+}

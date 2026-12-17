@@ -1,0 +1,18 @@
+{
+  "file": "place-610702.jpg",
+  "caption": "汉中市天汉湿地公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.chinawater.com.cn",
+  "source": "https://mapi.aabb.live/a/osmw1261365713",
+  "source_image": "https://img1.baidu.com/it/u=2431789049,200154052&fm=253&fmt=auto&app=138&f=JPEG?w=985&h=500",
+  "sha256": "6e8f376de00fe5646dd65d943f8304798cd768d8ff2cc04587755c85e6ae6cd6",
+  "width": 985,
+  "height": 500,
+  "title": "汉中市天汉湿地公园",
+  "gcj02": [
+    107.0071833,
+    33.0587342
+  ],
+  "precision": "exact"
+}

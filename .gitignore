@@ -1,5 +1,7 @@
 node_modules/
+dist/
 .cache/
+本地图库/
 *.pending.json
 __pycache__/
 *.log

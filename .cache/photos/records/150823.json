@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150823.webp",
+    "image_caption": "乌梁素海",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuliangsuhai(Ulansuhai)_Shore.jpg",
+    "evidence": "https://www.atlasofchina.com/places/urad-front-wuliangsuhai-lake/",
+    "attraction": "乌梁素海"
+  },
+  "credit": {
+    "file": "county-150823.webp",
+    "original": "Ulansuhai Nur (Wuliangsuhai) (乌梁素海)",
+    "author": "Phlins Chen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuliangsuhai(Ulansuhai)_Shore.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/urad-front-wuliangsuhai-lake/",
+    "source_image": "https://www.atlasofchina.com/media/sites/urad-front-wuliangsuhai-lake.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

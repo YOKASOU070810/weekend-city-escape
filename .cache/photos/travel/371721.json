@@ -1,0 +1,18 @@
+{
+  "file": "place-371721.jpg",
+  "caption": "四季河公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw371471125",
+  "source_image": "https://img0.baidu.com/it/u=1857824297,664102759&fm=253&fmt=auto&app=138&f=JPEG?w=474&h=316",
+  "sha256": "1ea1878595db397fd714e9bd7737015fa3587e88d3c211af8ee732f42d2a0775",
+  "width": 474,
+  "height": 316,
+  "title": "四季河公园",
+  "gcj02": [
+    115.5433194,
+    34.8566929
+  ],
+  "precision": "exact"
+}

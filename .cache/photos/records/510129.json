@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510129.webp",
+    "image_caption": "安仁古镇",
+    "source": "https://commons.wikimedia.org/wiki/File:Liu%27s_manor_20161123.jpg",
+    "evidence": "https://www.atlasofchina.com/places/anren-ancient-town/",
+    "attraction": "安仁古镇"
+  },
+  "credit": {
+    "file": "county-510129.webp",
+    "original": "Anren Ancient Town (安仁古镇)",
+    "author": "Tyg728",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Liu%27s_manor_20161123.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/anren-ancient-town/",
+    "source_image": "https://www.atlasofchina.com/media/sites/anren-ancient-town.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

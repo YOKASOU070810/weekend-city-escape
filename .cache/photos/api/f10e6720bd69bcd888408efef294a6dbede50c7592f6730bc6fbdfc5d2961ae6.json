@@ -1,0 +1,781 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 24822800,
+        "ns": 6,
+        "title": "File:Yuanping Zhushi Pailou.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 98487,
+            "width": 828,
+            "height": 543,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Yuanping_Zhushi_Pailou.jpg/500px-Yuanping_Zhushi_Pailou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 328,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/64/Yuanping_Zhushi_Pailou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Yuanping_Zhushi_Pailou.jpg/500px-Yuanping_Zhushi_Pailou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 328,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Yuanping_Zhushi_Pailou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Yuanping_Zhushi_Pailou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Yuanping_Zhushi_Pailou.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/24822800",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Pailou in Yuanping, Shanxi, China. Dated back to Qing Dynasty, this Pailou was erected in praise of Wu Fangchou's mother, who became a widow at 28, didn't remarry all her life and taught her son to become a officer holding a high status.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 31759606,
+        "ns": 6,
+        "title": "File:Tomb of Northern Qi Dynasty in Jiuyuangang, Xinzhou, Mural 29.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2025576,
+            "width": 1600,
+            "height": 1199,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg/500px-Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg/1280px-Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg/500px-Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg/1280px-Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang,_Xinzhou,_Mural_29.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/31759606",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Mural from a tomb of Northern Qi Dynasty in Jiuyuangang, Xinzhou",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Paintings from Northern Qi Dynasty",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 33740983,
+        "ns": 6,
+        "title": "File:ChinaLinfenQuwo.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64731,
+            "width": 445,
+            "height": 393,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/ChinaLinfenQuwo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 500,
+            "thumbheight": 442,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/ChinaLinfenQuwo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 442
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/ChinaLinfenQuwo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaLinfenQuwo.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33740983",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Quwo (曲沃) county in Linfen City, Shanxi, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 33806828,
+        "ns": 6,
+        "title": "File:ChinaYunchengPinglu.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 61814,
+            "width": 467,
+            "height": 387,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/ChinaYunchengPinglu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 500,
+            "thumbheight": 414,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/ChinaYunchengPinglu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 414
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/ChinaYunchengPinglu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaYunchengPinglu.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33806828",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Pinglu (平陸／平陆) county in Yuncheng City, Shanxi, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 33806831,
+        "ns": 6,
+        "title": "File:ChinaYunchengXia.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 62185,
+            "width": 467,
+            "height": 387,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ChinaYunchengXia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 500,
+            "thumbheight": 414,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ChinaYunchengXia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 414
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ChinaYunchengXia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaYunchengXia.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33806831",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Xia county in Yuncheng City, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 33806836,
+        "ns": 6,
+        "title": "File:ChinaYunchengYuanqu.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 62157,
+            "width": 467,
+            "height": 387,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/5/57/ChinaYunchengYuanqu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 500,
+            "thumbheight": 414,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/ChinaYunchengYuanqu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 414
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/ChinaYunchengYuanqu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaYunchengYuanqu.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33806836",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Yuanqu (垣曲) county in Yuncheng City, Shanxi Province, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 34000821,
+        "ns": 6,
+        "title": "File:ChinaXinzhouBaode.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64796,
+            "width": 564,
+            "height": 352,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/ChinaXinzhouBaode.png/500px-ChinaXinzhouBaode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 312,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ChinaXinzhouBaode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/ChinaXinzhouBaode.png/500px-ChinaXinzhouBaode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 312,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ChinaXinzhouBaode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ChinaXinzhouBaode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaXinzhouBaode.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34000821",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Baode (保德) county in Xinzhou City, Henan, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 34000862,
+        "ns": 6,
+        "title": "File:ChinaXinzhouJingle.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64347,
+            "width": 564,
+            "height": 352,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/ChinaXinzhouJingle.png/500px-ChinaXinzhouJingle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 312,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/8/8d/ChinaXinzhouJingle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/ChinaXinzhouJingle.png/500px-ChinaXinzhouJingle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 312,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/8/8d/ChinaXinzhouJingle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/ChinaXinzhouJingle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaXinzhouJingle.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34000862",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Jingle (靜樂／静乐) county in Xinzhou City, Shanxi, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 34000865,
+        "ns": 6,
+        "title": "File:ChinaXinzhouKelan.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 65258,
+            "width": 564,
+            "height": 352,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/ChinaXinzhouKelan.png/500px-ChinaXinzhouKelan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 312,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/5e/ChinaXinzhouKelan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/ChinaXinzhouKelan.png/500px-ChinaXinzhouKelan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 312,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/5e/ChinaXinzhouKelan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/ChinaXinzhouKelan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:ChinaXinzhouKelan.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34000865",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Location of Kelan (岢嵐／岢岚) county in Xinzhou City, Shanxi, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slb_nsk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slb nsk (page does not exist)\">Slb nsk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      {
+        "pageid": 50447550,
+        "ns": 6,
+        "title": "File:Ningwu, Xinzhou, Shanxi, China - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 84016,
+            "width": 600,
+            "height": 450,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ningwu%2C_Xinzhou%2C_Shanxi%2C_China_-_panoramio.jpg/500px-Ningwu%2C_Xinzhou%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ningwu%2C_Xinzhou%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ningwu%2C_Xinzhou%2C_Shanxi%2C_China_-_panoramio.jpg/500px-Ningwu%2C_Xinzhou%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ningwu%2C_Xinzhou%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ningwu%2C_Xinzhou%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ningwu,_Xinzhou,_Shanxi,_China_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/50447550",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "38.899851",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "112.103119",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Ningwu, Xinzhou, Shanxi, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161013002637/http://www.panoramio.com/user/2331267?with_photo_id=14833167\">ncx</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 54165558,
+        "ns": 6,
+        "title": "File:Shanxi Hequ - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2281008,
+            "width": 2000,
+            "height": 1131,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Shanxi_Hequ_-_panoramio.jpg/500px-Shanxi_Hequ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 283,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Shanxi_Hequ_-_panoramio.jpg/1280px-Shanxi_Hequ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Shanxi_Hequ_-_panoramio.jpg/500px-Shanxi_Hequ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 283,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Shanxi_Hequ_-_panoramio.jpg/1280px-Shanxi_Hequ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Shanxi_Hequ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Shanxi_Hequ_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/54165558",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "39.386513",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "111.094092",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Shanxi Hequ",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161021060055/http://www.panoramio.com/user/3672044?with_photo_id=60083572\">黄河山曲</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 54647681,
+        "ns": 6,
+        "title": "File:五寨后店坪村——2012-04-30 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1278641,
+            "width": 1200,
+            "height": 800,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg/500px-%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 333,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg/500px-%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 333,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%AF%A8%E5%90%8E%E5%BA%97%E5%9D%AA%E6%9D%91%E2%80%94%E2%80%942012-04-30_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/54647681",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "38.796251",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "111.908098",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "五寨后店坪村——2012/04/30",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161025040602/http://www.panoramio.com/user/3672044?with_photo_id=71329717\">黄河山曲</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 54725984,
+        "ns": 6,
+        "title": "File:晋北古城门偏关头——2012-05-22 - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 986201,
+            "width": 867,
+            "height": 1300,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg/500px-%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 750,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg/500px-%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 750,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%99%8B%E5%8C%97%E5%8F%A4%E5%9F%8E%E9%97%A8%E5%81%8F%E5%85%B3%E5%A4%B4%E2%80%94%E2%80%942012-05-22_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/54725984",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "39.436212",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "111.492117",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​晋北古城门偏关头——2012/05/22",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161026203633/http://www.panoramio.com/user/3672044?with_photo_id=72654199\">黄河山曲</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 56367472,
+        "ns": 6,
+        "title": "File:Hejin, Yuncheng, Shanxi, China - panoramio.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2540960,
+            "width": 3264,
+            "height": 2448,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg/500px-Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg/1280px-Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg/500px-Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg/1280px-Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Hejin%2C_Yuncheng%2C_Shanxi%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Hejin,_Yuncheng,_Shanxi,_China_-_panoramio.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56367472",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "35.596667",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "110.648833",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Hejin, Yuncheng, Shanxi, China",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161024215327/http://www.panoramio.com/user/6159083?with_photo_id=88366127\">ping lin</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 176332259,
+        "ns": 6,
+        "title": "File:神池 毛主席路居馆 02.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4509197,
+            "width": 4096,
+            "height": 3072,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg/500px-%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 500,
+            "thumbheight": 375,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg/1280px-%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg/500px-%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 500,
+              "height": 375,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg/1280px-%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E6%B1%A0_%E6%AF%9B%E4%B8%BB%E5%B8%AD%E8%B7%AF%E5%B1%85%E9%A6%86_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/176332259",
+            "extmetadata": {
+              "GPSLatitude": {
+                "value": "39.087104",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "112.188901",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "​忻州市神池县毛主席路居馆",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Liuxingy\" title=\"User:Liuxingy\">Liuxingy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    ]
+  }
+}

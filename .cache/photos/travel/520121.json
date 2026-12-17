@@ -1,0 +1,18 @@
+{
+  "file": "place-520121.jpg",
+  "caption": "南江大峡谷",
+  "attraction": "南江大峡谷",
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn5346753448",
+  "source_image": "https://img1.baidu.com/it/u=818473633,1128871&fm=253&fmt=auto&app=138&f=JPEG?w=668&h=500",
+  "sha256": "37d308a6e5cb7d03e4b75c196cae5232c0c315016d849f6724235d9b959ddc0b",
+  "width": 668,
+  "height": 500,
+  "title": "贵州南江大峡谷景区(贵州开阳)",
+  "gcj02": [
+    106.9713222,
+    26.9417416
+  ],
+  "precision": "exact"
+}

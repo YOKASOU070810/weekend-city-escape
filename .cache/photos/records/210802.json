@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-210802.jpg",
+    "image_caption": "站前区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhanqian,_Yingkou,_Liaoning,_China_-_panoramio_-_Matthew_Summerton_(2).jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E7%AB%99%E5%89%8D%E5%8C%BA"
+  },
+  "credit": {
+    "original": "Zhanqian, Yingkou, Liaoning, China - panoramio - Matthew Summerton (2).jpg",
+    "author": "Matthew Summerton",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhanqian,_Yingkou,_Liaoning,_China_-_panoramio_-_Matthew_Summerton_(2).jpg",
+    "file": "county-210802.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E7%AB%99%E5%89%8D%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

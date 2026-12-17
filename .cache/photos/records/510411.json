@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510411.webp",
+    "image_caption": "迤沙拉",
+    "source": "https://commons.wikimedia.org/wiki/File:Qis%27_Yard_2020A.jpg",
+    "evidence": "https://www.atlasofchina.com/places/panzhihua-yishala-village/",
+    "attraction": "迤沙拉"
+  },
+  "credit": {
+    "file": "county-510411.webp",
+    "original": "Yishala Village (迤沙拉)",
+    "author": "Zhangzj cet",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Qis%27_Yard_2020A.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/panzhihua-yishala-village/",
+    "source_image": "https://www.atlasofchina.com/media/sites/panzhihua-yishala-village.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

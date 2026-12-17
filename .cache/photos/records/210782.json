@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-210782.webp",
+    "image_caption": "北镇庙",
+    "source": "https://commons.wikimedia.org/wiki/File:Beizhen_Temple_2011-08.JPG",
+    "evidence": "https://www.atlasofchina.com/places/beizhen-beizhen-temple/",
+    "attraction": "北镇庙"
+  },
+  "credit": {
+    "file": "county-210782.webp",
+    "original": "Beizhen Temple (北镇庙)",
+    "author": "猫猫的日记本",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beizhen_Temple_2011-08.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/beizhen-beizhen-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/beizhen-beizhen-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

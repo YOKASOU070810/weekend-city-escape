@@ -1,0 +1,18 @@
+{
+  "file": "place-321322.jpg",
+  "caption": "宿迁市沙滩公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/x4bf69b257b11",
+  "source_image": "https://img1.baidu.com/it/u=276795947,360208824&fm=253&fmt=auto&app=138&f=JPEG?w=667&h=500",
+  "sha256": "61c80cf2cb6af5d3c86af327c61952af5db641e48a23ec54b7bdf4208e68b4b8",
+  "width": 667,
+  "height": 500,
+  "title": "便捷的交通与停车骆马湖沙滩公园距离宿迁市区仅约10公里,交通便利",
+  "gcj02": [
+    118.663887,
+    34.1651758
+  ],
+  "precision": "geocoded"
+}

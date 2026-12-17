@@ -1,0 +1,18 @@
+{
+  "file": "place-230524.jpg",
+  "caption": "南山公园旅游景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn13287516901",
+  "source_image": "https://img0.baidu.com/it/u=213318210,3242059888&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+  "sha256": "2258f916b5b0d13040a51f36778a84b9e3b1f8ee603d4ff23daefca0973ae72d",
+  "width": 500,
+  "height": 667,
+  "title": "📍核心坐标:双鸭山市饶河县城南,导航直接搜\"南山风景区-南山公园",
+  "gcj02": [
+    134.0296206,
+    46.7960391
+  ],
+  "precision": "exact"
+}

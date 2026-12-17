@@ -1,0 +1,18 @@
+{
+  "file": "place-150702.jpg",
+  "caption": "西山公园博物馆",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw1423502556",
+  "source_image": "https://img2.baidu.com/it/u=2751575774,978671521&fm=253&fmt=auto&app=138&f=JPEG?w=713&h=475",
+  "sha256": "50f647f9da1e2aa0a4d86b0f40ba83a26ae382a1569b48367f99c82687b519e1",
+  "width": 713,
+  "height": 475,
+  "title": "08:00到17:30开放,门票28海拉尔西山国家森林公园海拉尔区西山森林",
+  "gcj02": [
+    119.7307478,
+    49.2138729
+  ],
+  "precision": "exact"
+}

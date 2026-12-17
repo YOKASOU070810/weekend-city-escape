@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-341602.webp",
+    "image_caption": "亳州古地道",
+    "source": "https://commons.wikimedia.org/wiki/File:20260210_Ancient_Tunnels_of_Bozhou_02.jpg",
+    "evidence": "https://www.atlasofchina.com/places/bozhou-ancient-tunnels/",
+    "attraction": "亳州古地道"
+  },
+  "credit": {
+    "file": "county-341602.webp",
+    "original": "Ancient Tunnels of Bozhou (Cao Cao's Troop Tunnel) (亳州古地道)",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20260210_Ancient_Tunnels_of_Bozhou_02.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/bozhou-ancient-tunnels/",
+    "source_image": "https://www.atlasofchina.com/media/sites/bozhou-ancient-tunnels.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

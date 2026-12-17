@@ -1,0 +1,18 @@
+{
+  "file": "place-530922.jpg",
+  "caption": "云县滨河公园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "card.weibo.com",
+  "source": "https://mapi.aabb.live/a/osmw1390005802",
+  "source_image": "https://img2.baidu.com/it/u=2144658186,1992390624&fm=253&fmt=auto&app=138&f=JPEG?w=753&h=500",
+  "sha256": "7d52ce74d4f723133573bef78c10f8a5b33a4d739ae8b8c74880672aa156d426",
+  "width": 753,
+  "height": 500,
+  "title": "云县滨河公园广场县标",
+  "gcj02": [
+    100.1351585,
+    24.4449525
+  ],
+  "precision": "exact"
+}

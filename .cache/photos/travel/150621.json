@@ -1,0 +1,18 @@
+{
+  "file": "place-150621.jpg",
+  "caption": "鄂尔多斯市响沙湾旅游景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/x7f9796df988e",
+  "source_image": "https://img1.baidu.com/it/u=1498104146,304281456&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "dca233e4afc64ea73744091f02e4589cf9dc55bc15d033e6edcfc29cca45a79c",
+  "width": 750,
+  "height": 500,
+  "title": "鄂尔多斯市响沙湾旅游景区",
+  "gcj02": [
+    109.9289615,
+    40.1609546
+  ],
+  "precision": "geocoded"
+}

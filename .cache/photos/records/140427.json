@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140427.jpg",
+    "image_caption": "壶关县实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:20260827_Taihang_Grand_Canyon_02.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E5%A3%B6%E5%85%B3%E5%8E%BF"
+  },
+  "credit": {
+    "original": "20260827 Taihang Grand Canyon 02.jpg",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20260827_Taihang_Grand_Canyon_02.jpg",
+    "file": "county-140427.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E5%A3%B6%E5%85%B3%E5%8E%BF",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

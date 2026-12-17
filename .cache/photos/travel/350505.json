@@ -1,0 +1,18 @@
+{
+  "file": "place-350505.jpg",
+  "caption": "东岳庙",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "mbd.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn10825085059",
+  "source_image": "https://img0.baidu.com/it/u=1115140788,4280165049&fm=253&fmt=auto&app=138&f=JPEG?w=686&h=500",
+  "sha256": "ab6f272d55b6fe81984329e2e0fafa86dedfffedf33aba1c4077fe3e86a7059a",
+  "width": 686,
+  "height": 500,
+  "title": "建瓯东岳庙位于福建省建瓯市建安街道东门村城东郊,始建于晋代,黑于",
+  "gcj02": [
+    118.9608723,
+    25.1183916
+  ],
+  "precision": "exact"
+}

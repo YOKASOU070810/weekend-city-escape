@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-140921.webp",
+    "image_caption": "阎家大院",
+    "source": "https://commons.wikimedia.org/wiki/File:Dingxiang_Yan_Xishan_Jiuju_2013.08.28_15-27-08.jpg",
+    "evidence": "https://www.atlasofchina.com/places/dingxiang-yan-xishan-residence/",
+    "attraction": "阎家大院"
+  },
+  "credit": {
+    "file": "county-140921.webp",
+    "original": "Former Residence of Yan Xishan, Hebian (阎家大院)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dingxiang_Yan_Xishan_Jiuju_2013.08.28_15-27-08.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/dingxiang-yan-xishan-residence/",
+    "source_image": "https://www.atlasofchina.com/media/sites/dingxiang-yan-xishan-residence.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-510903.webp",
+    "image_caption": "广德寺",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%BE%B7%E5%AF%BA_%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF.JPG",
+    "evidence": "https://www.atlasofchina.com/places/suining-guangde-temple/",
+    "attraction": "广德寺"
+  },
+  "credit": {
+    "file": "county-510903.webp",
+    "original": "Guangde Temple, Suining (广德寺)",
+    "author": "Nekitarc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%BE%B7%E5%AF%BA_%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/suining-guangde-temple/",
+    "source_image": "https://www.atlasofchina.com/media/sites/suining-guangde-temple.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

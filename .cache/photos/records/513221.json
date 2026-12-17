@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-513221.webp",
+    "image_caption": "姜维城遗址",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A7%9C%E7%BB%B4%E5%9F%8E%E9%81%97%E5%9D%80%E5%9B%BD%E4%BF%9D%E7%A2%91.JPG",
+    "evidence": "https://www.atlasofchina.com/places/wenchuan-jiangweicheng/",
+    "attraction": "姜维城遗址"
+  },
+  "credit": {
+    "file": "county-513221.webp",
+    "original": "Jiangweicheng Site, Weizhou (姜维城遗址)",
+    "author": "Nekitarc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A7%9C%E7%BB%B4%E5%9F%8E%E9%81%97%E5%9D%80%E5%9B%BD%E4%BF%9D%E7%A2%91.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/wenchuan-jiangweicheng/",
+    "source_image": "https://www.atlasofchina.com/media/sites/wenchuan-jiangweicheng.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

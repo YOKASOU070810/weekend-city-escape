@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-420503.webp",
+    "image_caption": "宜昌天然塔",
+    "source": "https://commons.wikimedia.org/wiki/File:Tianran_Pagoda.jpg",
+    "evidence": "https://www.atlasofchina.com/places/yichang-tianran-pagoda/",
+    "attraction": "宜昌天然塔"
+  },
+  "credit": {
+    "file": "county-420503.webp",
+    "original": "Tianran Pagoda (宜昌天然塔)",
+    "author": "Fxqf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tianran_Pagoda.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yichang-tianran-pagoda/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yichang-tianran-pagoda.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

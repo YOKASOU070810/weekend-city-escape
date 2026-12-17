@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320213.webp",
+    "image_caption": "大窑路窑群遗址",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuxi_Dayaolu_Yaoqun_Yizhi_2015.04.24_17-44-59.jpg",
+    "evidence": "https://www.atlasofchina.com/places/wuxi-dayao-road-kilns/",
+    "attraction": "大窑路窑群遗址"
+  },
+  "credit": {
+    "file": "county-320213.webp",
+    "original": "Dayao Road Kiln Sites (Wuxi Kiln Ruins Museum) (大窑路窑群遗址)",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuxi_Dayaolu_Yaoqun_Yizhi_2015.04.24_17-44-59.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/wuxi-dayao-road-kilns/",
+    "source_image": "https://www.atlasofchina.com/media/sites/wuxi-dayao-road-kilns.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

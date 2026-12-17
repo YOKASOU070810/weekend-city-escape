@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-150102.webp",
+    "image_caption": "和硕恪靖公主府",
+    "source": "https://commons.wikimedia.org/wiki/File:Gongzhufu1.JPG",
+    "evidence": "https://www.atlasofchina.com/places/hohhot-princess-kejing-residence/",
+    "attraction": "和硕恪靖公主府"
+  },
+  "credit": {
+    "file": "county-150102.webp",
+    "original": "Residence of Gurun Princess Kejing (和硕恪靖公主府)",
+    "author": "Mongol",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gongzhufu1.JPG",
+    "photo_evidence": "https://www.atlasofchina.com/places/hohhot-princess-kejing-residence/",
+    "source_image": "https://www.atlasofchina.com/media/sites/hohhot-princess-kejing-residence.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 18731,
+        "ns": 0,
+        "title": "原平市",
+        "pageimage": "Yuanping_Zhushi_Pailou.jpg",
+        "pageprops": {
+          "page_image_free": "Yuanping_Zhushi_Pailou.jpg",
+          "wikibase_item": "Q1331388"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouYuanping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Expwy G55 sign no name.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 108(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 208(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 338(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shoudou 206(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shoudou 305(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shoudou 310(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yuanping Zhushi Pailou.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 44679,
+        "ns": 0,
+        "title": "曲沃县",
+        "pageimage": "ChinaLinfenQuwo.png",
+        "pageprops": {
+          "page_image_free": "ChinaLinfenQuwo.png",
+          "wikibase_item": "Q1332080"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Linfen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaLinfenQuwo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 264083,
+        "ns": 0,
+        "title": "岢岚县",
+        "pageimage": "ChinaXinzhouKelan.png",
+        "pageprops": {
+          "page_image_free": "ChinaXinzhouKelan.png",
+          "wikibase_item": "Q522796"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouKelan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 209(China).svg"
+          }
+        ]
+      },
+      {
+        "pageid": 264093,
+        "ns": 0,
+        "title": "保德县",
+        "pageimage": "ChinaXinzhouBaode.png",
+        "pageprops": {
+          "page_image_free": "ChinaXinzhouBaode.png",
+          "wikibase_item": "Q807061"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouBaode.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 338(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 264097,
+        "ns": 0,
+        "title": "河曲县",
+        "pageimage": "Shanxi_Hequ_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "Shanxi_Hequ_-_panoramio.jpg",
+          "wikibase_item": "Q1197337"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouHequ.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 336(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shanxi Hequ - panoramio.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 264106,
+        "ns": 0,
+        "title": "静乐县",
+        "pageimage": "ChinaXinzhouJingle.png",
+        "pageprops": {
+          "page_image_free": "ChinaXinzhouJingle.png",
+          "wikibase_item": "Q174034"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouJingle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 241(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 337(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 264109,
+        "ns": 0,
+        "title": "宁武县",
+        "pageimage": "Ningwu,_Xinzhou,_Shanxi,_China_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "Ningwu,_Xinzhou,_Shanxi,_China_-_panoramio.jpg",
+          "wikibase_item": "Q1197343"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouNingwu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 241(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 338(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ningwu, Xinzhou, Shanxi, China - panoramio.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 264112,
+        "ns": 0,
+        "title": "偏关县",
+        "pageimage": "晋北古城门偏关头——2012-05-22_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "晋北古城门偏关头——2012-05-22_-_panoramio.jpg",
+          "wikibase_item": "Q1197136"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouPianguan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 209(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 336(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:晋北古城门偏关头——2012-05-22 - panoramio.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 264120,
+        "ns": 0,
+        "title": "五寨县",
+        "pageimage": "五寨后店坪村——2012-04-30_-_panoramio.jpg",
+        "pageprops": {
+          "page_image_free": "五寨后店坪村——2012-04-30_-_panoramio.jpg",
+          "wikibase_item": "Q1197081"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouWuzhai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 209(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:五寨后店坪村——2012-04-30 - panoramio.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 264123,
+        "ns": 0,
+        "title": "神池县",
+        "pageimage": "神池_毛主席路居馆_02.jpg",
+        "pageprops": {
+          "page_image_free": "神池_毛主席路居馆_02.jpg",
+          "wikibase_item": "Q1197034"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouShenchi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 338(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:神池 毛主席路居馆 02.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 264127,
+        "ns": 0,
+        "title": "忻府区",
+        "pageimage": "Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang,_Xinzhou,_Mural_29.jpg",
+        "pageprops": {
+          "page_image_free": "Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang,_Xinzhou,_Mural_29.jpg",
+          "wikibase_item": "Q1197357"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Xinzhou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaXinzhouXinfu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Shanxi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tomb of Northern Qi Dynasty in Jiuyuangang, Xinzhou, Mural 29.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

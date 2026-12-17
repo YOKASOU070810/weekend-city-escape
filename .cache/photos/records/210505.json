@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-210505.jpg",
+    "image_caption": "南芬区实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanfen,_Benxi,_Liaoning,_China_-_panoramio_(14).jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%8A%AC%E5%8C%BA"
+  },
+  "credit": {
+    "original": "Nanfen, Benxi, Liaoning, China - panoramio (14).jpg",
+    "author": "Tianhua Ju",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanfen,_Benxi,_Liaoning,_China_-_panoramio_(14).jpg",
+    "file": "county-210505.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%8A%AC%E5%8C%BA",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

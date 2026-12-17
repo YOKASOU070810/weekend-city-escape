@@ -1,0 +1,18 @@
+{
+  "file": "place-230110.jpg",
+  "caption": "北大荒博物馆",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw705616863",
+  "source_image": "https://img1.baidu.com/it/u=2550172269,2213611451&fm=253&fmt=auto&app=138&f=JPEG?w=657&h=500",
+  "sha256": "2b78232917a310f701f02eda6c2a292c1c4a997b20c52c268d071895a9837b73",
+  "width": 657,
+  "height": 500,
+  "title": " p data-id=\"gnx37sfkge\">北大荒博物馆位于哈尔滨市香坊区红旗大街",
+  "gcj02": [
+    126.693424,
+    45.7351473
+  ],
+  "precision": "exact"
+}

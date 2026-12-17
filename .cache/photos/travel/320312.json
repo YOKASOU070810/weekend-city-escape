@@ -1,0 +1,18 @@
+{
+  "file": "place-320312.jpg",
+  "caption": "徐州市悬水湖景区",
+  "attraction": "悬水湖",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/x74c8afefb9cf",
+  "source_image": "https://img1.baidu.com/it/u=2438919437,1613162055&fm=253&fmt=auto&app=138&f=JPEG?w=888&h=500",
+  "sha256": "3df95ee20145723b81250fa128cd3294815d35c126753babcbe7ac3e82265f45",
+  "width": 888,
+  "height": 500,
+  "title": "悬水湖:徐州城南的桃源秘境",
+  "gcj02": [
+    117.473506,
+    34.1592112
+  ],
+  "precision": "geocoded"
+}

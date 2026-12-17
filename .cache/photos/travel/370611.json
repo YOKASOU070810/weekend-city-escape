@@ -1,0 +1,18 @@
+{
+  "file": "place-370611.jpg",
+  "caption": "烟台鲁菜文化博物馆",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn10293136949",
+  "source_image": "https://img1.baidu.com/it/u=571468073,4264939472&fm=253&fmt=auto&app=138&f=JPEG?w=651&h=440",
+  "sha256": "b2f4e1ff7aff872701941322255fbe063328776bb4396389c2f304e986d19bfb",
+  "width": 651,
+  "height": 440,
+  "title": "烟台鲁菜文化博物馆",
+  "gcj02": [
+    121.2586601,
+    37.4807782
+  ],
+  "precision": "exact"
+}

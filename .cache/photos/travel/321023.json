@@ -1,0 +1,18 @@
+{
+  "file": "place-321023.jpg",
+  "caption": "宝应宁国寺",
+  "attraction": "宝应宁国寺",
+  "license": "网络来源（未核实授权）",
+  "publisher": "tianqi.fliggy.com",
+  "source": "https://mapi.aabb.live/a/osmw757398051",
+  "source_image": "https://img2.baidu.com/it/u=3776039657,2782038618&fm=253&fmt=auto&app=120&f=JPEG?w=667&h=500",
+  "sha256": "a73b1ca8c5c1dc98565a510e4f292aeec874ea874c746f43b2ec2c6ac77c9c4e",
+  "width": 667,
+  "height": 500,
+  "title": "宝应宁国寺景区天气预报",
+  "gcj02": [
+    119.3146532,
+    33.2321424
+  ],
+  "precision": "exact"
+}

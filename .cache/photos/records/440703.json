@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-440703.webp",
+    "image_caption": "江门市博物馆",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BE%A8%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+    "evidence": "https://www.atlasofchina.com/places/jiangmen-museum/",
+    "attraction": "江门市博物馆"
+  },
+  "credit": {
+    "file": "county-440703.webp",
+    "original": "Jiangmen Museum (Jiangmen Overseas Chinese Museum) (江门市博物馆)",
+    "author": "Lhzss8",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BE%A8%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/jiangmen-museum/",
+    "source_image": "https://www.atlasofchina.com/media/sites/jiangmen-museum.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

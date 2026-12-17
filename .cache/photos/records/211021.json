@@ -1,0 +1,19 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-211021.jpg",
+    "image_caption": "辽阳县实拍",
+    "source": "https://commons.wikimedia.org/wiki/File:Liaoyang_County01.jpg",
+    "evidence": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E9%98%B3%E5%8E%BF"
+  },
+  "credit": {
+    "original": "Liaoyang County01.jpg",
+    "author": "红烧腰果",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liaoyang_County01.jpg",
+    "file": "county-211021.jpg",
+    "modified": true,
+    "photo_evidence": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E9%98%B3%E5%8E%BF",
+    "changes": "使用维基共享资源提供的缩小版本"
+  }
+}

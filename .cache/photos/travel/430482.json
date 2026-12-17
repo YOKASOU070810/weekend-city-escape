@@ -1,0 +1,18 @@
+{
+  "file": "place-430482.jpg",
+  "caption": "东风广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "qy.gzl.com.cn",
+  "source": "https://mapi.aabb.live/a/osmw810106177",
+  "source_image": "https://img0.baidu.com/it/u=2133217165,1404327078&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+  "sha256": "420db3a703b57d5ba32256ef84153aa346a2a71eb95c7c5aa3d58803990bd155",
+  "width": 750,
+  "height": 500,
+  "title": "绿意·雅致酒店 (常宁东风广场店)",
+  "gcj02": [
+    112.3994128,
+    26.4088315
+  ],
+  "precision": "exact"
+}

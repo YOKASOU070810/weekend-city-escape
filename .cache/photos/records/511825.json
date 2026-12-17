@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-511825.webp",
+    "image_caption": "二郎山·喇叭河",
+    "source": "https://commons.wikimedia.org/wiki/File:Erlang_Mountain_Tunnel_(G318).jpg",
+    "evidence": "https://www.atlasofchina.com/places/tianquan-labahe-erlang-mountain/",
+    "attraction": "二郎山·喇叭河"
+  },
+  "credit": {
+    "file": "county-511825.webp",
+    "original": "Labahe & Mount Erlang (二郎山·喇叭河)",
+    "author": "xue siyang (df45086)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Erlang_Mountain_Tunnel_(G318).jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/tianquan-labahe-erlang-mountain/",
+    "source_image": "https://www.atlasofchina.com/media/sites/tianquan-labahe-erlang-mountain.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

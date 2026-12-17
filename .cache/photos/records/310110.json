@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-310110.webp",
+    "image_caption": "杨树浦水厂",
+    "source": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+    "evidence": "https://www.atlasofchina.com/places/yangpu-yangshupu-waterworks/",
+    "attraction": "杨树浦水厂"
+  },
+  "credit": {
+    "file": "county-310110.webp",
+    "original": "Yangshupu Waterworks (杨树浦水厂)",
+    "author": "Poiuytre",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/yangpu-yangshupu-waterworks/",
+    "source_image": "https://www.atlasofchina.com/media/sites/yangpu-yangshupu-waterworks.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

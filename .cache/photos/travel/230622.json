@@ -1,0 +1,18 @@
+{
+  "file": "place-230622.jpg",
+  "caption": "人民广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw1014988757",
+  "source_image": "https://img1.baidu.com/it/u=3499081168,104365523&fm=253&fmt=auto&app=138&f=JPEG?w=640&h=304",
+  "sha256": "52a6dcb18d73ab75fbc1128bfb0acca9b230c77d0f2a574f653365b2983ec0e9",
+  "width": 640,
+  "height": 304,
+  "title": "肇源县-人民广场",
+  "gcj02": [
+    124.4039207,
+    45.7165396
+  ],
+  "precision": "exact"
+}

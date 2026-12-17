@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320685.webp",
+    "image_caption": "青墩遗址",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%A2%A9%E9%81%97%E5%9D%80.jpg",
+    "evidence": "https://www.atlasofchina.com/places/haian-qingdun-site/",
+    "attraction": "青墩遗址"
+  },
+  "credit": {
+    "file": "county-320685.webp",
+    "original": "Qingdun Neolithic Site (青墩遗址)",
+    "author": "Howhowforever",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%A2%A9%E9%81%97%E5%9D%80.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/haian-qingdun-site/",
+    "source_image": "https://www.atlasofchina.com/media/sites/haian-qingdun-site.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

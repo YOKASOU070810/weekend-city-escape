@@ -1,0 +1,503 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49199,
+        "ns": 0,
+        "title": "方正县",
+        "pageimage": "方正地区日本人公墓A096233.jpg",
+        "pageprops": {
+          "page_image_free": "方正地区日本人公墓A096233.jpg",
+          "wikibase_item": "Q524160"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinFangzheng.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 221(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 229(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Republic of China edcp location map (disputed territories) Sungkiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:方正地区日本人公墓A096233.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 51340,
+        "ns": 0,
+        "title": "呼兰区",
+        "pageimage": "萧红故居内的厢房.JPG",
+        "pageprops": {
+          "page_image_free": "萧红故居内的厢房.JPG",
+          "wikibase_item": "Q1027409"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinHulan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Expwy G10 sign no name.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Expwy G1111 sign no name.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 222(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikisource-logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:萧红故居内的厢房.JPG"
+          }
+        ]
+      },
+      {
+        "pageid": 52713,
+        "ns": 0,
+        "title": "阿城区",
+        "pageimage": "玉泉站前6300119.jpg",
+        "pageprops": {
+          "page_image_free": "玉泉站前6300119.jpg",
+          "wikibase_item": "Q145263"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinAcheng.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 301(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikisource-logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:亜細亜大観 09 013 \"殷盛の城街 （阿城）\".jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:玉泉站前6300119.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 147349,
+        "ns": 0,
+        "title": "双城区",
+        "pageimage": "Shuangcheng_North_Railway_Station.jpg",
+        "pageprops": {
+          "page_image_free": "Shuangcheng_North_Railway_Station.jpg",
+          "wikibase_item": "Q1000142"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinShuangcheng.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Railways.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 102(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shuangcheng North Railway Station.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikisource-logo.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 188163,
+        "ns": 0,
+        "title": "道里区",
+        "pageimage": "道里_August_2016_in_China.jpg",
+        "coordinates": [
+          {
+            "lat": 45.75583333,
+            "lon": 126.61694444,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "pageprops": {
+          "page_image_free": "道里_August_2016_in_China.jpg",
+          "wikibase_item": "Q1165422"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinDaoli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Harbin kitaisukaya 1940's.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Harbin nightly view by TroyParfitt.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zh conversion icon m.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ソフィスカヤ寺院・聖索菲亜教堂.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:道里 August 2016 in China.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 188166,
+        "ns": 0,
+        "title": "香坊区",
+        "pageimage": "Xiangfang_railway_station_harbin.jpg",
+        "pageprops": {
+          "page_image_free": "Xiangfang_railway_station_harbin.jpg",
+          "wikibase_item": "Q55196"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinXiangfang.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Edit-clear.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xiangfang railway station harbin.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 188167,
+        "ns": 0,
+        "title": "道外区",
+        "pageimage": "道外_August_2016_in_China.jpg",
+        "coordinates": [
+          {
+            "lat": 45.79194444,
+            "lon": 126.64888889,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "pageprops": {
+          "page_image_free": "道外_August_2016_in_China.jpg",
+          "wikibase_item": "Q1027397"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinDaowai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wikisource-logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:亜細亜大観 02 047 \"雨の傳家甸埠頭 （ハルピン）\".jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:道外 August 2016 in China.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 189096,
+        "ns": 0,
+        "title": "宾县",
+        "pageimage": "ChinaHarbinBinxian.png",
+        "pageprops": {
+          "page_image_free": "ChinaHarbinBinxian.png",
+          "wikibase_item": "Q863489"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinBinxian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 221(China).svg"
+          }
+        ]
+      },
+      {
+        "pageid": 189098,
+        "ns": 0,
+        "title": "依兰县",
+        "pageimage": "ChinaHarbinYilan.png",
+        "coordinates": [
+          {
+            "lat": 46.33333333,
+            "lon": 129.56666667,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "pageprops": {
+          "page_image_free": "ChinaHarbinYilan.png",
+          "wikibase_item": "Q1027304"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinYilan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 221(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokudou 229(China).svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Republic of China edcp location map (disputed territories) Hokiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stielers Handatlas 1891 62 NE.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 189099,
+        "ns": 0,
+        "title": "巴彦县",
+        "pageimage": "巴彦县_(29523552006).jpg",
+        "pageprops": {
+          "page_image_free": "巴彦县_(29523552006).jpg",
+          "wikibase_item": "Q812096"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Harbin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaHarbinBayan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Heilongjiang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:巴彦县 (29523552006).jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 202335,
+        "ns": 0,
+        "title": "汪清县",
+        "pageimage": "Jiefang_Avenue,_Wangqing_1.jpg",
+        "pageprops": {
+          "page_image_free": "Jiefang_Avenue,_Wangqing_1.jpg",
+          "wikibase_item": "Q699138"
+        },
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Administrative Division Yanbian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChinaYanbianWangqing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Jilin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Disambig gray.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dongman Kangzhan Memorial Hall 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jiefang Avenue, Wangqing 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Symbol list class.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Views of Wangqing.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wangqing Bridge 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wangqing River 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:中国朝鲜族农乐舞展示馆.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:汪清县普门寺全铜观音殿.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:汪清县解放大路.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-530721.webp",
+    "image_caption": "白沙壁画",
+    "source": "https://commons.wikimedia.org/wiki/File:Dabaoji_Gong.jpg",
+    "evidence": "https://www.atlasofchina.com/places/lijiang-baisha-murals/",
+    "attraction": "白沙壁画"
+  },
+  "credit": {
+    "file": "county-530721.webp",
+    "original": "Baisha Murals and Dabaoji Palace (白沙壁画)",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dabaoji_Gong.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/lijiang-baisha-murals/",
+    "source_image": "https://www.atlasofchina.com/media/sites/lijiang-baisha-murals.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

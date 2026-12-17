@@ -1,0 +1,18 @@
+{
+  "file": "place-130435.jpg",
+  "caption": "曲周县农大园景区",
+  "attraction": "曲周县农大园景区",
+  "license": "网络来源（未核实授权）",
+  "publisher": "wgl.hd.gov.cn",
+  "source": "https://mapi.aabb.live/a/x50a2b0dff016",
+  "source_image": "https://img2.baidu.com/it/u=3467374682,4027285925&fm=253&fmt=auto&app=138&f=JPEG?w=948&h=437",
+  "sha256": "9fc393fc82341d8f529318fa249e544783ea756ee446d1dd05832cda1abdf32a",
+  "width": 948,
+  "height": 437,
+  "title": "曲周农大园",
+  "gcj02": [
+    115.0161583,
+    36.8636304
+  ],
+  "precision": "geocoded"
+}

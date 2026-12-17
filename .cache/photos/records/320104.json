@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320104.webp",
+    "image_caption": "朝天宫",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E5%A4%A9%E5%AE%AB%C2%B7%E5%8D%97%E4%BA%AC%C2%B7%E8%88%AA%E6%8B%8D.jpg",
+    "evidence": "https://www.atlasofchina.com/places/nanjing-chaotian-palace/",
+    "attraction": "朝天宫"
+  },
+  "credit": {
+    "file": "county-320104.webp",
+    "original": "Chaotian Palace (朝天宫)",
+    "author": "Legolas1024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E5%A4%A9%E5%AE%AB%C2%B7%E5%8D%97%E4%BA%AC%C2%B7%E8%88%AA%E6%8B%8D.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/nanjing-chaotian-palace/",
+    "source_image": "https://www.atlasofchina.com/media/sites/nanjing-chaotian-palace.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

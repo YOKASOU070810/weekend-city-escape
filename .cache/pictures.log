@@ -1,0 +1,4 @@
+Counter({'ok': 37, 'failed': 3})
+Counter({'ok': 75, 'failed': 5})
+Counter({'ok': 110, 'failed': 10})
+Counter({'ok': 142, 'failed': 12})

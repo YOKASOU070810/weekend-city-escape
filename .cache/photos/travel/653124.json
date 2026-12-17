@@ -1,0 +1,18 @@
+{
+  "file": "place-653124.jpg",
+  "caption": "喀什地区金湖杨景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "baike.baidu.com",
+  "source": "https://mapi.aabb.live/a/xbeb5ba03a2e3",
+  "source_image": "https://img0.baidu.com/it/u=1701208847,2102030618&fm=253&fmt=auto&app=138&f=JPEG?w=759&h=500",
+  "sha256": "1d28443e2d4a421cd9689d8afcbd6520c60b74921f8fe52c95543648874302bc",
+  "width": 759,
+  "height": 500,
+  "title": "喀什地区金湖杨景区",
+  "gcj02": [
+    76.9810877,
+    38.0300674
+  ],
+  "precision": "geocoded"
+}

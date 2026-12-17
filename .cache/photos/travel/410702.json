@@ -1,0 +1,18 @@
+{
+  "file": "place-410702.jpg",
+  "caption": "文化广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.meipian.cn",
+  "source": "https://mapi.aabb.live/a/osmw706069283",
+  "source_image": "https://img2.baidu.com/it/u=3280015480,2432105275&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=375",
+  "sha256": "425a1bbf2d2096acc8366fa64c43f31148f20fb8400c292a341274ccf8c2b696",
+  "width": 500,
+  "height": 375,
+  "title": "凤泉市民文化广场",
+  "gcj02": [
+    113.8747119,
+    35.2826439
+  ],
+  "precision": "exact"
+}

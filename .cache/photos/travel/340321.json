@@ -1,0 +1,18 @@
+{
+  "file": "place-340321.jpg",
+  "caption": "大禹文化广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "map.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmw590912122",
+  "source_image": "https://img0.baidu.com/it/u=3904005732,4275242441&fm=253&fmt=auto&app=138&f=JPEG?w=668&h=500",
+  "sha256": "8bc0306d1cc437ed7e8d5c2d6fdbbb48939eedcd22fc513b53ad229a9313dfdb",
+  "width": 668,
+  "height": 500,
+  "title": "大禹文化广场",
+  "gcj02": [
+    117.2048406,
+    32.9683693
+  ],
+  "precision": "exact"
+}

@@ -1,0 +1,16 @@
+493 snacks to check
+Missing 河间驴肉火烧 https://www.tesegu.com/techan/28487.html OSError image file is truncated (8 bytes not processed)
+40 Counter({'ok': 39, 'failed': 1})
+80 Counter({'ok': 79, 'failed': 1})
+120 Counter({'ok': 119, 'failed': 1})
+160 Counter({'ok': 159, 'failed': 1})
+200 Counter({'ok': 199, 'failed': 1})
+Missing 开封杏仁茶 https://www.tesegu.com/techan/50213.html UnidentifiedImageError cannot identify image file <_io.BytesIO object at 0x000001E8F046A020>
+240 Counter({'ok': 238, 'failed': 2})
+280 Counter({'ok': 278, 'failed': 2})
+320 Counter({'ok': 318, 'failed': 2})
+360 Counter({'ok': 358, 'failed': 2})
+400 Counter({'ok': 398, 'failed': 2})
+440 Counter({'ok': 438, 'failed': 2})
+480 Counter({'ok': 478, 'failed': 2})
+Counter({'ok': 491, 'failed': 2})

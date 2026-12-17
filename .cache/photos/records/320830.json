@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-320830.webp",
+    "image_caption": "明祖陵",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BB%BA%E6%98%8E%E7%A5%96%E9%99%B5%E5%8D%97%E7%BA%A2%E9%97%A8_%E8%A1%8C%E6%91%84%E6%A2%93%E5%9C%B0.jpg",
+    "evidence": "https://www.atlasofchina.com/places/xuyi-ming-ancestors-mausoleum/",
+    "attraction": "明祖陵"
+  },
+  "credit": {
+    "file": "county-320830.webp",
+    "original": "Ming Ancestors Mausoleum (明祖陵)",
+    "author": "梓地",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BB%BA%E6%98%8E%E7%A5%96%E9%99%B5%E5%8D%97%E7%BA%A2%E9%97%A8_%E8%A1%8C%E6%91%84%E6%A2%93%E5%9C%B0.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/xuyi-ming-ancestors-mausoleum/",
+    "source_image": "https://www.atlasofchina.com/media/sites/xuyi-ming-ancestors-mausoleum.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

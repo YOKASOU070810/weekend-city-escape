@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-310120.webp",
+    "image_caption": "华亭海塘",
+    "source": "https://commons.wikimedia.org/wiki/File:Fengxianhuatinghaitang.jpg",
+    "evidence": "https://www.atlasofchina.com/places/fengxian-huating-seawall/",
+    "attraction": "华亭海塘"
+  },
+  "credit": {
+    "file": "county-310120.webp",
+    "original": "Huating Seawall (Fengxian Section) (华亭海塘)",
+    "author": "Fayhoo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fengxianhuatinghaitang.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/fengxian-huating-seawall/",
+    "source_image": "https://www.atlasofchina.com/media/sites/fengxian-huating-seawall.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

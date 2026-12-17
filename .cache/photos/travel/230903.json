@@ -1,0 +1,18 @@
+{
+  "file": "place-230903.jpg",
+  "caption": "桃山公园",
+  "attraction": "桃山公园",
+  "license": "网络来源（未核实授权）",
+  "publisher": "baijiahao.baidu.com",
+  "source": "https://mapi.aabb.live/a/osmn13229958201",
+  "source_image": "https://img0.baidu.com/it/u=3361237119,613756310&fm=253&fmt=auto&app=138&f=JPEG?w=708&h=500",
+  "sha256": "6dad1009c27774793a23c67e4e3f8a8f8a904a0bc7406a0c0270702f9747fdc2",
+  "width": 708,
+  "height": 500,
+  "title": "七台河桃山公园白天很壮观!",
+  "gcj02": [
+    130.9990927,
+    45.7767262
+  ],
+  "precision": "exact"
+}

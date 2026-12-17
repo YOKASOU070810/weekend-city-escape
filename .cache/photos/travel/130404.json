@@ -1,0 +1,18 @@
+{
+  "file": "place-130404.jpg",
+  "caption": "邯郸市园博园",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.turenscape.com",
+  "source": "https://mapi.aabb.live/a/osmw974991701",
+  "source_image": "https://img2.baidu.com/it/u=1512387724,3117788040&fm=253&fmt=auto&app=120&f=JPEG?w=889&h=500",
+  "sha256": "9cf5da2f56b03fdcc516208d0e34ec94081a278e63d8613cd498843f32489b13",
+  "width": 889,
+  "height": 500,
+  "title": "邯郸市园博园\"梦泽飞虹\"桥",
+  "gcj02": [
+    114.3977797,
+    36.6368369
+  ],
+  "precision": "exact"
+}

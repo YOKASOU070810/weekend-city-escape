@@ -1,0 +1,18 @@
+{
+  "file": "place-150581.jpg",
+  "caption": "霍林郭勒广场",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "www.meipian.cn",
+  "source": "https://mapi.aabb.live/a/osmw638453527",
+  "source_image": "https://img0.baidu.com/it/u=1915467010,3391803588&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=667",
+  "sha256": "8b01fa6d3e9bf04ae4f5c76e75b0b7eb6fc4c26b91f1b0ce83cded7aea8af1a7",
+  "width": 500,
+  "height": 667,
+  "title": "霍林郭勒广场",
+  "gcj02": [
+    119.6606005,
+    45.5219441
+  ],
+  "precision": "exact"
+}

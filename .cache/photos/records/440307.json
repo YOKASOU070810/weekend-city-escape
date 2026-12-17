@@ -1,0 +1,21 @@
+{
+  "photo": {
+    "image": "景点和小吃图片/county-440307.webp",
+    "image_caption": "大鹏所城",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%B9%8F%E6%89%80%E5%9F%8E%E5%8D%97%E9%97%A8%E4%B8%9C%E8%B7%AF.jpg",
+    "evidence": "https://www.atlasofchina.com/places/dapeng-fortress/",
+    "attraction": "大鹏所城"
+  },
+  "credit": {
+    "file": "county-440307.webp",
+    "original": "Dapeng Fortress (大鹏所城)",
+    "author": "Iswzo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%B9%8F%E6%89%80%E5%9F%8E%E5%8D%97%E9%97%A8%E4%B8%9C%E8%B7%AF.jpg",
+    "photo_evidence": "https://www.atlasofchina.com/places/dapeng-fortress/",
+    "source_image": "https://www.atlasofchina.com/media/sites/dapeng-fortress.webp",
+    "modified": true,
+    "changes": "使用 Atlas of China 展示的网页尺寸版本"
+  }
+}

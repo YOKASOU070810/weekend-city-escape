@@ -1,0 +1,18 @@
+{
+  "file": "place-630123.jpg",
+  "caption": "湟源县宗家沟文化旅游景区",
+  "attraction": null,
+  "license": "网络来源（未核实授权）",
+  "publisher": "travel.sohu.com",
+  "source": "https://mapi.aabb.live/a/xb679a65717f3",
+  "source_image": "https://img0.baidu.com/it/u=4004842490,1524879968&fm=253&fmt=auto&app=120&f=JPEG?w=778&h=500",
+  "sha256": "175d5791408325c154be0cf910a37ac18ce1f2c168d25760145097a5fae753bc",
+  "width": 778,
+  "height": 500,
+  "title": "宗家沟文化旅游景区",
+  "gcj02": [
+    101.1732835,
+    36.5609565
+  ],
+  "precision": "geocoded"
+}
