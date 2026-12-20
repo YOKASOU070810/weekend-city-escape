@@ -137,7 +137,7 @@ svg.lucide {
   content: '';
   position: absolute;
   inset: 0;
-  background: url('./art/scroll.png') 0 100%/100% 100% no-repeat;
+  background: url('./art/scroll.webp') 0 100%/100% 100% no-repeat;
   transition: opacity 0.6s;
   z-index: -2;
 }
@@ -809,7 +809,7 @@ svg.lucide {
   border-radius: 9px;
 }
 .no-pic {
-  background: url('./art/mountains.png') center/cover;
+  background: url('./art/mountains.webp') center/cover;
   display: grid;
   place-items: center;
 }
@@ -1207,7 +1207,7 @@ dialog[open] {
   color: white;
 }
 .hero.illustrated {
-  background: url('./art/mountains.png') center 67% / cover;
+  background: url('./art/mountains.webp') center 67% / cover;
 }
 .hero > img {
   position: absolute;

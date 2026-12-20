@@ -238,14 +238,25 @@ function keydown(e: KeyboardEvent) {
   fullList.value = false
   map.value?.clear()
 }
+// Let the landing page finish painting first. Deep links and early interactions
+// bypass the wait. Guide enrichment needs the location index from loadMap().
+let travelStarted = false
+function startTravel() {
+  if (!loaded.value || travelStarted) return
+  travelStarted = true
+  window.removeEventListener('load', startTravel)
+  loadGuides()
+  loadForecast()
+}
+watch([origin, dialog], startTravel)
 async function start() {
   try {
     mapError.value = false
     await loadMap()
     loaded.value = true
     route()
-    loadGuides()
-    loadForecast()
+    if (origin.value || dialog.value || document.readyState === 'complete') startTravel()
+    else window.addEventListener('load', startTravel, { once: true })
   } catch (error) {
     console.error(error)
     mapError.value = true
@@ -257,6 +268,7 @@ onMounted(() => {
   window.addEventListener('keydown', keydown)
 })
 onBeforeUnmount(() => {
+  window.removeEventListener('load', startTravel)
   window.removeEventListener('hashchange', route)
   window.removeEventListener('keydown', keydown)
 })

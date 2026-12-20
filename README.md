@@ -42,6 +42,7 @@
 | `npm run dev` | 启动开发环境 |
 | `npm test` | 检查全国起点和县界、距离分档、样本用时、图片、天气和地名索引 |
 | `npm run build` | 类型检查并生成正式版 |
+| `python -B tests/artwork.py` | 构建后用 Pillow 逐像素核对首页两张无损 WebP 与 PNG 原图 |
 | `npm run preview` | 启动正式版本地服务，终端显示地址 |
 | `python tests/ui.py --url http://127.0.0.1:8126/` | 用 Python Playwright 和 Chrome 测试桌面、手机、在线预报和断网回退，需先启动网站 |
 

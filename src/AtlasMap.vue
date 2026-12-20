@@ -17,7 +17,7 @@ import {
   type Shape,
 } from './geo'
 import { cityLabels, countyLabels, type Area } from './labels'
-import mountains from './art/mountains.png'
+import mountains from './art/mountains.webp'
 const props = defineProps<{
   origin?: Place
   nearby: Destination[]
